@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ExamMCQ Studio — PSC | SSC | Rail | WB TET</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app-shell" class="no-print">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-logo">EQ</div>
+        <div>
+          <h1>ExamMCQ Studio</h1>
+          <p class="subtitle">PSC • SSC • Rail • WB TET</p>
+        </div>
+      </div>
+      <div class="lang-switch">
+        <label for="global-lang">Language:</label>
+        <select id="global-lang">
+          <option value="bilingual">Bilingual (EN + বাংলা)</option>
+          <option value="en">English</option>
+          <option value="bn">বাংলা (Bengali)</option>
+        </select>
+      </div>
+    </header>
+
+    <!-- 5-Tab Navigation -->
+    <nav class="tabs" id="main-tabs">
+      <button class="tab active" data-tab="daily">Daily Sets</button>
+      <button class="tab" data-tab="fullmock">Full Mock Test</button>
+      <button class="tab" data-tab="custom">Custom Maker</button>
+      <button class="tab" data-tab="pyq">PYQ Library</button>
+      <button class="tab" data-tab="export">Export Studio</button>
+    </nav>
+
+    <!-- Main Tab Views -->
+    <main id="main-content">
+      <section id="tab-daily" class="tab-panel active"></section>
+      <section id="tab-fullmock" class="tab-panel"></section>
+      <section id="tab-custom" class="tab-panel"></section>
+      <section id="tab-pyq" class="tab-panel"></section>
+      <section id="tab-export" class="tab-panel"></section>
+    </main>
+
+    <!-- CBT Exam Simulator Overlay -->
+    <section id="exam-view" class="hidden"></section>
+
+    <!-- Result & Solution Review Overlay -->
+    <section id="result-view" class="hidden"></section>
+
+    <!-- PYQ Study Mode Overlay -->
+    <section id="study-view" class="hidden"></section>
+  </div>
+
+  <!-- Hidden Print-to-PDF Container (Bengali-safe) -->
+  <div id="print-area"></div>
+
+  <script src="data.js"></script>
+  <script src="exporter.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
