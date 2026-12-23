@@ -6,20 +6,117 @@ const DAILY_SOURCES = [
   "data"
 ];
 const DAILY_CACHE_KEY = "prostuti_daily_cache_v1";
+const BOOKMARKS_KEY = "prostuti_bookmarks_v1";
+const MISTAKES_KEY = "prostuti_mistakes_v1";
 
 // Application State
 const state = {
   lang: "bilingual",
   customSets: JSON.parse(localStorage.getItem("exammcq_custom_sets") || "[]"),
   customPyqSets: JSON.parse(localStorage.getItem("prostuti_custom_pyq_sets") || "[]"),
+  bookmarks: JSON.parse(localStorage.getItem(BOOKMARKS_KEY) || "[]"),
+  mistakes: JSON.parse(localStorage.getItem(MISTAKES_KEY) || "[]"),
   activeExam: null,
+  lastResultSnapshot: null,
+  activeStudySetId: null,
   timerId: null,
   syncStatus: "Checking for today's sets...",
   lastSyncedDate: null
 };
 
+// ================= BOOKMARK & MISTAKES HELPERS =================
+function getQuestionKey(q) {
+  return `${(q.q_en || "").trim().toLowerCase()}|${(q.q_bn || "").trim().toLowerCase()}`.slice(0, 180);
+}
+
+function isBookmarked(q) {
+  const key = getQuestionKey(q);
+  return state.bookmarks.some(item => item._key === key);
+}
+
+function saveReviewBanks() {
+  localStorage.setItem(BOOKMARKS_KEY, JSON.stringify(state.bookmarks));
+  localStorage.setItem(MISTAKES_KEY, JSON.stringify(state.mistakes));
+  updateReviewTabBadge();
+}
+
+function updateReviewTabBadge() {
+  const btn = document.getElementById("tab-btn-review");
+  if (!btn) return;
+  const total = state.mistakes.length + state.bookmarks.length;
+  btn.textContent = total > 0 ? `Review Bank (${total})` : "Review Bank";
+}
+
+function toggleBookmarkQuestion(q, sourceLabel = "Saved") {
+  const key = getQuestionKey(q);
+  const existingIdx = state.bookmarks.findIndex(item => item._key === key);
+  if (existingIdx >= 0) {
+    state.bookmarks.splice(existingIdx, 1);
+  } else {
+    state.bookmarks.unshift({
+      ...q,
+      _key: key,
+      _source: sourceLabel,
+      _savedAt: getTodayIST()
+    });
+  }
+  saveReviewBanks();
+}
+
+function recordMistakeQuestion(q, sourceLabel = "Mock Test") {
+  const key = getQuestionKey(q);
+  const existingIdx = state.mistakes.findIndex(item => item._key === key);
+  if (existingIdx >= 0) {
+    state.mistakes[existingIdx]._wrongCount = (state.mistakes[existingIdx]._wrongCount || 1) + 1;
+    state.mistakes[existingIdx]._savedAt = getTodayIST();
+  } else {
+    state.mistakes.unshift({
+      ...q,
+      _key: key,
+      _source: sourceLabel,
+      _wrongCount: 1,
+      _savedAt: getTodayIST()
+    });
+  }
+}
+
+function removeMistakeByKey(key) {
+  state.mistakes = state.mistakes.filter(item => item._key !== key);
+}
+
+function getReviewVirtualSets() {
+  const list = [];
+  if (state.mistakes.length) {
+    list.push({
+      id: "review-mistakes",
+      type: "review",
+      exam: "Mistakes Bank",
+      subject: "Wrongly Answered Questions",
+      title: `Mistakes Review Bank (${state.mistakes.length} Qs)`,
+      durationMin: Math.max(5, state.mistakes.length),
+      marksPerQ: 1,
+      negativeMark: 0,
+      questions: state.mistakes
+    });
+  }
+  if (state.bookmarks.length) {
+    list.push({
+      id: "review-bookmarks",
+      type: "review",
+      exam: "Bookmarks",
+      subject: "Starred Revision Questions",
+      title: `Bookmarked Questions (${state.bookmarks.length} Qs)`,
+      durationMin: Math.max(5, state.bookmarks.length),
+      marksPerQ: 1,
+      negativeMark: 0,
+      questions: state.bookmarks
+    });
+  }
+  return list;
+}
+
 function getAllSets() {
-  return [...DAILY_SETS, ...PYQ_SETS, ...state.customPyqSets, ...state.customSets];
+  return [...DAILY_SETS, ...PYQ_SETS, ...state.customPyqSets, ...state.customSets, ...getReviewVirtualSets()];
 }
 
 // Language Helpers for UI
@@ -44,6 +141,7 @@ document.querySelectorAll("#main-tabs .tab").forEach(btn => {
     document.querySelectorAll(".tab-panel").forEach(p => p.classList.remove("active"));
     btn.classList.add("active");
     document.getElementById(`tab-${btn.dataset.tab}`).classList.add("active");
+    renderAllTabs();
   });
 });
 
@@ -51,6 +149,12 @@ document.getElementById("global-lang").addEventListener("change", e => {
   state.lang = e.target.value;
   renderAllTabs();
   if (state.activeExam) renderExamQuestion();
+  if (state.lastResultSnapshot && !document.getElementById("result-view").classList.contains("hidden")) {
+    renderResultView();
+  }
+  if (state.activeStudySetId && !document.getElementById("study-view").classList.contains("hidden")) {
+    openStudyMode(state.activeStudySetId);
+  }
 });
 
 // ================= AI KEY SETTINGS =================
@@ -78,10 +182,12 @@ document.getElementById("open-ai-settings").addEventListener("click", () => {
 function closeOverlays() {
   clearInterval(state.timerId);
   state.activeExam = null;
+  state.activeStudySetId = null;
   document.getElementById("exam-view").classList.add("hidden");
   document.getElementById("result-view").classList.add("hidden");
   document.getElementById("study-view").classList.add("hidden");
   document.getElementById("main-content").classList.remove("hidden");
+  renderAllTabs();
 }
 
 // ================= TAB 1: DAILY SETS =================
@@ -361,7 +467,6 @@ function renderPyqTab() {
       <span class="badge amber">Solved Archive (${allPyqs.length})</span>
     </div>
 
-    <!-- Bulk PYQ Importer Card -->
     <div class="card" style="margin-bottom:18px;border-color:#cbd5e1;">
       <div class="section-header" style="margin-bottom:4px;">
         <h3>Bulk PYQ Text-to-JSON Importer</h3>
@@ -407,7 +512,6 @@ function renderPyqTab() {
       </div>
     </div>
 
-    <!-- Saved & Built-in PYQ Papers -->
     <div class="grid">
       ${allPyqs.map(s => `
         <div class="card">
@@ -506,7 +610,107 @@ function deleteImportedPyq(id) {
   renderAllTabs();
 }
 
-// ================= TAB 5: EXPORT STUDIO =================
+// ================= TAB 5: REVIEW BANK (MISTAKES + BOOKMARKS) =================
+function renderReviewTab() {
+  const el = document.getElementById("tab-review");
+  const letters = ["A", "B", "C", "D"];
+
+  el.innerHTML = `
+    <div class="section-header">
+      <h2>Mistakes Review Bank &amp; Bookmarks</h2>
+      <span class="badge purple">Smart Weak-Area Revision</span>
+    </div>
+
+    <div class="grid" style="margin-bottom:18px;">
+      <!-- Mistakes Summary Card -->
+      <div class="card" style="border-color:#fca5a5;">
+        <div><span class="badge" style="background:#fee2e2;color:#991b1b;">Auto-Collected Mistakes</span></div>
+        <h3>Mistakes Review Bank (${state.mistakes.length} Qs)</h3>
+        <div class="meta">Wrong answers from any mock test are saved here automatically. Answer them correctly in Re-Practice to clear them!</div>
+        <div class="btn-row">
+          <button class="btn btn-danger" onclick="startExamById('review-mistakes', 'practice')" ${state.mistakes.length ? "" : "disabled"}>Re-Practice Mistakes</button>
+          <button class="btn btn-outline" onclick="openStudyMode('review-mistakes')" ${state.mistakes.length ? "" : "disabled"}>Study Solutions</button>
+          ${state.mistakes.length ? `<button class="btn btn-outline" onclick="clearAllMistakes()">Clear All</button>` : ""}
+        </div>
+      </div>
+
+      <!-- Bookmarks Summary Card -->
+      <div class="card" style="border-color:#fcd34d;">
+        <div><span class="badge amber">Starred Questions</span></div>
+        <h3>Bookmarked Questions (${state.bookmarks.length} Qs)</h3>
+        <div class="meta">Tap the ★ Bookmark button during any mock test, scorecard, or study view to save important questions here.</div>
+        <div class="btn-row">
+          <button class="btn btn-primary" onclick="startExamById('review-bookmarks', 'practice')" ${state.bookmarks.length ? "" : "disabled"}>Practice Bookmarks</button>
+          <button class="btn btn-outline" onclick="openStudyMode('review-bookmarks')" ${state.bookmarks.length ? "" : "disabled"}>Study All</button>
+          ${state.bookmarks.length ? `<button class="btn btn-outline" onclick="clearAllBookmarks()">Clear All</button>` : ""}
+        </div>
+      </div>
+    </div>
+
+    ${state.mistakes.length ? `
+      <div class="card" style="margin-bottom:16px;">
+        <h3>Recent Mistakes (${state.mistakes.length})</h3>
+        ${state.mistakes.slice(0, 15).map((q, idx) => `
+          <div style="border-bottom:1px solid var(--border);padding:12px 0;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+              <div>
+                <span class="badge">${q.section || "General"}</span>
+                <span class="badge" style="background:#fee2e2;color:#991b1b;">Missed ${q._wrongCount || 1}x</span>
+              </div>
+              <button class="btn btn-outline" style="padding:4px 9px;font-size:12px;" onclick="removeMistakeIndex(${idx})">Mark Mastered ✓</button>
+            </div>
+            <div class="q-text" style="margin:6px 0;">${renderText(q.q_en, q.q_bn)}</div>
+            <div style="font-size:13px;color:var(--green);"><strong>Answer:</strong> ${letters[q.answer]}) ${renderInline(q.options_en?.[q.answer], q.options_bn?.[q.answer])}</div>
+          </div>
+        `).join("")}
+      </div>
+    ` : ""}
+
+    ${state.bookmarks.length ? `
+      <div class="card">
+        <h3>Saved Bookmarks (${state.bookmarks.length})</h3>
+        ${state.bookmarks.slice(0, 15).map((q, idx) => `
+          <div style="border-bottom:1px solid var(--border);padding:12px 0;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+              <span class="badge amber">★ ${q.section || "General"}</span>
+              <button class="btn btn-outline" style="padding:4px 9px;font-size:12px;color:var(--red);" onclick="removeBookmarkIndex(${idx})">Remove</button>
+            </div>
+            <div class="q-text" style="margin:6px 0;">${renderText(q.q_en, q.q_bn)}</div>
+            <div style="font-size:13px;color:var(--green);"><strong>Answer:</strong> ${letters[q.answer]}) ${renderInline(q.options_en?.[q.answer], q.options_bn?.[q.answer])}</div>
+          </div>
+        `).join("")}
+      </div>
+    ` : ""}
+  `;
+}
+
+function removeMistakeIndex(idx) {
+  state.mistakes.splice(idx, 1);
+  saveReviewBanks();
+  renderAllTabs();
+}
+
+function removeBookmarkIndex(idx) {
+  state.bookmarks.splice(idx, 1);
+  saveReviewBanks();
+  renderAllTabs();
+}
+
+function clearAllMistakes() {
+  if (!confirm("Clear all questions from your Mistakes Review Bank?")) return;
+  state.mistakes = [];
+  saveReviewBanks();
+  renderAllTabs();
+}
+
+function clearAllBookmarks() {
+  if (!confirm("Remove all bookmarked questions?")) return;
+  state.bookmarks = [];
+  saveReviewBanks();
+  renderAllTabs();
+}
+
+// ================= TAB 6: EXPORT STUDIO =================
 function renderExportTab() {
   const sets = getAllSets();
   const el = document.getElementById("tab-export");
@@ -568,11 +772,17 @@ function runExport(format) {
 // ================= CBT EXAM ENGINE =================
 function startExamById(id, mode = "strict") {
   const setObj = getAllSets().find(s => s.id === id);
-  if (setObj) startExam(setObj, mode);
+  if (setObj && setObj.questions.length) {
+    // Clone questions array so clearing mastered mistakes mid-submit does not mutate active indices
+    startExam({ ...setObj, questions: setObj.questions.map(q => ({ ...q })) }, mode);
+  }
 }
 
 function startExam(setObj, mode) {
-  closeOverlays();
+  clearInterval(state.timerId);
+  state.activeStudySetId = null;
+  document.getElementById("result-view").classList.add("hidden");
+  document.getElementById("study-view").classList.add("hidden");
   document.getElementById("main-content").classList.add("hidden");
   document.getElementById("exam-view").classList.remove("hidden");
 
@@ -615,6 +825,7 @@ function renderExamQuestion() {
   const q = ex.set.questions[ex.idx];
   const letters = ["A", "B", "C", "D"];
   const curSection = q.section || "General";
+  const bookmarked = isBookmarked(q);
   const examView = document.getElementById("exam-view");
 
   examView.innerHTML = `
@@ -638,7 +849,12 @@ function renderExamQuestion() {
 
     <div class="cbt-layout">
       <div class="q-box">
-        <span class="badge">${curSection}</span>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+          <span class="badge">${curSection}</span>
+          <button class="btn btn-outline" style="padding:5px 10px;font-size:12px;${bookmarked ? "background:#fef3c7;border-color:#f59e0b;color:#92400e;" : ""}" onclick="toggleBookmarkCurrentExamQ()">
+            ${bookmarked ? "★ Bookmarked" : "☆ Bookmark"}
+          </button>
+        </div>
         <div class="q-text">Q${ex.idx + 1}. ${renderText(q.q_en, q.q_bn)}</div>
         <div class="option-list">
           ${[0, 1, 2, 3].map(k => `
@@ -677,6 +893,13 @@ function renderExamQuestion() {
     </div>
   `;
   updateTimerUI();
+}
+
+function toggleBookmarkCurrentExamQ() {
+  const ex = state.activeExam;
+  if (!ex) return;
+  toggleBookmarkQuestion(ex.set.questions[ex.idx], ex.set.title);
+  renderExamQuestion();
 }
 
 function selectOption(k) {
@@ -723,7 +946,8 @@ function submitExam(auto) {
 
   const ex = state.activeExam;
   const qs = ex.set.questions;
-  let correct = 0, wrong = 0, skipped = 0;
+  const isMistakePractice = ex.set.id === "review-mistakes";
+  let correct = 0, wrong = 0, skipped = 0, masteredCount = 0;
   const secStats = {};
 
   qs.forEach((q, i) => {
@@ -735,29 +959,62 @@ function submitExam(auto) {
       skipped++; secStats[sec].skipped++;
     } else if (ex.answers[i] === q.answer) {
       correct++; secStats[sec].correct++;
+      if (isMistakePractice) {
+        removeMistakeByKey(getQuestionKey(q));
+        masteredCount++;
+      }
     } else {
       wrong++; secStats[sec].wrong++;
+      recordMistakeQuestion(q, ex.set.title);
     }
   });
 
-  const posMarks = correct * ex.set.marksPerQ;
-  const negDeducted = wrong * ex.set.negativeMark;
-  const netScore = (posMarks - negDeducted).toFixed(2);
-  const accuracy = correct + wrong ? Math.round((correct / (correct + wrong)) * 100) : 0;
+  saveReviewBanks();
+
+  state.lastResultSnapshot = {
+    set: ex.set,
+    answers: [...ex.answers],
+    correct,
+    wrong,
+    skipped,
+    masteredCount,
+    secStats
+  };
+  state.activeExam = null;
 
   document.getElementById("exam-view").classList.add("hidden");
-  const resView = document.getElementById("result-view");
-  resView.classList.remove("hidden");
+  document.getElementById("result-view").classList.remove("hidden");
+  renderResultView();
+}
 
+function renderResultView() {
+  const snap = state.lastResultSnapshot;
+  if (!snap) return;
+
+  const { set, answers, correct, wrong, masteredCount, secStats } = snap;
+  const qs = set.questions;
+  const posMarks = correct * set.marksPerQ;
+  const negDeducted = wrong * set.negativeMark;
+  const netScore = (posMarks - negDeducted).toFixed(2);
+  const accuracy = correct + wrong ? Math.round((correct / (correct + wrong)) * 100) : 0;
   const letters = ["A", "B", "C", "D"];
+
+  const resView = document.getElementById("result-view");
   resView.innerHTML = `
     <div class="card" style="margin-bottom:16px;">
       <div class="section-header" style="margin-bottom:4px;">
-        <h2>Scorecard — ${ex.set.title}</h2>
-        <button class="btn btn-outline" onclick="closeOverlays()">Back to Dashboard</button>
+        <h2>Scorecard — ${set.title}</h2>
+        <div class="btn-row">
+          ${wrong > 0 ? `<button class="btn btn-danger" onclick="startExamById('review-mistakes', 'practice')">Re-Practice Mistakes (${state.mistakes.length})</button>` : ""}
+          <button class="btn btn-outline" onclick="closeOverlays()">Back to Dashboard</button>
+        </div>
       </div>
+
+      ${wrong > 0 ? `<div class="badge" style="background:#fee2e2;color:#991b1b;align-self:flex-start;">${wrong} wrong question(s) automatically added to your Mistakes Review Bank.</div>` : ""}
+      ${masteredCount > 0 ? `<div class="badge green" style="align-self:flex-start;">Mastered ${masteredCount} mistake(s) — cleared from your Mistakes Review Bank!</div>` : ""}
+
       <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr));">
-        <div class="card"><strong>Net Score</strong><div style="font-size:24px;color:var(--primary);font-weight:700;">${netScore} / ${qs.length * ex.set.marksPerQ}</div></div>
+        <div class="card"><strong>Net Score</strong><div style="font-size:24px;color:var(--primary);font-weight:700;">${netScore} / ${qs.length * set.marksPerQ}</div></div>
         <div class="card"><strong>Correct</strong><div style="font-size:24px;color:var(--green);font-weight:700;">${correct}</div></div>
         <div class="card"><strong>Wrong (-${negDeducted.toFixed(2)})</strong><div style="font-size:24px;color:var(--red);font-weight:700;">${wrong}</div></div>
         <div class="card"><strong>Accuracy</strong><div style="font-size:24px;font-weight:700;">${accuracy}%</div></div>
@@ -777,13 +1034,19 @@ function submitExam(auto) {
     <div class="card">
       <h3>Detailed Solution Review</h3>
       ${qs.map((q, i) => {
-        const userAns = ex.answers[i];
+        const userAns = answers[i];
+        const bookmarked = isBookmarked(q);
         const statusTag = userAns === null ? `<span class="badge">Skipped</span>`
           : userAns === q.answer ? `<span class="badge green">Correct</span>`
           : `<span class="badge" style="background:#fee2e2;color:#991b1b;">Wrong (You picked ${letters[userAns]})</span>`;
         return `
           <div style="border-bottom:1px solid var(--border);padding:14px 0;">
-            <div>${statusTag}</div>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+              <div>${statusTag}</div>
+              <button class="btn btn-outline" style="padding:4px 9px;font-size:12px;${bookmarked ? "background:#fef3c7;border-color:#f59e0b;color:#92400e;" : ""}" onclick="toggleBookmarkFromResult(${i})">
+                ${bookmarked ? "★ Bookmarked" : "☆ Bookmark"}
+              </button>
+            </div>
             <div class="q-text" style="margin:6px 0;">Q${i + 1}. ${renderText(q.q_en, q.q_bn)}</div>
             <div><strong>Correct Answer:</strong> ${letters[q.answer]}) ${renderInline(q.options_en?.[q.answer], q.options_bn?.[q.answer])}</div>
             <div class="exp-box">${renderText(q.exp_en, q.exp_bn)}</div>
@@ -793,12 +1056,24 @@ function submitExam(auto) {
   `;
 }
 
+function toggleBookmarkFromResult(idx) {
+  if (!state.lastResultSnapshot) return;
+  const q = state.lastResultSnapshot.set.questions[idx];
+  toggleBookmarkQuestion(q, state.lastResultSnapshot.set.title);
+  renderResultView();
+}
+
 // ================= STUDY / PYQ SOLUTION MODE =================
 function openStudyMode(id) {
   const setObj = getAllSets().find(s => s.id === id);
-  if (!setObj) return;
-  closeOverlays();
+  if (!setObj || !setObj.questions.length) return;
+  clearInterval(state.timerId);
+  state.activeExam = null;
+  state.activeStudySetId = id;
+
   document.getElementById("main-content").classList.add("hidden");
+  document.getElementById("exam-view").classList.add("hidden");
+  document.getElementById("result-view").classList.add("hidden");
   const view = document.getElementById("study-view");
   view.classList.remove("hidden");
   const letters = ["A", "B", "C", "D"];
@@ -811,12 +1086,20 @@ function openStudyMode(id) {
           <div class="meta">${setObj.exam} • ${setObj.questions.length} Solved Questions</div>
         </div>
         <div class="btn-row">
-          <button class="btn btn-primary" onclick="startExamById('${setObj.id}', 'strict')">Attempt as Mock</button>
+          <button class="btn btn-primary" onclick="startExamById('${setObj.id}', 'practice')">Attempt as Mock</button>
           <button class="btn btn-outline" onclick="closeOverlays()">Back</button>
         </div>
       </div>
-      ${setObj.questions.map((q, i) => `
+      ${setObj.questions.map((q, i) => {
+        const bookmarked = isBookmarked(q);
+        return `
         <div style="border-bottom:1px solid var(--border);padding:14px 0;">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span class="badge">${q.section || "General"}</span>
+            <button class="btn btn-outline" style="padding:4px 9px;font-size:12px;${bookmarked ? "background:#fef3c7;border-color:#f59e0b;color:#92400e;" : ""}" onclick="toggleBookmarkFromStudy('${setObj.id}', ${i})">
+              ${bookmarked ? "★ Bookmarked" : "☆ Bookmark"}
+            </button>
+          </div>
           <div class="q-text">Q${i + 1}. ${renderText(q.q_en, q.q_bn)}</div>
           <div style="margin-left:12px;">
             ${[0, 1, 2, 3].map(k => `
@@ -826,10 +1109,17 @@ function openStudyMode(id) {
             `).join("")}
           </div>
           <div class="exp-box"><strong>Explanation:</strong> ${renderText(q.exp_en, q.exp_bn)}</div>
-        </div>
-      `).join("")}
+        </div>`;
+      }).join("")}
     </div>
   `;
+}
+
+function toggleBookmarkFromStudy(setId, idx) {
+  const setObj = getAllSets().find(s => s.id === setId);
+  if (!setObj || !setObj.questions[idx]) return;
+  toggleBookmarkQuestion(setObj.questions[idx], setObj.title);
+  openStudyMode(setId);
 }
 
 // ================= OFFLINE CACHE + LIVE GITHUB SYNC =================
@@ -878,7 +1168,7 @@ async function loadRemoteDailySets(isManual = false) {
     const idx = await fetchJsonWithTimeout(`${baseUrl}/index.json${bust}`);
     if (!idx || !Array.isArray(idx.daily_dates) || !idx.daily_dates.length) continue;
 
-    const datesToLoad = idx.daily_dates.slice(0, 5); // Latest 5 days
+    const datesToLoad = idx.daily_dates.slice(0, 5);
     const fetchedSets = [];
 
     for (const d of datesToLoad) {
@@ -929,10 +1219,12 @@ document.addEventListener("visibilitychange", () => {
 
 // ================= INITIAL RENDER =================
 function renderAllTabs() {
+  updateReviewTabBadge();
   renderDailyTab();
   renderFullMockTab();
   renderCustomTab();
   renderPyqTab();
+  renderReviewTab();
   renderExportTab();
 }
 
