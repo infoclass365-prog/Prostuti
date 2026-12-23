@@ -622,7 +622,6 @@ function renderReviewTab() {
     </div>
 
     <div class="grid" style="margin-bottom:18px;">
-      <!-- Mistakes Summary Card -->
       <div class="card" style="border-color:#fca5a5;">
         <div><span class="badge" style="background:#fee2e2;color:#991b1b;">Auto-Collected Mistakes</span></div>
         <h3>Mistakes Review Bank (${state.mistakes.length} Qs)</h3>
@@ -634,7 +633,6 @@ function renderReviewTab() {
         </div>
       </div>
 
-      <!-- Bookmarks Summary Card -->
       <div class="card" style="border-color:#fcd34d;">
         <div><span class="badge amber">Starred Questions</span></div>
         <h3>Bookmarked Questions (${state.bookmarks.length} Qs)</h3>
@@ -773,7 +771,6 @@ function runExport(format) {
 function startExamById(id, mode = "strict") {
   const setObj = getAllSets().find(s => s.id === id);
   if (setObj && setObj.questions.length) {
-    // Clone questions array so clearing mastered mistakes mid-submit does not mutate active indices
     startExam({ ...setObj, questions: setObj.questions.map(q => ({ ...q })) }, mode);
   }
 }
@@ -970,6 +967,24 @@ function submitExam(auto) {
   });
 
   saveReviewBanks();
+
+  // Save attempt to Performance Analytics & Score History
+  const posMarks = correct * ex.set.marksPerQ;
+  const negDeducted = wrong * ex.set.negativeMark;
+  const netScore = (posMarks - negDeducted).toFixed(2);
+  const accuracy = correct + wrong ? Math.round((correct / (correct + wrong)) * 100) : 0;
+  if (typeof recordTestAttempt === "function") {
+    recordTestAttempt({
+      set: ex.set,
+      correct,
+      wrong,
+      skipped,
+      netScore,
+      maxMarks: qs.length * ex.set.marksPerQ,
+      accuracy,
+      secStats
+    });
+  }
 
   state.lastResultSnapshot = {
     set: ex.set,
@@ -1225,6 +1240,7 @@ function renderAllTabs() {
   renderCustomTab();
   renderPyqTab();
   renderReviewTab();
+  if (typeof renderAnalyticsTab === "function") renderAnalyticsTab();
   renderExportTab();
 }
 
