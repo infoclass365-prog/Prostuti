@@ -1,4 +1,4 @@
-const { app, BrowserWindow, Menu } = require("electron");
+const { app, BrowserWindow, Menu, shell } = require("electron");
 const path = require("path");
 
 function createWindow() {
@@ -15,7 +15,15 @@ function createWindow() {
     }
   });
 
-  // Hide default developer menu bar for a clean native app look
+  // Open WhatsApp and external links in the user's default browser / WhatsApp app
+  win.webContents.setWindowOpenHandler(({ url }) => {
+    if (url.startsWith("https://") || url.startsWith("http://")) {
+      shell.openExternal(url);
+      return { action: "deny" };
+    }
+    return { action: "allow" };
+  });
+
   Menu.setApplicationMenu(null);
   win.loadFile(path.join(__dirname, "www", "index.html"));
 }
