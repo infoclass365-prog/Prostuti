@@ -1,7 +1,7 @@
 {
   "name": "prostuti-mcq-app",
   "version": "1.0.0",
-  "description": "Prostuti — Bilingual Competitive Exam MCQ & Mock Test App",
+  "description": "Prostuti - Bilingual Competitive Exam MCQ and Mock Test App",
   "author": "infoclass365-prog",
   "main": "electron-main.js",
   "scripts": {
@@ -51,7 +51,7 @@
       "displayName": "Prostuti",
       "publisherDisplayName": "infoclass365",
       "identityName": "infoclass365.Prostuti",
-      "publisher": "CN=REPLACE_WITH_MS_PARTNER_CENTER_PUBLISHER_ID",
+      "publisher": "CN=00000000-0000-0000-0000-000000000000",
       "backgroundColor": "#0f172a"
     }
   }
