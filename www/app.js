@@ -1,9 +1,20 @@
+// Remote & Local Daily Data Sources (checked in priority order)
+const DAILY_SOURCES = [
+  "https://infoclass365-prog.github.io/Prostuti/www/data",
+  "https://infoclass365-prog.github.io/Prostuti/data",
+  "https://raw.githubusercontent.com/infoclass365-prog/Prostuti/main/www/data",
+  "data"
+];
+const DAILY_CACHE_KEY = "prostuti_daily_cache_v1";
+
 // Application State
 const state = {
   lang: "bilingual",
   customSets: JSON.parse(localStorage.getItem("exammcq_custom_sets") || "[]"),
   activeExam: null,
-  timerId: null
+  timerId: null,
+  syncStatus: "Checking for today's sets...",
+  lastSyncedDate: null
 };
 
 function getAllSets() {
@@ -46,7 +57,7 @@ document.getElementById("open-ai-settings").addEventListener("click", () => {
   const currentKey = AI_CONFIG.getKey();
   const currentModel = AI_CONFIG.getModel();
   const newKey = prompt(
-    `Enter your Gemini API Key (saved locally in this browser only).\nCurrent model: ${currentModel}`,
+    `Enter your Gemini API Key (saved locally on this device only).\nCurrent model: ${currentModel}`,
     currentKey
   );
   if (newKey !== null) {
@@ -77,8 +88,14 @@ function renderDailyTab() {
   const el = document.getElementById("tab-daily");
   el.innerHTML = `
     <div class="section-header">
-      <h2>Daily Subject-Wise MCQ Sets</h2>
-      <span class="badge green">Auto-Updated Daily</span>
+      <div>
+        <h2>Daily Subject-Wise MCQ Sets</h2>
+        <div class="meta" style="margin-top:4px;">Status: ${state.syncStatus}</div>
+      </div>
+      <div style="display:flex;align-items:center;gap:8px;">
+        <span class="badge green">Auto-Updated Daily</span>
+        <button class="btn btn-outline" onclick="loadRemoteDailySets(true)">Sync Now</button>
+      </div>
     </div>
     <div class="grid">
       ${DAILY_SETS.map(s => `
@@ -685,7 +702,104 @@ function openStudyMode(id) {
   `;
 }
 
-// ================= INITIAL RENDER & DAILY LOADER =================
+// ================= OFFLINE CACHE + LIVE GITHUB SYNC =================
+function getTodayIST() {
+  const now = new Date();
+  const istMs = now.getTime() + (now.getTimezoneOffset() * 60000) + (5.5 * 3600000);
+  return new Date(istMs).toISOString().slice(0, 10);
+}
+
+function loadCachedDailySets() {
+  try {
+    const cached = JSON.parse(localStorage.getItem(DAILY_CACHE_KEY) || "null");
+    if (cached && Array.isArray(cached.sets) && cached.sets.length) {
+      DAILY_SETS.length = 0;
+      DAILY_SETS.push(...cached.sets);
+      state.lastSyncedDate = cached.updated_at || null;
+      state.syncStatus = `Cached (${cached.updated_at || "offline ready"})`;
+    }
+  } catch (err) {
+    // Ignore corrupt cache
+  }
+}
+
+async function fetchJsonWithTimeout(url, timeoutMs = 8000) {
+  const controller = new AbortController();
+  const id = setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    const res = await fetch(url, { cache: "no-store", signal: controller.signal });
+    if (!res.ok) return null;
+    return await res.json();
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(id);
+  }
+}
+
+async function loadRemoteDailySets(isManual = false) {
+  if (isManual) {
+    state.syncStatus = "Syncing latest daily sets...";
+    renderDailyTab();
+  }
+
+  const bust = `?t=${Date.now()}`;
+  for (const baseUrl of DAILY_SOURCES) {
+    const idx = await fetchJsonWithTimeout(`${baseUrl}/index.json${bust}`);
+    if (!idx || !Array.isArray(idx.daily_dates) || !idx.daily_dates.length) continue;
+
+    const datesToLoad = idx.daily_dates.slice(0, 5); // Latest 5 days
+    const fetchedSets = [];
+
+    for (const d of datesToLoad) {
+      const payload = await fetchJsonWithTimeout(`${baseUrl}/daily/${d}.json${bust}`);
+      if (payload && Array.isArray(payload.sets)) {
+        fetchedSets.push(...payload.sets);
+      }
+    }
+
+    if (fetchedSets.length) {
+      DAILY_SETS.length = 0;
+      DAILY_SETS.push(...fetchedSets);
+      state.lastSyncedDate = idx.updated_at || datesToLoad[0];
+
+      const isRemote = baseUrl.startsWith("http");
+      state.syncStatus = isRemote
+        ? `Synced Live (${state.lastSyncedDate})`
+        : `Loaded Bundled (${state.lastSyncedDate})`;
+
+      // Persist to offline cache for next launch
+      try {
+        localStorage.setItem(DAILY_CACHE_KEY, JSON.stringify({
+          updated_at: state.lastSyncedDate,
+          sets: fetchedSets
+        }));
+      } catch (e) {
+        // Ignore storage quota errors
+      }
+
+      renderAllTabs();
+      return;
+    }
+  }
+
+  // All network/local sources unavailable — stay gracefully on cache or built-in sets
+  if (state.lastSyncedDate) {
+    state.syncStatus = `Offline — Using Cached Sets (${state.lastSyncedDate})`;
+  } else {
+    state.syncStatus = "Offline — Using Built-in Sample Sets";
+  }
+  renderDailyTab();
+}
+
+// Auto-refresh if the user reopens the installed APK on a new morning
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible" && state.lastSyncedDate !== getTodayIST()) {
+    loadRemoteDailySets(false);
+  }
+});
+
+// ================= INITIAL RENDER =================
 function renderAllTabs() {
   renderDailyTab();
   renderFullMockTab();
@@ -693,31 +807,7 @@ function renderAllTabs() {
   renderPyqTab();
   renderExportTab();
 }
+
+loadCachedDailySets();
 renderAllTabs();
-
-// Auto-load live daily sets generated by GitHub Actions
-async function loadRemoteDailySets() {
-  try {
-    const idxRes = await fetch("data/index.json?t=" + Date.now());
-    if (!idxRes.ok) return;
-    const idx = await idxRes.json();
-    const datesToLoad = (idx.daily_dates || []).slice(0, 3);
-
-    const fetchedSets = [];
-    for (const d of datesToLoad) {
-      const r = await fetch(`data/daily/${d}.json?t=${Date.now()}`);
-      if (!r.ok) continue;
-      const payload = await r.json();
-      if (Array.isArray(payload.sets)) fetchedSets.push(...payload.sets);
-    }
-
-    if (fetchedSets.length) {
-      DAILY_SETS.length = 0;
-      DAILY_SETS.push(...fetchedSets);
-      renderAllTabs();
-    }
-  } catch (err) {
-    // Offline or opened via file:// — silently keep built-in DAILY_SETS
-  }
-}
-loadRemoteDailySets();
+loadRemoteDailySets(false);
