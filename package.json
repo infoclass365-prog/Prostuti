@@ -1,0 +1,58 @@
+{
+  "name": "prostuti-mcq-app",
+  "version": "1.0.0",
+  "description": "Prostuti — Bilingual Competitive Exam MCQ & Mock Test App",
+  "author": "infoclass365-prog",
+  "main": "electron-main.js",
+  "scripts": {
+    "cap:sync": "cap sync android",
+    "start": "electron .",
+    "build:win": "electron-builder --win nsis msi appx --x64"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.1.2",
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.infoclass365.prostuti",
+    "productName": "Prostuti",
+    "files": [
+      "electron-main.js",
+      "www/**/*",
+      "resources/icon.png",
+      "package.json"
+    ],
+    "win": {
+      "icon": "resources/icon.png",
+      "target": [
+        { "target": "nsis", "arch": ["x64"] },
+        { "target": "msi", "arch": ["x64"] },
+        { "target": "appx", "arch": ["x64"] }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    },
+    "msi": {
+      "oneClick": false,
+      "perMachine": false
+    },
+    "appx": {
+      "applicationId": "ProstutiApp",
+      "displayName": "Prostuti",
+      "publisherDisplayName": "infoclass365",
+      "identityName": "infoclass365.Prostuti",
+      "publisher": "CN=REPLACE_WITH_MS_PARTNER_CENTER_PUBLISHER_ID",
+      "backgroundColor": "#0f172a"
+    }
+  }
+}
