@@ -51,15 +51,28 @@ body {
   background: #fff; color: var(--text);
 }
 
-/* Tabs */
+/* Tabs (Mobile-Friendly Horizontal Scroll) */
 .tabs {
-  display: flex; overflow-x: auto; gap: 6px;
-  padding: 10px 16px; background: #fff; border-bottom: 1px solid var(--border);
+  display: flex;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  gap: 6px;
+  padding: 10px 16px;
+  background: #fff;
+  border-bottom: 1px solid var(--border);
 }
 .tab {
-  border: none; background: transparent; color: var(--muted);
-  font-family: inherit; font-size: 14px; font-weight: 600;
-  padding: 9px 14px; border-radius: 8px; cursor: pointer; white-space: nowrap;
+  flex-shrink: 0;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 9px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
 }
 .tab.active { background: #eff6ff; color: var(--primary); }
 
