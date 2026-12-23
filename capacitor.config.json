@@ -1,0 +1,9 @@
+{
+  "appId": "com.infoclass365.prostuti",
+  "appName": "Prostuti",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#0f172a"
+  }
+}
