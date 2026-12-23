@@ -18,7 +18,13 @@
     <!-- Top Header -->
     <header class="topbar">
       <div class="brand">
-        <img src="logo.png" alt="প্রস্তুতি" style="width:44px;height:44px;border-radius:10px;background:#ffffff;padding:3px;object-fit:contain;" />
+        <img src="logo.png" alt="প্রস্তুতি"
+             onerror="this.style.display='none'; document.getElementById('brand-fallback-icon').style.display='flex';"
+             style="width:44px;height:44px;border-radius:10px;background:#ffffff;padding:3px;object-fit:contain;" />
+        <div id="brand-fallback-icon"
+             style="display:none;width:44px;height:44px;border-radius:10px;background:#2563eb;color:#ffffff;font-weight:700;font-size:22px;align-items:center;justify-content:center;font-family:'Noto Sans Bengali',sans-serif;">
+          প্র
+        </div>
         <div>
           <h1>প্রস্তুতি <span style="font-size:14px;font-weight:500;color:#cbd5e1;">(Prostuti)</span></h1>
           <p class="subtitle">PSC • SSC • Rail • WB TET</p>
@@ -31,7 +37,6 @@
           <option value="en">English</option>
           <option value="bn">বাংলা (Bengali)</option>
         </select>
-        <button class="btn btn-primary" id="open-ai-settings" style="padding:6px 10px;font-size:12px;">AI Key</button>
         <button class="btn btn-success hidden" id="install-pwa-btn" style="padding:6px 10px;font-size:12px;">Install App</button>
       </div>
     </header>
@@ -79,7 +84,6 @@
   <script src="license.js"></script>
   <script src="app.js"></script>
   <script>
-    // Register Service Worker on web (skipped inside native Capacitor APK)
     const isNativeApp = window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform();
     if ("serviceWorker" in navigator && !isNativeApp && (location.protocol === "https:" || location.hostname === "localhost")) {
       window.addEventListener("load", () => {
@@ -87,7 +91,6 @@
       });
     }
 
-    // Show custom "Install App" button when Chrome/Edge fires beforeinstallprompt
     let deferredInstallPrompt = null;
     const installBtn = document.getElementById("install-pwa-btn");
 
