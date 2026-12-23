@@ -1,0 +1,51 @@
+name: Build Prostuti Windows (EXE, MSI & MS Store APPX)
+
+on:
+  workflow_dispatch: # Allows 1-click manual build anytime from the Actions tab
+  push:
+    branches: [ main ]
+    paths:
+      - "www/**"
+      - "resources/**"
+      - "electron-main.js"
+      - "package.json"
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          package-manager-cache: false
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Build Windows EXE, MSI, and MS Store APPX
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: false
+        run: npm run build:win
+
+      - name: Upload Windows EXE Installer
+        uses: actions/upload-artifact@v7
+        with:
+          name: Prostuti-Windows-EXE
+          path: dist/*.exe
+
+      - name: Upload Windows MSI Installer
+        uses: actions/upload-artifact@v7
+        with:
+          name: Prostuti-Windows-MSI
+          path: dist/*.msi
+
+      - name: Upload Microsoft Store APPX Package
+        uses: actions/upload-artifact@v7
+        with:
+          name: Prostuti-MSStore-APPX
+          path: dist/*.appx
