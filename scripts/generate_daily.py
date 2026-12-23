@@ -10,9 +10,17 @@ from pathlib import Path
 
 # Configuration
 API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-PRIMARY_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash").strip()
-FALLBACK_MODELS = [PRIMARY_MODEL, "gemini-3.5-flash-lite", "gemini-4-hydrogen"]
-# Remove duplicates while preserving order
+PRIMARY_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
+
+# Fastest / highest-availability models first, then heavier models as fallback
+FALLBACK_MODELS = [
+    PRIMARY_MODEL,
+    "gemini-3.5-flash-lite",
+    "gemini-2.5-flash-lite",
+    "gemini-2.5-flash",
+    "gemini-3.8-flash",
+    "gemini-4-hydrogen",
+]
 MODELS_TO_TRY = list(dict.fromkeys(m for m in FALLBACK_MODELS if m))
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
@@ -76,7 +84,7 @@ def load_recent_questions(days: int = 7) -> list[str]:
     return seen[-40:]
 
 
-def call_gemini(exam: str, subject: str, count: int, avoid_list: list[str]) -> list[dict]:
+def call_gemini_batch(exam: str, subject: str, count: int, avoid_list: list[str]) -> list[dict]:
     if not API_KEY:
         raise RuntimeError("GEMINI_API_KEY environment variable is missing.")
 
@@ -111,7 +119,7 @@ STRICT RULES:
 """
 
     body = json.dumps({
-        "contents": [{"role": "user", "parts": [{ "text": prompt }]}],
+        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {
             "temperature": 0.5,
             "responseMimeType": "application/json",
@@ -122,7 +130,7 @@ STRICT RULES:
 
     for model in MODELS_TO_TRY:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-        for attempt in range(1, 4):
+        for attempt in range(1, 3):  # 2 fast attempts per model before switching
             req = urllib.request.Request(
                 url,
                 data=body,
@@ -133,7 +141,7 @@ STRICT RULES:
                 method="POST",
             )
             try:
-                with urllib.request.urlopen(req, timeout=90) as resp:
+                with urllib.request.urlopen(req, timeout=120) as resp:
                     data = json.loads(resp.read().decode("utf-8"))
 
                 raw_text = data["candidates"][0]["content"]["parts"][0]["text"].strip()
@@ -159,27 +167,56 @@ STRICT RULES:
                         "exp_en": clean_text(q.get("exp_en", "")),
                         "exp_bn": clean_text(q.get("exp_bn", "")),
                     })
-                print(f"  -> Success using {model} (attempt {attempt})")
+                print(f"    -> Success using {model} (attempt {attempt}, {len(cleaned)} Qs)")
                 return cleaned
 
             except urllib.error.HTTPError as e:
                 err_body = e.read().decode("utf-8", errors="ignore")
-                last_error = f"{model} HTTP {e.code}: {err_body}"
+                last_error = f"{model} HTTP {e.code}: {err_body[:200]}"
                 if e.code in (429, 500, 503):
-                    wait_sec = 10 * attempt
-                    print(f"  -> {model} busy (HTTP {e.code}), attempt {attempt}/3. Waiting {wait_sec}s...")
+                    wait_sec = 8 * attempt
+                    print(f"    -> {model} busy (HTTP {e.code}), attempt {attempt}/2. Waiting {wait_sec}s...")
                     time.sleep(wait_sec)
                 else:
-                    print(f"  -> {model} returned HTTP {e.code}, trying next model...")
+                    print(f"    -> {model} returned HTTP {e.code}, skipping model.")
                     break
             except Exception as e:
                 last_error = f"{model} error: {e}"
-                print(f"  -> {last_error} (attempt {attempt}/3)")
+                print(f"    -> {last_error} (attempt {attempt}/2)")
                 time.sleep(5)
 
-        print(f"  -> Switching to next fallback model...")
+    raise RuntimeError(f"All models failed for batch. Last error: {last_error}")
 
-    raise RuntimeError(f"All models failed. Last error: {last_error}")
+
+def generate_subject_chunked(exam: str, subject: str, total_count: int, avoid_list: list[str]) -> list[dict]:
+    """Generate in 5-question mini-batches to avoid timeouts."""
+    collected = []
+    batch_size = 5
+    while len(collected) < total_count:
+        needed = min(batch_size, total_count - len(collected))
+        print(f"  Requesting {needed} Qs ({len(collected)}/{total_count} done)...")
+        batch = call_gemini_batch(exam, subject, needed, avoid_list)
+        collected.extend(batch)
+        avoid_list.extend(q["q_en"] for q in batch)
+        if len(collected) < total_count:
+            time.sleep(3)
+    return collected[:total_count]
+
+
+def save_progress(out_file: Path, today_str: str, ist, generated_sets: list[dict]):
+    daily_payload = {
+        "date": today_str,
+        "generated_at_ist": datetime.datetime.now(ist).isoformat(),
+        "sets": generated_sets,
+    }
+    out_file.write_text(json.dumps(daily_payload, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    all_dates = sorted([f.stem for f in DAILY_DIR.glob("*.json")], reverse=True)[:30]
+    index_payload = {
+        "updated_at": today_str,
+        "daily_dates": all_dates,
+    }
+    INDEX_FILE.write_text(json.dumps(index_payload, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 def main():
@@ -189,45 +226,58 @@ def main():
     today_str = datetime.datetime.now(ist).strftime("%Y-%m-%d")
     out_file = DAILY_DIR / f"{today_str}.json"
 
-    avoid_list = load_recent_questions(days=7)
+    # Resume support: load any subjects already generated today
     generated_sets = []
+    completed_ids = set()
+    if out_file.exists():
+        try:
+            existing = json.loads(out_file.read_text(encoding="utf-8"))
+            generated_sets = existing.get("sets", [])
+            completed_ids = {s["id"] for s in generated_sets}
+            print(f"Found existing file for {today_str} with {len(completed_ids)} completed set(s).")
+        except Exception:
+            pass
+
+    avoid_list = load_recent_questions(days=7)
+    failures = 0
 
     for idx, cfg in enumerate(DAILY_SUBJECTS):
-        print(f"[{idx + 1}/{len(DAILY_SUBJECTS)}] Generating {cfg['subject']} ({cfg['count']} Qs)...")
-        questions = call_gemini(cfg["exam"], cfg["subject"], cfg["count"], avoid_list)
-        avoid_list.extend(q["q_en"] for q in questions)
+        set_id = f"daily-{today_str}-{cfg['slug']}"
+        if set_id in completed_ids:
+            print(f"[{idx + 1}/{len(DAILY_SUBJECTS)}] Skipping {cfg['subject']} (already generated today).")
+            continue
 
-        generated_sets.append({
-            "id": f"daily-{today_str}-{cfg['slug']}",
-            "type": "daily",
-            "date": today_str,
-            "exam": cfg["exam"],
-            "subject": cfg["subject"],
-            "title": f"Daily {cfg['subject']} ({today_str})",
-            "durationMin": cfg["count"],
-            "marksPerQ": 1,
-            "negativeMark": cfg["negativeMark"],
-            "questions": questions,
-        })
+        print(f"[{idx + 1}/{len(DAILY_SUBJECTS)}] Generating {cfg['subject']} ({cfg['count']} Qs)...")
+        try:
+            questions = generate_subject_chunked(cfg["exam"], cfg["subject"], cfg["count"], avoid_list)
+            generated_sets.append({
+                "id": set_id,
+                "type": "daily",
+                "date": today_str,
+                "exam": cfg["exam"],
+                "subject": cfg["subject"],
+                "title": f"Daily {cfg['subject']} ({today_str})",
+                "durationMin": cfg["count"],
+                "marksPerQ": 1,
+                "negativeMark": cfg["negativeMark"],
+                "questions": questions,
+            })
+            # Save immediately after each subject succeeds
+            save_progress(out_file, today_str, ist, generated_sets)
+            print(f"  -> Saved progress ({len(generated_sets)}/{len(DAILY_SUBJECTS)} sets).")
+        except Exception as e:
+            failures += 1
+            print(f"  -> WARNING: Could not finish {cfg['subject']}: {e}")
 
         if idx < len(DAILY_SUBJECTS) - 1:
-            time.sleep(5)
+            time.sleep(3)
 
-    daily_payload = {
-        "date": today_str,
-        "generated_at_ist": datetime.datetime.now(ist).isoformat(),
-        "sets": generated_sets,
-    }
-    out_file.write_text(json.dumps(daily_payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Saved {out_file}")
+    if not generated_sets:
+        raise RuntimeError("No sets could be generated today. Please re-run later.")
 
-    all_dates = sorted([f.stem for f in DAILY_DIR.glob("*.json")], reverse=True)[:30]
-    index_payload = {
-        "updated_at": today_str,
-        "daily_dates": all_dates,
-    }
-    INDEX_FILE.write_text(json.dumps(index_payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Updated {INDEX_FILE} with {len(all_dates)} daily archives.")
+    print(f"Done! {len(generated_sets)}/{len(DAILY_SUBJECTS)} sets saved for {today_str}.")
+    if failures:
+        print(f"Note: {failures} subject(s) skipped due to API load; next run will automatically fill them in.")
 
 
 if __name__ == "__main__":
