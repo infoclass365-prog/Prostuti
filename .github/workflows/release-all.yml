@@ -1,0 +1,136 @@
+name: Release Prostuti (All Platforms)
+
+on:
+  push:
+    tags:
+      - "v*.*.*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag (e.g., v1.0.1)"
+        required: true
+        default: "v1.0.1"
+
+permissions:
+  contents: write
+
+jobs:
+  build-android:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Set up Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: "temurin"
+          java-version: "17"
+
+      - name: Install dependencies (skip Electron binary)
+        env:
+          ELECTRON_SKIP_BINARY_DOWNLOAD: "1"
+        run: npm install
+
+      - name: Add Android platform if missing
+        run: |
+          if [ ! -d "android" ]; then
+            npx cap add android
+          fi
+
+      - name: Generate Android icons
+        run: |
+          if [ -f "resources/icon.png" ]; then
+            npx capacitor-assets generate --android --iconBackgroundColor "#0f172a"
+          fi
+
+      - name: Sync Capacitor Android
+        run: npx cap sync android
+
+      - name: Build Debug APK & Release AAB
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug bundleRelease
+
+      - name: Rename Android outputs for Release
+        run: |
+          mkdir -p release-android
+          cp android/app/build/outputs/apk/debug/*.apk release-android/Prostuti-Android.apk
+          cp android/app/build/outputs/bundle/release/*.aab release-android/Prostuti-PlayStore.aab
+
+      - name: Upload Android artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-android
+          path: release-android/*
+
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Build Windows EXE, MSI, and MS Store APPX
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: false
+        run: npm run build:win
+
+      - name: Upload Windows artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-windows
+          path: |
+            dist/*.exe
+            dist/*.msi
+            dist/*.appx
+
+  publish-release:
+    needs: [build-android, build-windows]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download all platform installers
+        uses: actions/download-artifact@v4
+        with:
+          path: release-files
+          merge-multiple: true
+
+      - name: List files to publish
+        run: ls -la release-files
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v3
+        with:
+          tag_name: ${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.ref_name }}
+          name: "প্রস্তুতি (Prostuti) ${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.ref_name }}"
+          generate_release_notes: true
+          fail_on_unmatched_files: true
+          body: |
+            ### Download প্রস্তুতি (Prostuti)
+            - **Android Phone (Direct Install):** Download `Prostuti-Android.apk`
+            - **Google Play Store Bundle:** `Prostuti-PlayStore.aab`
+            - **Windows PC Installer:** Download `Prostuti Setup *.exe` or `Prostuti *.msi`
+            - **Microsoft Store Package:** `Prostuti *.appx`
+
+            *15-day free trial included. Tap **Unlock Lifetime (WhatsApp)** inside the app to activate permanently.*
+          files: |
+            release-files/*.apk
+            release-files/*.aab
+            release-files/*.exe
+            release-files/*.msi
+            release-files/*.appx
