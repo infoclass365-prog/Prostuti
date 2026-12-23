@@ -24,6 +24,99 @@ const state = {
   lastSyncedDate: null
 };
 
+// ================= QUESTION BANK & SHUFFLE HELPERS (NO API KEY NEEDED) =================
+function shuffleArray(arr) {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+function getMasterQuestionPool() {
+  const seen = new Set();
+  const pool = [];
+  const allSources = [...DAILY_SETS, ...PYQ_SETS, ...state.customPyqSets, ...state.customSets];
+
+  allSources.forEach(s => {
+    (s.questions || []).forEach(q => {
+      const key = getQuestionKey(q);
+      if (!seen.has(key)) {
+        seen.add(key);
+        pool.push({
+          ...q,
+          _examTag: s.exam || "",
+          _subjectTag: s.subject || q.section || "General"
+        });
+      }
+    });
+  });
+  return pool;
+}
+
+function assembleOfflineMockQuestions(blueprint, scaleFactor = 1) {
+  const pool = shuffleArray(getMasterQuestionPool());
+  if (!pool.length) return [];
+
+  const assembled = [];
+  const usedKeys = new Set();
+
+  blueprint.sections.forEach(sec => {
+    const targetCount = Math.max(1, Math.round(sec.count * scaleFactor));
+    const secLower = sec.name.toLowerCase();
+
+    // 1. Prefer questions matching section name
+    const matched = pool.filter(q => {
+      const k = getQuestionKey(q);
+      if (usedKeys.has(k)) return false;
+      const text = `${q.section || ""} ${q._subjectTag || ""}`.toLowerCase();
+      return text.includes(secLower) || secLower.split(/[\s&,/]+/).some(w => w.length > 3 && text.includes(w));
+    });
+
+    const picked = [];
+    matched.slice(0, targetCount).forEach(q => {
+      usedKeys.add(getQuestionKey(q));
+      picked.push({ ...q, section: sec.name });
+    });
+
+    // 2. Fill remaining slots from unused pool
+    if (picked.length < targetCount) {
+      for (const q of pool) {
+        if (picked.length >= targetCount) break;
+        const k = getQuestionKey(q);
+        if (!usedKeys.has(k)) {
+          usedKeys.add(k);
+          picked.push({ ...q, section: sec.name });
+        }
+      }
+    }
+
+    assembled.push(...picked);
+  });
+
+  return assembled;
+}
+
+function assembleOfflineCustomQuestions(exam, topic, count) {
+  const pool = shuffleArray(getMasterQuestionPool());
+  if (!pool.length) return [];
+
+  const topicWords = topic.toLowerCase().split(/[\s,&/-]+/).filter(w => w.length > 2);
+  const examLower = exam.toLowerCase().split(" ")[0];
+
+  const scored = pool.map(q => {
+    const hay = `${q.q_en || ""} ${q.q_bn || ""} ${q.section || ""} ${q._subjectTag || ""} ${q._examTag || ""}`.toLowerCase();
+    let score = 0;
+    topicWords.forEach(w => { if (hay.includes(w)) score += 3; });
+    if (examLower && hay.includes(examLower)) score += 1;
+    return { q, score };
+  });
+
+  scored.sort((a, b) => b.score - a.score);
+  return scored.slice(0, Math.min(count, scored.length)).map(item => ({ ...item.q }));
+}
+
 // ================= BOOKMARK & MISTAKES HELPERS =================
 function getQuestionKey(q) {
   return `${(q.q_en || "").trim().toLowerCase()}|${(q.q_bn || "").trim().toLowerCase()}`.slice(0, 180);
@@ -157,28 +250,6 @@ document.getElementById("global-lang").addEventListener("change", e => {
   }
 });
 
-// ================= AI KEY SETTINGS =================
-document.getElementById("open-ai-settings").addEventListener("click", () => {
-  const currentKey = AI_CONFIG.getKey();
-  const currentModel = AI_CONFIG.getModel();
-  const newKey = prompt(
-    `Enter your Gemini API Key (saved locally on this device only).\nCurrent model: ${currentModel}`,
-    currentKey
-  );
-  if (newKey !== null) {
-    AI_CONFIG.setKey(newKey);
-    const modelChoice = prompt(
-      "Choose free-tier model:\n1 = gemini-3.8-flash (Recommended)\n2 = gemini-3.5-flash-lite (Fastest / higher quota)\n3 = gemini-4-hydrogen",
-      currentModel === "gemini-3.5-flash-lite" ? "2" : currentModel === "gemini-4-hydrogen" ? "3" : "1"
-    );
-    if (modelChoice === "2") AI_CONFIG.setModel("gemini-3.5-flash-lite");
-    else if (modelChoice === "3") AI_CONFIG.setModel("gemini-4-hydrogen");
-    else AI_CONFIG.setModel("gemini-3.8-flash");
-    renderAllTabs();
-    alert(`Saved! Active model: ${AI_CONFIG.getModel()}`);
-  }
-});
-
 function closeOverlays() {
   clearInterval(state.timerId);
   state.activeExam = null;
@@ -224,21 +295,20 @@ function renderDailyTab() {
   `;
 }
 
-// ================= TAB 2: FULL-LENGTH MOCK TEST =================
+// ================= TAB 2: FULL-LENGTH MOCK TEST (100% OFFLINE / NO API KEY) =================
 function renderFullMockTab() {
   const el = document.getElementById("tab-fullmock");
+  const poolSize = getMasterQuestionPool().length;
+
   el.innerHTML = `
     <div class="section-header">
       <h2>Full-Length Mock Test Simulator (CBT)</h2>
-      <span class="badge purple">Live AI Chunked Assembly</span>
-    </div>
-    <div id="fm-status" class="card hidden" style="margin-bottom:16px;border-color:var(--primary);background:#eff6ff;">
-      <strong id="fm-status-text">Generating Full Mock Test...</strong>
+      <span class="badge green">Instant Offline • ${poolSize} Qs Ready</span>
     </div>
     <div class="grid">
       ${EXAM_BLUEPRINTS.map(bp => `
         <div class="card">
-          <div><span class="badge">${bp.exam}</span> <span class="badge purple">${bp.totalQuestions} Qs</span></div>
+          <div><span class="badge">${bp.exam}</span> <span class="badge purple">${bp.totalQuestions} Qs Pattern</span></div>
           <h3>${bp.name}</h3>
           <div class="meta">
             <span>Duration: ${bp.durationMin} min</span>
@@ -248,9 +318,9 @@ function renderFullMockTab() {
             <strong>Sections:</strong> ${bp.sections.map(s => `${s.name} (${s.count})`).join(", ")}
           </div>
           <div class="btn-row">
-            <button class="btn btn-primary" onclick="generateAndLaunchFullMock('${bp.id}', 1, 'strict')">AI Full (${bp.totalQuestions} Qs)</button>
-            <button class="btn btn-success" onclick="generateAndLaunchFullMock('${bp.id}', 0.25, 'strict')">AI Mini (${Math.round(bp.totalQuestions * 0.25)} Qs)</button>
-            <button class="btn btn-outline" onclick="launchFullMockDemo('${bp.id}', 'practice')">Quick Demo</button>
+            <button class="btn btn-primary" onclick="launchFullMock('${bp.id}', 1, 'strict')">Start Full Mock</button>
+            <button class="btn btn-success" onclick="launchFullMock('${bp.id}', 0.25, 'strict')">Start Mini Mock</button>
+            <button class="btn btn-outline" onclick="launchFullMock('${bp.id}', 0.25, 'practice')">Practice Mode</button>
           </div>
         </div>
       `).join("")}
@@ -258,70 +328,41 @@ function renderFullMockTab() {
   `;
 }
 
-async function generateAndLaunchFullMock(blueprintId, scaleFactor, mode) {
+function launchFullMock(blueprintId, scaleFactor, mode) {
   const bp = EXAM_BLUEPRINTS.find(b => b.id === blueprintId);
   if (!bp) return;
 
-  const statusBox = document.getElementById("fm-status");
-  const statusText = document.getElementById("fm-status-text");
-  statusBox.classList.remove("hidden");
-
-  try {
-    const questions = await generateFullLengthMockAI(bp, scaleFactor, msg => {
-      statusText.textContent = msg;
-    });
-
-    const label = scaleFactor === 1 ? "Full Mock" : "Mini Mock";
-    const newSet = {
-      id: `ai-mock-${bp.id}-${Date.now()}`,
-      type: "custom",
-      exam: bp.exam,
-      subject: label,
-      title: `${bp.name} — AI ${label} (${questions.length} Qs)`,
-      durationMin: Math.max(15, Math.round(bp.durationMin * scaleFactor)),
-      marksPerQ: bp.marksPerQ,
-      negativeMark: bp.negativeMark,
-      questions
-    };
-
-    state.customSets.unshift(newSet);
-    localStorage.setItem("exammcq_custom_sets", JSON.stringify(state.customSets));
-    statusBox.classList.add("hidden");
-    renderAllTabs();
-    startExam(newSet, mode);
-  } catch (err) {
-    statusBox.classList.add("hidden");
-    alert(err.message);
+  const questions = assembleOfflineMockQuestions(bp, scaleFactor);
+  if (!questions.length) {
+    alert("No questions available yet. Please sync Daily Sets or import a PYQ paper first.");
+    return;
   }
-}
 
-function launchFullMockDemo(blueprintId, mode) {
-  const bp = EXAM_BLUEPRINTS.find(b => b.id === blueprintId);
-  const pool = [...DAILY_SETS, ...PYQ_SETS].flatMap(s => s.questions);
-  const assembled = [];
-  bp.sections.forEach((sec, sIdx) => {
-    for (let i = 0; i < 2; i++) {
-      assembled.push({ ...pool[(sIdx * 2 + i) % pool.length], section: sec.name });
-    }
-  });
-  startExam({
-    id: `demo-${bp.id}`,
-    title: `${bp.name} — Quick Demo`,
+  const label = scaleFactor === 1 ? "Full Mock" : "Mini Mock";
+  const newSet = {
+    id: `mock-${bp.id}-${Date.now()}`,
+    type: "custom",
     exam: bp.exam,
-    durationMin: bp.durationMin,
+    subject: label,
+    title: `${bp.name} — ${label} (${questions.length} Qs)`,
+    durationMin: Math.max(10, Math.round(questions.length * 0.9)),
     marksPerQ: bp.marksPerQ,
     negativeMark: bp.negativeMark,
-    questions: assembled
-  }, mode);
+    questions
+  };
+
+  startExam(newSet, mode);
 }
 
-// ================= TAB 3: CUSTOM MAKER =================
+// ================= TAB 3: CUSTOM MAKER (100% OFFLINE / NO API KEY) =================
 function renderCustomTab() {
   const el = document.getElementById("tab-custom");
+  const poolSize = getMasterQuestionPool().length;
+
   el.innerHTML = `
     <div class="section-header">
-      <h2>Custom Exam &amp; Topic MCQ Maker</h2>
-      <span class="badge green">Live Gemini AI (${AI_CONFIG.getModel()})</span>
+      <h2>Custom Exam &amp; Topic Test Maker</h2>
+      <span class="badge green">Instant Offline • ${poolSize} Qs Bank</span>
     </div>
     <div class="card" style="margin-bottom:16px;">
       <div class="form-grid">
@@ -336,25 +377,17 @@ function renderCustomTab() {
           </select>
         </div>
         <div class="field">
-          <label>Subject / Topic</label>
-          <input id="cm-topic" type="text" placeholder="e.g., Indian Constitution Articles 12-35" />
+          <label>Subject / Topic Keyword</label>
+          <input id="cm-topic" type="text" placeholder="e.g., History, Science, Polity, Pedagogy" />
         </div>
         <div class="field">
           <label>Question Count</label>
           <select id="cm-count">
             <option value="10">10 Questions</option>
             <option value="20">20 Questions</option>
-            <option value="50">50 Questions (Chunked)</option>
-            <option value="100">100 Questions (Chunked)</option>
-          </select>
-        </div>
-        <div class="field">
-          <label>Difficulty</label>
-          <select id="cm-diff">
-            <option value="Exam-Level">Exam-Level</option>
-            <option value="Easy">Easy</option>
-            <option value="Moderate">Moderate</option>
-            <option value="Hard">Hard / Conceptual</option>
+            <option value="30">30 Questions</option>
+            <option value="50">50 Questions</option>
+            <option value="100">100 Questions</option>
           </select>
         </div>
         <div class="field">
@@ -368,21 +401,16 @@ function renderCustomTab() {
         </div>
       </div>
       <div class="field" style="margin-top:8px;">
-        <label>Optional: Paste Study Notes (AI will make MCQs from your text)</label>
-        <textarea id="cm-notes" rows="3" placeholder="Paste any paragraph, syllabus, or current affairs notes..."></textarea>
+        <label>Optional: Paste Custom MCQ JSON Array (Instant Offline Import)</label>
+        <textarea id="cm-json" rows="2" placeholder="Leave blank to auto-build from Prostuti's question bank, or paste a JSON array..."></textarea>
       </div>
-      <div class="field" style="margin-top:8px;">
-        <label>Or Paste Custom PYQ / MCQ JSON Array (Instant Offline Import)</label>
-        <textarea id="cm-json" rows="2" placeholder="Optional: Paste JSON array to import without using AI..."></textarea>
-      </div>
-      <div id="cm-progress" class="hidden" style="color:var(--primary);font-weight:600;font-size:14px;"></div>
       <div class="btn-row">
-        <button class="btn btn-primary" id="cm-gen-btn" onclick="handleCustomCreate()">Generate with Gemini AI</button>
+        <button class="btn btn-primary" onclick="handleCustomCreate()">Create Custom Mock Test</button>
       </div>
     </div>
 
     ${state.customSets.length ? `
-      <h3 style="margin-bottom:10px;">Your Saved AI &amp; Custom Sets (${state.customSets.length})</h3>
+      <h3 style="margin-bottom:10px;">Your Saved Custom Sets (${state.customSets.length})</h3>
       <div class="grid">
         ${state.customSets.map(s => `
           <div class="card">
@@ -391,6 +419,7 @@ function renderCustomTab() {
             <div class="btn-row">
               <button class="btn btn-primary" onclick="startExamById('${s.id}', 'strict')">Start Mock</button>
               <button class="btn btn-outline" onclick="openStudyMode('${s.id}')">Study</button>
+              <button class="btn btn-outline" style="color:var(--red);" onclick="deleteCustomSet('${s.id}')">Delete</button>
             </div>
           </div>
         `).join("")}
@@ -399,43 +428,28 @@ function renderCustomTab() {
   `;
 }
 
-async function handleCustomCreate() {
+function handleCustomCreate() {
   const exam = document.getElementById("cm-exam").value;
   const topic = document.getElementById("cm-topic").value.trim() || "Mixed General Studies";
   const count = parseInt(document.getElementById("cm-count").value, 10);
-  const difficulty = document.getElementById("cm-diff").value;
   const neg = parseFloat(document.getElementById("cm-neg").value);
-  const notes = document.getElementById("cm-notes").value.trim();
   const rawJson = document.getElementById("cm-json").value.trim();
-  const prog = document.getElementById("cm-progress");
-  const btn = document.getElementById("cm-gen-btn");
 
   let questions = [];
   if (rawJson) {
     try {
       questions = JSON.parse(rawJson);
       if (!Array.isArray(questions) || !questions.length) throw new Error("Empty array");
-    } catch (err) {
+    } catch {
       alert("Invalid JSON format.");
       return;
     }
   } else {
-    btn.disabled = true;
-    prog.classList.remove("hidden");
-    prog.textContent = "Contacting Gemini AI...";
-    try {
-      questions = await generateCustomMcqSet({
-        exam, topic, count, difficulty, notes,
-        onProgress: msg => { prog.textContent = msg; }
-      });
-    } catch (err) {
-      alert(err.message);
-      btn.disabled = false;
-      prog.classList.add("hidden");
+    questions = assembleOfflineCustomQuestions(exam, topic, count);
+    if (!questions.length) {
+      alert("No questions available yet. Please sync Daily Sets or import a PYQ paper first.");
       return;
     }
-    btn.disabled = false;
-    prog.classList.add("hidden");
   }
 
   const newSet = {
@@ -453,7 +467,14 @@ async function handleCustomCreate() {
   state.customSets.unshift(newSet);
   localStorage.setItem("exammcq_custom_sets", JSON.stringify(state.customSets));
   renderAllTabs();
-  alert(`Generated ${questions.length} bilingual MCQs! You can now take the mock test or export PDF/TXT.`);
+  startExam(newSet, "strict");
+}
+
+function deleteCustomSet(id) {
+  if (!confirm("Delete this custom set?")) return;
+  state.customSets = state.customSets.filter(s => s.id !== id);
+  localStorage.setItem("exammcq_custom_sets", JSON.stringify(state.customSets));
+  renderAllTabs();
 }
 
 // ================= TAB 4: PYQ LIBRARY + BULK IMPORTER =================
@@ -469,7 +490,7 @@ function renderPyqTab() {
 
     <div class="card" style="margin-bottom:18px;border-color:#cbd5e1;">
       <div class="section-header" style="margin-bottom:4px;">
-        <h3>Bulk PYQ Text-to-JSON Importer</h3>
+        <h3>Bulk PYQ Text Importer (Offline)</h3>
         <button class="btn btn-outline" onclick="loadPyqSampleText()" style="padding:5px 10px;font-size:12px;">Load Sample Format</button>
       </div>
       <div class="form-grid">
@@ -502,13 +523,11 @@ function renderPyqTab() {
         </div>
       </div>
       <div class="field" style="margin-top:8px;">
-        <label>Paste Previous Year Paper Text (English, Bengali, or Raw PDF Copy-Paste)</label>
-        <textarea id="pyq-imp-text" rows="6" placeholder="1. Question text...&#10;A) Option 1&#10;B) Option 2&#10;C) Option 3&#10;D) Option 4&#10;Answer: B&#10;Explanation: ..."></textarea>
+        <label>Paste Previous Year Paper Text (English or Bengali)</label>
+        <textarea id="pyq-imp-text" rows="5" placeholder="1. Question text...&#10;A) Option 1&#10;B) Option 2&#10;C) Option 3&#10;D) Option 4&#10;Answer: B&#10;Explanation: ..."></textarea>
       </div>
-      <div id="pyq-imp-status" class="hidden" style="color:var(--primary);font-weight:600;font-size:14px;"></div>
       <div class="btn-row">
-        <button class="btn btn-primary" onclick="handlePyqImport(false)">Convert Offline (Instant)</button>
-        <button class="btn btn-purple" id="pyq-ai-btn" onclick="handlePyqImport(true)">AI Parse, Solve &amp; Translate (Bilingual)</button>
+        <button class="btn btn-primary" onclick="handlePyqImport()">Import Paper (Instant Offline)</button>
       </div>
     </div>
 
@@ -544,14 +563,12 @@ function loadPyqSampleText() {
   }
 }
 
-async function handlePyqImport(useAI) {
+function handlePyqImport() {
   const exam = document.getElementById("pyq-imp-exam").value;
   const year = parseInt(document.getElementById("pyq-imp-year").value, 10) || new Date().getFullYear();
   const title = document.getElementById("pyq-imp-title").value.trim() || `${exam} ${year} Previous Year Paper`;
   const neg = parseFloat(document.getElementById("pyq-imp-neg").value);
   const rawText = document.getElementById("pyq-imp-text").value.trim();
-  const statusEl = document.getElementById("pyq-imp-status");
-  const aiBtn = document.getElementById("pyq-ai-btn");
 
   if (!rawText) {
     alert("Please paste question paper text first.");
@@ -559,20 +576,7 @@ async function handlePyqImport(useAI) {
   }
 
   try {
-    let questions = [];
-    if (useAI) {
-      aiBtn.disabled = true;
-      statusEl.classList.remove("hidden");
-      statusEl.textContent = "Sending pasted paper to Gemini AI...";
-      questions = await parsePyqTextWithAI(rawText, `${exam} ${year}`, msg => {
-        statusEl.textContent = msg;
-      });
-      aiBtn.disabled = false;
-      statusEl.classList.add("hidden");
-    } else {
-      questions = parsePyqTextOffline(rawText, `${exam} PYQ`);
-    }
-
+    const questions = parsePyqTextOffline(rawText, `${exam} PYQ`);
     const newPyq = {
       id: `pyq-imp-${Date.now()}`,
       type: "pyq",
@@ -592,8 +596,6 @@ async function handlePyqImport(useAI) {
     renderAllTabs();
     alert(`Imported ${questions.length} solved PYQ questions! Ready for Mock Test, Study Mode, and PDF/TXT Export.`);
   } catch (err) {
-    aiBtn.disabled = false;
-    statusEl.classList.add("hidden");
     alert(err.message);
   }
 }
@@ -968,7 +970,6 @@ function submitExam(auto) {
 
   saveReviewBanks();
 
-  // Save attempt to Performance Analytics & Score History
   const posMarks = correct * ex.set.marksPerQ;
   const negDeducted = wrong * ex.set.negativeMark;
   const netScore = (posMarks - negDeducted).toFixed(2);
@@ -1225,7 +1226,6 @@ async function loadRemoteDailySets(isManual = false) {
   renderDailyTab();
 }
 
-// Auto-refresh if the user reopens the installed APK on a new morning
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "visible" && state.lastSyncedDate !== getTodayIST()) {
     loadRemoteDailySets(false);
