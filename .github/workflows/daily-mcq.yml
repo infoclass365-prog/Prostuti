@@ -2,9 +2,9 @@ name: Daily Bilingual MCQ Generator
 
 on:
   schedule:
-    # 00:30 UTC = 06:00 AM IST every day
-    - cron: "30 0 * * *"
-  workflow_dispatch: # Allows manual 1-click run anytime from GitHub Actions tab
+    - cron: "30 0 * * *"  # 06:00 AM IST
+    - cron: "0 1 * * *"   # 06:30 AM IST (backup run to finish any subject skipped due to 503)
+  workflow_dispatch:      # Allows manual 1-click run anytime from GitHub Actions tab
 
 permissions:
   contents: write
@@ -25,7 +25,7 @@ jobs:
       - name: Generate daily subject-wise bilingual MCQs
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: "gemini-3.8-flash"
+          GEMINI_MODEL: "gemini-3.5-flash-lite"
         run: python scripts/generate_daily.py
 
       - name: Commit and push daily JSON sets
