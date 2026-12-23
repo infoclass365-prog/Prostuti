@@ -11,6 +11,7 @@ const DAILY_CACHE_KEY = "prostuti_daily_cache_v1";
 const state = {
   lang: "bilingual",
   customSets: JSON.parse(localStorage.getItem("exammcq_custom_sets") || "[]"),
+  customPyqSets: JSON.parse(localStorage.getItem("prostuti_custom_pyq_sets") || "[]"),
   activeExam: null,
   timerId: null,
   syncStatus: "Checking for today's sets...",
@@ -18,7 +19,7 @@ const state = {
 };
 
 function getAllSets() {
-  return [...DAILY_SETS, ...PYQ_SETS, ...state.customSets];
+  return [...DAILY_SETS, ...PYQ_SETS, ...state.customPyqSets, ...state.customSets];
 }
 
 // Language Helpers for UI
@@ -349,31 +350,160 @@ async function handleCustomCreate() {
   alert(`Generated ${questions.length} bilingual MCQs! You can now take the mock test or export PDF/TXT.`);
 }
 
-// ================= TAB 4: PYQ LIBRARY =================
+// ================= TAB 4: PYQ LIBRARY + BULK IMPORTER =================
 function renderPyqTab() {
   const el = document.getElementById("tab-pyq");
+  const allPyqs = [...state.customPyqSets, ...PYQ_SETS];
+
   el.innerHTML = `
     <div class="section-header">
       <h2>Previous Year Question Papers (PYQ) with Solutions</h2>
-      <span class="badge amber">Solved Archive</span>
+      <span class="badge amber">Solved Archive (${allPyqs.length})</span>
     </div>
+
+    <!-- Bulk PYQ Importer Card -->
+    <div class="card" style="margin-bottom:18px;border-color:#cbd5e1;">
+      <div class="section-header" style="margin-bottom:4px;">
+        <h3>Bulk PYQ Text-to-JSON Importer</h3>
+        <button class="btn btn-outline" onclick="loadPyqSampleText()" style="padding:5px 10px;font-size:12px;">Load Sample Format</button>
+      </div>
+      <div class="form-grid">
+        <div class="field">
+          <label>Exam</label>
+          <select id="pyq-imp-exam">
+            <option value="WBPSC">WBPSC (WBCS / Clerkship / Misc)</option>
+            <option value="SSC">SSC (CGL / CHSL / MTS / GD)</option>
+            <option value="Rail">Railway (RRB NTPC / Group D)</option>
+            <option value="WB TET">WB Primary TET</option>
+            <option value="Other">Other Competitive Exam</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Year</label>
+          <input id="pyq-imp-year" type="number" value="2024" min="2000" max="2030" />
+        </div>
+        <div class="field">
+          <label>Paper Title</label>
+          <input id="pyq-imp-title" type="text" placeholder="e.g., WBCS Prelims 2024 Shift 1" />
+        </div>
+        <div class="field">
+          <label>Negative Marking</label>
+          <select id="pyq-imp-neg">
+            <option value="0.25">-0.25 (WBPSC)</option>
+            <option value="0.5">-0.50 (SSC)</option>
+            <option value="0.33">-0.33 (Rail)</option>
+            <option value="0">0 (WB TET / None)</option>
+          </select>
+        </div>
+      </div>
+      <div class="field" style="margin-top:8px;">
+        <label>Paste Previous Year Paper Text (English, Bengali, or Raw PDF Copy-Paste)</label>
+        <textarea id="pyq-imp-text" rows="6" placeholder="1. Question text...&#10;A) Option 1&#10;B) Option 2&#10;C) Option 3&#10;D) Option 4&#10;Answer: B&#10;Explanation: ..."></textarea>
+      </div>
+      <div id="pyq-imp-status" class="hidden" style="color:var(--primary);font-weight:600;font-size:14px;"></div>
+      <div class="btn-row">
+        <button class="btn btn-primary" onclick="handlePyqImport(false)">Convert Offline (Instant)</button>
+        <button class="btn btn-purple" id="pyq-ai-btn" onclick="handlePyqImport(true)">AI Parse, Solve &amp; Translate (Bilingual)</button>
+      </div>
+    </div>
+
+    <!-- Saved & Built-in PYQ Papers -->
     <div class="grid">
-      ${PYQ_SETS.map(s => `
+      ${allPyqs.map(s => `
         <div class="card">
-          <div><span class="badge">${s.exam}</span> <span class="badge amber">${s.year}</span></div>
+          <div>
+            <span class="badge">${s.exam}</span>
+            <span class="badge amber">${s.year || "PYQ"}</span>
+            ${s.isUserImported ? `<span class="badge green">Imported</span>` : ""}
+          </div>
           <h3>${s.title}</h3>
           <div class="meta">
             <span>${s.questions.length} Solved Qs</span>
-            <span>Negative: -${s.negativeMark}</span>
+            <span>${s.durationMin} min • Negative: -${s.negativeMark}</span>
           </div>
           <div class="btn-row">
             <button class="btn btn-primary" onclick="startExamById('${s.id}', 'strict')">Attempt as Mock</button>
-            <button class="btn btn-success" onclick="openStudyMode('${s.id}')">Study with Solutions</button>
+            <button class="btn btn-success" onclick="openStudyMode('${s.id}')">Study</button>
+            <button class="btn btn-outline" onclick="exportPyqJsonById('${s.id}')">.JSON</button>
+            ${s.isUserImported ? `<button class="btn btn-outline" style="color:var(--red);" onclick="deleteImportedPyq('${s.id}')">Delete</button>` : ""}
           </div>
         </div>
       `).join("")}
     </div>
   `;
+}
+
+function loadPyqSampleText() {
+  document.getElementById("pyq-imp-text").value = PYQ_SAMPLE_TEXT;
+  if (!document.getElementById("pyq-imp-title").value.trim()) {
+    document.getElementById("pyq-imp-title").value = "WBPSC Sample Imported Paper";
+  }
+}
+
+async function handlePyqImport(useAI) {
+  const exam = document.getElementById("pyq-imp-exam").value;
+  const year = parseInt(document.getElementById("pyq-imp-year").value, 10) || new Date().getFullYear();
+  const title = document.getElementById("pyq-imp-title").value.trim() || `${exam} ${year} Previous Year Paper`;
+  const neg = parseFloat(document.getElementById("pyq-imp-neg").value);
+  const rawText = document.getElementById("pyq-imp-text").value.trim();
+  const statusEl = document.getElementById("pyq-imp-status");
+  const aiBtn = document.getElementById("pyq-ai-btn");
+
+  if (!rawText) {
+    alert("Please paste question paper text first.");
+    return;
+  }
+
+  try {
+    let questions = [];
+    if (useAI) {
+      aiBtn.disabled = true;
+      statusEl.classList.remove("hidden");
+      statusEl.textContent = "Sending pasted paper to Gemini AI...";
+      questions = await parsePyqTextWithAI(rawText, `${exam} ${year}`, msg => {
+        statusEl.textContent = msg;
+      });
+      aiBtn.disabled = false;
+      statusEl.classList.add("hidden");
+    } else {
+      questions = parsePyqTextOffline(rawText, `${exam} PYQ`);
+    }
+
+    const newPyq = {
+      id: `pyq-imp-${Date.now()}`,
+      type: "pyq",
+      isUserImported: true,
+      year,
+      exam,
+      subject: `${exam} ${year} Solved`,
+      title,
+      durationMin: Math.max(10, Math.round(questions.length * 0.9)),
+      marksPerQ: 1,
+      negativeMark: neg,
+      questions
+    };
+
+    state.customPyqSets.unshift(newPyq);
+    localStorage.setItem("prostuti_custom_pyq_sets", JSON.stringify(state.customPyqSets));
+    renderAllTabs();
+    alert(`Imported ${questions.length} solved PYQ questions! Ready for Mock Test, Study Mode, and PDF/TXT Export.`);
+  } catch (err) {
+    aiBtn.disabled = false;
+    statusEl.classList.add("hidden");
+    alert(err.message);
+  }
+}
+
+function exportPyqJsonById(id) {
+  const setObj = getAllSets().find(s => s.id === id);
+  if (setObj) downloadPyqJson(setObj);
+}
+
+function deleteImportedPyq(id) {
+  if (!confirm("Delete this imported PYQ paper from this device?")) return;
+  state.customPyqSets = state.customPyqSets.filter(s => s.id !== id);
+  localStorage.setItem("prostuti_custom_pyq_sets", JSON.stringify(state.customPyqSets));
+  renderAllTabs();
 }
 
 // ================= TAB 5: EXPORT STUDIO =================
@@ -768,7 +898,6 @@ async function loadRemoteDailySets(isManual = false) {
         ? `Synced Live (${state.lastSyncedDate})`
         : `Loaded Bundled (${state.lastSyncedDate})`;
 
-      // Persist to offline cache for next launch
       try {
         localStorage.setItem(DAILY_CACHE_KEY, JSON.stringify({
           updated_at: state.lastSyncedDate,
@@ -783,7 +912,6 @@ async function loadRemoteDailySets(isManual = false) {
     }
   }
 
-  // All network/local sources unavailable — stay gracefully on cache or built-in sets
   if (state.lastSyncedDate) {
     state.syncStatus = `Offline — Using Cached Sets (${state.lastSyncedDate})`;
   } else {
