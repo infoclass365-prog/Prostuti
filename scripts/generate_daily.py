@@ -1,283 +1,213 @@
-import datetime
-import html
 import json
 import os
 import re
 import time
 import urllib.error
 import urllib.request
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-# Configuration
 API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-PRIMARY_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
+if not API_KEY:
+    raise RuntimeError("Missing GEMINI_API_KEY environment variable.")
 
-# Fastest / highest-availability models first, then heavier models as fallback
-FALLBACK_MODELS = [
-    PRIMARY_MODEL,
+# Current Gemini API models with automatic fallback
+MODEL_CANDIDATES = [
     "gemini-3.5-flash-lite",
-    "gemini-2.5-flash-lite",
-    "gemini-2.5-flash",
     "gemini-3.8-flash",
     "gemini-4-hydrogen",
+    "gemini-flash-latest"
 ]
-MODELS_TO_TRY = list(dict.fromkeys(m for m in FALLBACK_MODELS if m))
 
-ROOT_DIR = Path(__file__).resolve().parent.parent
-DATA_DIR = ROOT_DIR / "www" / "data"
-DAILY_DIR = DATA_DIR / "daily"
-INDEX_FILE = DATA_DIR / "index.json"
-
-DAILY_SUBJECTS = [
+SUBJECTS = [
     {
-        "slug": "history-inm",
+        "id_prefix": "daily-ca",
+        "exam": "Current Affairs",
+        "subject": "Daily Current Affairs (India, World & West Bengal)",
+        "title_prefix": "Daily Current Affairs",
+        "negativeMark": 0.25,
+        "count": 10
+    },
+    {
+        "id_prefix": "daily-history",
         "exam": "WBPSC / SSC",
         "subject": "History & Indian National Movement",
-        "count": 10,
+        "title_prefix": "Daily History & Indian National Movement",
         "negativeMark": 0.25,
+        "count": 10
     },
     {
-        "slug": "general-science",
+        "id_prefix": "daily-science",
         "exam": "Rail / SSC / PSC",
         "subject": "General Science (Physics, Chemistry, Biology)",
-        "count": 10,
+        "title_prefix": "Daily General Science (Physics, Chemistry, Biology)",
         "negativeMark": 0.33,
+        "count": 10
     },
     {
-        "slug": "polity-gk",
+        "id_prefix": "daily-polity-geo",
         "exam": "WBCS / SSC",
         "subject": "Indian Polity, Geography & Static GK",
-        "count": 10,
+        "title_prefix": "Daily Indian Polity, Geography & Static GK",
         "negativeMark": 0.25,
+        "count": 10
     },
     {
-        "slug": "tet-pedagogy-evs",
+        "id_prefix": "daily-tet",
         "exam": "WB TET",
         "subject": "Child Development, Pedagogy & Environmental Studies",
-        "count": 10,
+        "title_prefix": "Daily Child Development, Pedagogy & Environmental Studies",
         "negativeMark": 0,
-    },
+        "count": 10
+    }
 ]
 
 
-def clean_text(val: str) -> str:
-    if not val:
-        return ""
-    text = html.unescape(str(val))
-    return re.sub(r"\s+", " ", text).strip()
+def get_ist_date_str():
+    ist = timezone(timedelta(hours=5, minutes=30))
+    return datetime.now(ist).strftime("%Y-%m-%d")
 
 
-def load_recent_questions(days: int = 7) -> list[str]:
-    seen = []
-    if not DAILY_DIR.exists():
-        return seen
-    files = sorted(DAILY_DIR.glob("*.json"), reverse=True)[:days]
-    for f in files:
-        try:
-            payload = json.loads(f.read_text(encoding="utf-8"))
-            for s in payload.get("sets", []):
-                for q in s.get("questions", []):
-                    if q.get("q_en"):
-                        seen.append(q["q_en"])
-        except Exception:
-            continue
-    return seen[-40:]
-
-
-def call_gemini_batch(exam: str, subject: str, count: int, avoid_list: list[str]) -> list[dict]:
-    if not API_KEY:
-        raise RuntimeError("GEMINI_API_KEY environment variable is missing.")
-
-    avoid_block = ""
-    if avoid_list:
-        avoid_block = "\nAvoid repeating these recent questions:\n- " + "\n- ".join(avoid_list[-20:])
-
-    prompt = f"""
-You are an expert competitive exam question setter for Indian government exams (WBPSC, WBCS, SSC, Railway RRB, WB Primary TET).
-
-Generate EXACTLY {count} factually accurate, exam-standard Multiple Choice Questions (MCQs).
-- Target Exam: {exam}
-- Subject: {subject}
-{avoid_block}
-
-STRICT RULES:
-1. Return ONLY a valid JSON array of {count} objects. No markdown fences or extra commentary.
-2. Every question MUST be bilingual: accurate English AND natural, grammatically correct Bengali (বাংলা).
-3. Use plain UTF-8 characters only. NEVER use HTML entities like &#39; or &quot;.
-4. Exact schema for each object:
-{{
-  "section": "{subject}",
-  "q_en": "Question in English",
-  "q_bn": "Question in Bengali",
-  "options_en": ["Option A", "Option B", "Option C", "Option D"],
-  "options_bn": ["বিকল্প ক", "বিকল্প খ", "বিকল্প গ", "বিকল্প ঘ"],
-  "answer": 0,
-  "exp_en": "Concise explanation in English",
-  "exp_bn": "সংক্ষিপ্ত ও স্পষ্ট ব্যাখ্যা বাংলায়"
-}}
-5. "answer" must be an integer 0, 1, 2, or 3.
-"""
-
-    body = json.dumps({
-        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+def call_gemini(prompt: str) -> str:
+    payload = {
+        "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
-            "temperature": 0.5,
-            "responseMimeType": "application/json",
-        },
-    }).encode("utf-8")
-
-    last_error = None
-
-    for model in MODELS_TO_TRY:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-        for attempt in range(1, 3):  # 2 fast attempts per model before switching
-            req = urllib.request.Request(
-                url,
-                data=body,
-                headers={
-                    "Content-Type": "application/json",
-                    "x-goog-api-key": API_KEY,
-                },
-                method="POST",
-            )
-            try:
-                with urllib.request.urlopen(req, timeout=120) as resp:
-                    data = json.loads(resp.read().decode("utf-8"))
-
-                raw_text = data["candidates"][0]["content"]["parts"][0]["text"].strip()
-                raw_text = re.sub(r"^```json\s*", "", raw_text, flags=re.IGNORECASE)
-                raw_text = re.sub(r"```$", "", raw_text).strip()
-
-                parsed = json.loads(raw_text)
-                if not isinstance(parsed, list) or not parsed:
-                    raise RuntimeError("Gemini returned empty or non-list JSON.")
-
-                cleaned = []
-                for q in parsed:
-                    opts_en = q.get("options_en", [])
-                    opts_bn = q.get("options_bn", [])
-                    ans = q.get("answer", 0)
-                    cleaned.append({
-                        "section": clean_text(q.get("section") or subject),
-                        "q_en": clean_text(q.get("q_en", "")),
-                        "q_bn": clean_text(q.get("q_bn", "")),
-                        "options_en": [clean_text(o) for o in opts_en[:4]] if len(opts_en) == 4 else ["A", "B", "C", "D"],
-                        "options_bn": [clean_text(o) for o in opts_bn[:4]] if len(opts_bn) == 4 else ["ক", "খ", "গ", "ঘ"],
-                        "answer": ans if isinstance(ans, int) and 0 <= ans <= 3 else 0,
-                        "exp_en": clean_text(q.get("exp_en", "")),
-                        "exp_bn": clean_text(q.get("exp_bn", "")),
-                    })
-                print(f"    -> Success using {model} (attempt {attempt}, {len(cleaned)} Qs)")
-                return cleaned
-
-            except urllib.error.HTTPError as e:
-                err_body = e.read().decode("utf-8", errors="ignore")
-                last_error = f"{model} HTTP {e.code}: {err_body[:200]}"
-                if e.code in (429, 500, 503):
-                    wait_sec = 8 * attempt
-                    print(f"    -> {model} busy (HTTP {e.code}), attempt {attempt}/2. Waiting {wait_sec}s...")
-                    time.sleep(wait_sec)
-                else:
-                    print(f"    -> {model} returned HTTP {e.code}, skipping model.")
-                    break
-            except Exception as e:
-                last_error = f"{model} error: {e}"
-                print(f"    -> {last_error} (attempt {attempt}/2)")
-                time.sleep(5)
-
-    raise RuntimeError(f"All models failed for batch. Last error: {last_error}")
-
-
-def generate_subject_chunked(exam: str, subject: str, total_count: int, avoid_list: list[str]) -> list[dict]:
-    """Generate in 5-question mini-batches to avoid timeouts."""
-    collected = []
-    batch_size = 5
-    while len(collected) < total_count:
-        needed = min(batch_size, total_count - len(collected))
-        print(f"  Requesting {needed} Qs ({len(collected)}/{total_count} done)...")
-        batch = call_gemini_batch(exam, subject, needed, avoid_list)
-        collected.extend(batch)
-        avoid_list.extend(q["q_en"] for q in batch)
-        if len(collected) < total_count:
-            time.sleep(3)
-    return collected[:total_count]
-
-
-def save_progress(out_file: Path, today_str: str, ist, generated_sets: list[dict]):
-    daily_payload = {
-        "date": today_str,
-        "generated_at_ist": datetime.datetime.now(ist).isoformat(),
-        "sets": generated_sets,
+            "temperature": 0.7,
+            "responseMimeType": "application/json"
+        }
     }
-    out_file.write_text(json.dumps(daily_payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    data = json.dumps(payload).encode("utf-8")
+    last_err = None
 
-    all_dates = sorted([f.stem for f in DAILY_DIR.glob("*.json")], reverse=True)[:30]
-    index_payload = {
-        "updated_at": today_str,
-        "daily_dates": all_dates,
+    for model in MODEL_CANDIDATES:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={API_KEY}"
+        req = urllib.request.Request(
+            url,
+            data=data,
+            headers={"Content-Type": "application/json"},
+            method="POST"
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                body = json.loads(resp.read().decode("utf-8"))
+                return body["candidates"][0]["content"]["parts"][0]["text"]
+        except (urllib.error.HTTPError, urllib.error.URLError, KeyError, IndexError) as exc:
+            last_err = f"{model}: {exc}"
+            print(f"[WARN] Model {model} failed ({exc}), trying fallback...")
+            time.sleep(2)
+
+    raise RuntimeError(f"All Gemini models failed. Last error: {last_err}")
+
+
+def extract_json_array(raw_text: str):
+    cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw_text.strip(), flags=re.IGNORECASE)
+    parsed = json.loads(cleaned)
+    if isinstance(parsed, dict) and "questions" in parsed:
+        parsed = parsed["questions"]
+    if not isinstance(parsed, list):
+        raise ValueError("Model output is not a JSON array.")
+    return parsed
+
+
+def generate_subject_set(cfg: dict, date_str: str) -> dict:
+    prompt = f"""
+Generate {cfg['count']} high-quality, exam-oriented bilingual (English + Bengali) multiple-choice questions for Indian competitive exams ({cfg['exam']}).
+Subject: {cfg['subject']}
+Date: {date_str}
+
+Return ONLY a valid JSON array of {cfg['count']} objects with this exact schema:
+[
+  {{
+    "section": "{cfg['subject']}",
+    "q_en": "Question in English",
+    "q_bn": "বাংলায় প্রশ্ন",
+    "options_en": ["Option A", "Option B", "Option C", "Option D"],
+    "options_bn": ["বিকল্প A", "বিকল্প B", "বিকল্প C", "বিকল্প D"],
+    "answer": 0,
+    "exp_en": "Short clear explanation in English",
+    "exp_bn": "বাংলায় সংক্ষিপ্ত ব্যাখ্যা"
+  }}
+]
+Rules:
+- "answer" must be an integer 0, 1, 2, or 3.
+- Ensure accurate facts and natural Bengali (বাংলা) translations.
+- No markdown, no extra text outside the JSON array.
+""".strip()
+
+    raw = call_gemini(prompt)
+    questions = extract_json_array(raw)
+
+    valid_qs = []
+    for q in questions:
+        if (
+            isinstance(q, dict)
+            and q.get("q_en")
+            and isinstance(q.get("options_en"), list)
+            and len(q["options_en"]) == 4
+            and isinstance(q.get("answer"), int)
+            and 0 <= q["answer"] <= 3
+        ):
+            valid_qs.append({
+                "section": q.get("section") or cfg["subject"],
+                "q_en": str(q["q_en"]).strip(),
+                "q_bn": str(q.get("q_bn") or q["q_en"]).strip(),
+                "options_en": [str(x).strip() for x in q["options_en"]],
+                "options_bn": [str(x).strip() for x in (q.get("options_bn") or q["options_en"])][:4],
+                "answer": int(q["answer"]),
+                "exp_en": str(q.get("exp_en") or "").strip(),
+                "exp_bn": str(q.get("exp_bn") or q.get("exp_en") or "").strip()
+            })
+
+    if not valid_qs:
+        raise ValueError(f"No valid questions generated for {cfg['subject']}")
+
+    return {
+        "id": f"{cfg['id_prefix']}-{date_str}",
+        "type": "daily",
+        "date": date_str,
+        "exam": cfg["exam"],
+        "subject": cfg["subject"],
+        "title": f"{cfg['title_prefix']} ({date_str})",
+        "durationMin": len(valid_qs),
+        "marksPerQ": 1,
+        "negativeMark": cfg["negativeMark"],
+        "questions": valid_qs
     }
-    INDEX_FILE.write_text(json.dumps(index_payload, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 def main():
-    DAILY_DIR.mkdir(parents=True, exist_ok=True)
+    date_str = get_ist_date_str()
+    data_dir = Path("www/data")
+    daily_dir = data_dir / "daily"
+    daily_dir.mkdir(parents=True, exist_ok=True)
 
-    ist = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
-    today_str = datetime.datetime.now(ist).strftime("%Y-%m-%d")
-    out_file = DAILY_DIR / f"{today_str}.json"
+    sets = []
+    for cfg in SUBJECTS:
+        print(f"Generating: {cfg['subject']}...")
+        sets.append(generate_subject_set(cfg, date_str))
+        time.sleep(3)
 
-    # Resume support: load any subjects already generated today
-    generated_sets = []
-    completed_ids = set()
-    if out_file.exists():
-        try:
-            existing = json.loads(out_file.read_text(encoding="utf-8"))
-            generated_sets = existing.get("sets", [])
-            completed_ids = {s["id"] for s in generated_sets}
-            print(f"Found existing file for {today_str} with {len(completed_ids)} completed set(s).")
-        except Exception:
-            pass
+    daily_file = daily_dir / f"{date_str}.json"
+    daily_payload = {
+        "date": date_str,
+        "updated_at": date_str,
+        "sets": sets
+    }
+    daily_file.write_text(json.dumps(daily_payload, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    avoid_list = load_recent_questions(days=7)
-    failures = 0
+    # Update index.json with newest dates first (keep last 30 days)
+    all_dates = sorted(
+        [p.stem for p in daily_dir.glob("*.json")],
+        reverse=True
+    )[:30]
 
-    for idx, cfg in enumerate(DAILY_SUBJECTS):
-        set_id = f"daily-{today_str}-{cfg['slug']}"
-        if set_id in completed_ids:
-            print(f"[{idx + 1}/{len(DAILY_SUBJECTS)}] Skipping {cfg['subject']} (already generated today).")
-            continue
-
-        print(f"[{idx + 1}/{len(DAILY_SUBJECTS)}] Generating {cfg['subject']} ({cfg['count']} Qs)...")
-        try:
-            questions = generate_subject_chunked(cfg["exam"], cfg["subject"], cfg["count"], avoid_list)
-            generated_sets.append({
-                "id": set_id,
-                "type": "daily",
-                "date": today_str,
-                "exam": cfg["exam"],
-                "subject": cfg["subject"],
-                "title": f"Daily {cfg['subject']} ({today_str})",
-                "durationMin": cfg["count"],
-                "marksPerQ": 1,
-                "negativeMark": cfg["negativeMark"],
-                "questions": questions,
-            })
-            # Save immediately after each subject succeeds
-            save_progress(out_file, today_str, ist, generated_sets)
-            print(f"  -> Saved progress ({len(generated_sets)}/{len(DAILY_SUBJECTS)} sets).")
-        except Exception as e:
-            failures += 1
-            print(f"  -> WARNING: Could not finish {cfg['subject']}: {e}")
-
-        if idx < len(DAILY_SUBJECTS) - 1:
-            time.sleep(3)
-
-    if not generated_sets:
-        raise RuntimeError("No sets could be generated today. Please re-run later.")
-
-    print(f"Done! {len(generated_sets)}/{len(DAILY_SUBJECTS)} sets saved for {today_str}.")
-    if failures:
-        print(f"Note: {failures} subject(s) skipped due to API load; next run will automatically fill them in.")
+    index_file = data_dir / "index.json"
+    index_payload = {
+        "updated_at": date_str,
+        "daily_dates": all_dates
+    }
+    index_file.write_text(json.dumps(index_payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"Saved {len(sets)} sets to {daily_file} and updated {index_file}.")
 
 
 if __name__ == "__main__":
