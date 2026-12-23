@@ -1,6 +1,6 @@
 {
   "name": "prostuti-mcq-app",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Prostuti - Bilingual Competitive Exam MCQ and Mock Test App",
   "author": "infoclass365-prog",
   "main": "electron-main.js",
