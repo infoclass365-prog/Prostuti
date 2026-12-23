@@ -66,7 +66,6 @@ function assembleOfflineMockQuestions(blueprint, scaleFactor = 1) {
     const targetCount = Math.max(1, Math.round(sec.count * scaleFactor));
     const secLower = sec.name.toLowerCase();
 
-    // 1. Prefer questions matching section name
     const matched = pool.filter(q => {
       const k = getQuestionKey(q);
       if (usedKeys.has(k)) return false;
@@ -80,7 +79,6 @@ function assembleOfflineMockQuestions(blueprint, scaleFactor = 1) {
       picked.push({ ...q, section: sec.name });
     });
 
-    // 2. Fill remaining slots from unused pool
     if (picked.length < targetCount) {
       for (const q of pool) {
         if (picked.length >= targetCount) break;
@@ -295,7 +293,140 @@ function renderDailyTab() {
   `;
 }
 
-// ================= TAB 2: FULL-LENGTH MOCK TEST (100% OFFLINE / NO API KEY) =================
+// ================= TAB 2: DAILY CURRENT AFFAIRS =================
+function renderCurrentAffairsTab() {
+  const el = document.getElementById("tab-ca");
+  if (!el) return;
+
+  const caSets = DAILY_SETS.filter(s =>
+    /current affair/i.test(`${s.exam} ${s.subject} ${s.title}`)
+  );
+  const allCaQs = caSets.flatMap(s => s.questions || []);
+
+  el.innerHTML = `
+    <div class="section-header">
+      <div>
+        <h2>Daily Current Affairs Practice (EN + বাংলা)</h2>
+        <div class="meta" style="margin-top:4px;">National, International &amp; West Bengal Updates • ${state.syncStatus}</div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        ${allCaQs.length ? `<button class="btn btn-success" onclick="startCombinedCaPractice()">Practice All (${allCaQs.length} Qs)</button>` : ""}
+        <button class="btn btn-outline" onclick="loadRemoteDailySets(true)">Sync Today's CA</button>
+      </div>
+    </div>
+
+    ${caSets.length ? `
+      <div class="grid">
+        ${caSets.map(s => `
+          <div class="card">
+            <div><span class="badge green">Current Affairs</span> <span class="badge amber">${s.date || "Daily"}</span></div>
+            <h3>${s.title}</h3>
+            <div class="meta">
+              <span>${s.questions.length} Qs • ${s.durationMin} min</span>
+              <span>Negative: -${s.negativeMark}</span>
+            </div>
+            <div class="btn-row">
+              <button class="btn btn-primary" onclick="startExamById('${s.id}', 'practice')">Practice Mode</button>
+              <button class="btn btn-outline" onclick="startExamById('${s.id}', 'strict')">Timed Mock</button>
+              <button class="btn btn-outline" onclick="openStudyMode('${s.id}')">Study</button>
+            </div>
+          </div>
+        `).join("")}
+      </div>
+    ` : `
+      <div class="card">
+        <h3>Today's Current Affairs Set is Ready to Sync</h3>
+        <p class="meta">Run the <strong>Daily MCQ Generator</strong> workflow in GitHub Actions once, then tap <strong>Sync Today's CA</strong>.</p>
+      </div>
+    `}
+  `;
+}
+
+function startCombinedCaPractice() {
+  const caSets = DAILY_SETS.filter(s =>
+    /current affair/i.test(`${s.exam} ${s.subject} ${s.title}`)
+  );
+  const questions = shuffleArray(caSets.flatMap(s => s.questions || []));
+  if (!questions.length) return;
+
+  startExam({
+    id: `ca-combined-${Date.now()}`,
+    type: "custom",
+    exam: "Current Affairs",
+    subject: "Recent Current Affairs Revision",
+    title: `Current Affairs Mega Practice (${questions.length} Qs)`,
+    durationMin: Math.max(10, questions.length),
+    marksPerQ: 1,
+    negativeMark: 0,
+    questions
+  }, "practice");
+}
+
+// ================= TAB 3: ALL EXAMS PRACTICE =================
+const ALL_EXAM_CATEGORIES = [
+  { id: "wbpsc", name: "WBPSC (WBCS / Clerkship / Food SI)", tag: "WBPSC", neg: 0.25, keywords: ["wbpsc", "wbcs", "history", "polity", "geography", "west bengal", "gk"] },
+  { id: "wbp", name: "WB Police & Kolkata Police (Constable / SI)", tag: "WBP / KP", neg: 0.25, keywords: ["history", "gk", "science", "polity", "current affair", "west bengal"] },
+  { id: "ssc", name: "SSC (CGL / CHSL / MTS / GD)", tag: "SSC", neg: 0.5, keywords: ["ssc", "science", "polity", "history", "geography", "gk"] },
+  { id: "rail", name: "Railway (RRB NTPC / Group D / ALP)", tag: "Railway", neg: 0.33, keywords: ["rail", "science", "physics", "chemistry", "biology", "gk"] },
+  { id: "wbtet", name: "WB Primary TET & Upper Primary", tag: "WB TET", neg: 0, keywords: ["tet", "pedagogy", "child", "environmental", "evs"] },
+  { id: "banking", name: "Banking (IBPS PO / Clerk / SBI)", tag: "Banking", neg: 0.25, keywords: ["current affair", "economy", "polity", "gk", "general"] },
+  { id: "defence", name: "Defence (NDA / CDS / Agniveer)", tag: "Defence", neg: 0.33, keywords: ["history", "geography", "science", "polity", "current affair"] }
+];
+
+function renderAllExamsTab() {
+  const el = document.getElementById("tab-exams");
+  if (!el) return;
+  const poolSize = getMasterQuestionPool().length;
+
+  el.innerHTML = `
+    <div class="section-header">
+      <div>
+        <h2>All Exams Practice Hub</h2>
+        <div class="meta" style="margin-top:4px;">Instant offline practice sets tailored by exam pattern (${poolSize} Qs in bank)</div>
+      </div>
+      <span class="badge purple">7 Exam Categories</span>
+    </div>
+    <div class="grid">
+      ${ALL_EXAM_CATEGORIES.map(cat => `
+        <div class="card">
+          <div><span class="badge">${cat.tag}</span> <span class="badge amber">Neg: -${cat.neg}</span></div>
+          <h3>${cat.name}</h3>
+          <div class="meta">Bilingual (EN + বাংলা) • Shuffled Practice &amp; Timed Exam</div>
+          <div class="btn-row">
+            <button class="btn btn-primary" onclick="launchCategoryExam('${cat.id}', 20, 'practice')">Practice (20 Qs)</button>
+            <button class="btn btn-success" onclick="launchCategoryExam('${cat.id}', 30, 'strict')">Exam Mode (30 Qs)</button>
+          </div>
+        </div>
+      `).join("")}
+    </div>
+  `;
+}
+
+function launchCategoryExam(catId, count, mode) {
+  const cat = ALL_EXAM_CATEGORIES.find(c => c.id === catId);
+  if (!cat) return;
+
+  const topicQuery = cat.keywords.join(" ");
+  const questions = assembleOfflineCustomQuestions(cat.tag, topicQuery, count);
+  if (!questions.length) {
+    alert("No questions available yet. Please sync Daily Sets or import a PYQ paper first.");
+    return;
+  }
+
+  startExam({
+    id: `cat-${cat.id}-${Date.now()}`,
+    type: "custom",
+    exam: cat.tag,
+    subject: cat.name,
+    title: `${cat.name} — ${mode === "practice" ? "Practice" : "Mock"} (${questions.length} Qs)`,
+    durationMin: Math.max(10, Math.round(questions.length * 0.9)),
+    marksPerQ: 1,
+    negativeMark: mode === "practice" ? 0 : cat.neg,
+    questions
+  }, mode);
+}
+
+// ================= TAB 4: FULL-LENGTH MOCK TEST =================
 function renderFullMockTab() {
   const el = document.getElementById("tab-fullmock");
   const poolSize = getMasterQuestionPool().length;
@@ -354,7 +485,7 @@ function launchFullMock(blueprintId, scaleFactor, mode) {
   startExam(newSet, mode);
 }
 
-// ================= TAB 3: CUSTOM MAKER (100% OFFLINE / NO API KEY) =================
+// ================= TAB 5: CUSTOM MAKER =================
 function renderCustomTab() {
   const el = document.getElementById("tab-custom");
   const poolSize = getMasterQuestionPool().length;
@@ -477,7 +608,7 @@ function deleteCustomSet(id) {
   renderAllTabs();
 }
 
-// ================= TAB 4: PYQ LIBRARY + BULK IMPORTER =================
+// ================= TAB 6: PYQ LIBRARY + BULK IMPORTER =================
 function renderPyqTab() {
   const el = document.getElementById("tab-pyq");
   const allPyqs = [...state.customPyqSets, ...PYQ_SETS];
@@ -612,7 +743,7 @@ function deleteImportedPyq(id) {
   renderAllTabs();
 }
 
-// ================= TAB 5: REVIEW BANK (MISTAKES + BOOKMARKS) =================
+// ================= TAB 7: REVIEW BANK (MISTAKES + BOOKMARKS) =================
 function renderReviewTab() {
   const el = document.getElementById("tab-review");
   const letters = ["A", "B", "C", "D"];
@@ -710,7 +841,7 @@ function clearAllBookmarks() {
   renderAllTabs();
 }
 
-// ================= TAB 6: EXPORT STUDIO =================
+// ================= TAB 8: EXPORT STUDIO =================
 function renderExportTab() {
   const sets = getAllSets();
   const el = document.getElementById("tab-export");
@@ -1177,6 +1308,7 @@ async function loadRemoteDailySets(isManual = false) {
   if (isManual) {
     state.syncStatus = "Syncing latest daily sets...";
     renderDailyTab();
+    renderCurrentAffairsTab();
   }
 
   const bust = `?t=${Date.now()}`;
@@ -1224,6 +1356,7 @@ async function loadRemoteDailySets(isManual = false) {
     state.syncStatus = "Offline — Using Built-in Sample Sets";
   }
   renderDailyTab();
+  renderCurrentAffairsTab();
 }
 
 document.addEventListener("visibilitychange", () => {
@@ -1236,6 +1369,8 @@ document.addEventListener("visibilitychange", () => {
 function renderAllTabs() {
   updateReviewTabBadge();
   renderDailyTab();
+  renderCurrentAffairsTab();
+  renderAllExamsTab();
   renderFullMockTab();
   renderCustomTab();
   renderPyqTab();
