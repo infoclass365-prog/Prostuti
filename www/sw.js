@@ -1,4 +1,4 @@
-const CACHE_NAME = "prostuti-pwa-v2";
+const CACHE_NAME = "prostuti-pwa-v3";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -8,6 +8,7 @@ const APP_SHELL = [
   "./generator.js",
   "./pyq-importer.js",
   "./analytics.js",
+  "./license.js",
   "./app.js",
   "./logo.png",
   "./manifest.json"
