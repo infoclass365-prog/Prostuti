@@ -1,0 +1,27 @@
+{
+  "name": "প্রস্তুতি (Prostuti) — Exam MCQ & Mock Tests",
+  "short_name": "প্রস্তুতি",
+  "description": "Bilingual (Bengali + English) Competitive Exam MCQ Maker, Daily Sets, PYQs & CBT Mock Tests for WBPSC, SSC, Rail, and WB TET.",
+  "id": "./index.html",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
