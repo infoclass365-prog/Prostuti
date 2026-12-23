@@ -1,355 +1,284 @@
-import csv
-import io
+import datetime
+import html
+import json
 import os
-import sys
-import tempfile
-import threading
+import re
 import time
-import webbrowser
-from contextlib import asynccontextmanager
+import urllib.error
+import urllib.request
 from pathlib import Path
-from typing import Optional
 
-# Prevent crashes in PyInstaller --windowed mode where stdout/stderr are None
-if sys.stdout is None:
-    sys.stdout = open(os.devnull, "w")
-if sys.stderr is None:
-    sys.stderr = open(os.devnull, "w")
+# Configuration
+API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+PRIMARY_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
 
-import uvicorn
-from fastapi import FastAPI, File, Form, HTTPException, UploadFile
-from fastapi.responses import HTMLResponse
-from pydantic import BaseModel
+# Fastest / highest-availability models first, then heavier models as fallback
+FALLBACK_MODELS = [
+    PRIMARY_MODEL,
+    "gemini-3.5-flash-lite",
+    "gemini-2.5-flash-lite",
+    "gemini-2.5-flash",
+    "gemini-3.8-flash",
+    "gemini-4-hydrogen",
+]
+MODELS_TO_TRY = list(dict.fromkeys(m for m in FALLBACK_MODELS if m))
 
-from config import APP_HOST, APP_NAME, APP_PORT, APP_VERSION
-from core.database import add_log, fetch_reel_with_page, get_conn, init_db, update_reel_fields
-from core.folder_watcher import watcher_manager
-from core.meta_uploader import MetaUploadError, verify_page_token
-from core.reel_maker import AVAILABLE_VOICES, create_reel_video
-from core.scheduler import start_scheduler, stop_scheduler, trigger_publish_async
-from core.youtube_uploader import (
-    connect_youtube_account,
-    is_youtube_connected,
-    save_client_secret_json,
-    upload_youtube_short,
-)
+ROOT_DIR = Path(__file__).resolve().parent.parent
+DATA_DIR = ROOT_DIR / "www" / "data"
+DAILY_DIR = DATA_DIR / "daily"
+INDEX_FILE = DATA_DIR / "index.json"
 
-
-def get_ui_path() -> Path:
-    """Resolves ui/index.html both in development and inside a PyInstaller .exe."""
-    base_dir = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parent))
-    return base_dir / "ui" / "index.html"
-
-
-@asynccontextmanager
-async def lifespan(app: FastAPI):
-    init_db()
-    watcher_manager.start()
-    start_scheduler()
-    add_log(f"{APP_NAME} v{APP_VERSION} started on http://{APP_HOST}:{APP_PORT}", phase="SYSTEM")
-    yield
-    stop_scheduler()
-    watcher_manager.stop()
-
-
-app = FastAPI(title=APP_NAME, version=APP_VERSION, lifespan=lifespan)
-
-
-# --- Pydantic Models ---
-class PageCreate(BaseModel):
-    page_name: str
-    fb_page_id: str
-    page_access_token: str
-    watch_folder: str
-    post_time_local: str = "19:00"
-    days_of_week: str = "mon,tue,wed,thu,fri,sat,sun"
+DAILY_SUBJECTS = [
+    {
+        "slug": "history-inm",
+        "exam": "WBPSC / SSC",
+        "subject": "History & Indian National Movement",
+        "count": 10,
+        "negativeMark": 0.25,
+    },
+    {
+        "slug": "general-science",
+        "exam": "Rail / SSC / PSC",
+        "subject": "General Science (Physics, Chemistry, Biology)",
+        "count": 10,
+        "negativeMark": 0.33,
+    },
+    {
+        "slug": "polity-gk",
+        "exam": "WBCS / SSC",
+        "subject": "Indian Polity, Geography & Static GK",
+        "count": 10,
+        "negativeMark": 0.25,
+    },
+    {
+        "slug": "tet-pedagogy-evs",
+        "exam": "WB TET",
+        "subject": "Child Development, Pedagogy & Environmental Studies",
+        "count": 10,
+        "negativeMark": 0,
+    },
+]
 
 
-class ReelUpdate(BaseModel):
-    caption: Optional[str] = None
-    title: Optional[str] = None
-    status: Optional[str] = None
-    is_ai_generated: Optional[int] = None
+def clean_text(val: str) -> str:
+    if not val:
+        return ""
+    text = html.unescape(str(val))
+    return re.sub(r"\s+", " ", text).strip()
 
 
-# --- UI Route ---
-@app.get("/", response_class=HTMLResponse)
-def serve_dashboard():
-    ui_file = get_ui_path()
-    if not ui_file.exists():
-        return HTMLResponse("<h1>ui/index.html not found</h1>", status_code=404)
-    return HTMLResponse(ui_file.read_text(encoding="utf-8"))
-
-
-# --- Pages Endpoints ---
-@app.get("/api/pages")
-def list_pages():
-    with get_conn() as conn:
-        rows = conn.execute(
-            "SELECT id, page_name, fb_page_id, watch_folder, post_time_local, days_of_week, is_active, created_at "
-            "FROM pages ORDER BY id DESC"
-        ).fetchall()
-    return [dict(r) for r in rows]
-
-
-@app.post("/api/pages")
-def create_page(payload: PageCreate):
-    with get_conn() as conn:
+def load_recent_questions(days: int = 7) -> list[str]:
+    seen = []
+    if not DAILY_DIR.exists():
+        return seen
+    files = sorted(DAILY_DIR.glob("*.json"), reverse=True)[:days]
+    for f in files:
         try:
-            cur = conn.execute(
-                """
-                INSERT INTO pages (page_name, fb_page_id, page_access_token, watch_folder, post_time_local, days_of_week)
-                VALUES (?, ?, ?, ?, ?, ?)
-                """,
-                (
-                    payload.page_name.strip(),
-                    payload.fb_page_id.strip(),
-                    payload.page_access_token.strip(),
-                    payload.watch_folder.strip(),
-                    payload.post_time_local.strip(),
-                    payload.days_of_week.strip(),
-                ),
+            payload = json.loads(f.read_text(encoding="utf-8"))
+            for s in payload.get("sets", []):
+                for q in s.get("questions", []):
+                    if q.get("q_en"):
+                        seen.append(q["q_en"])
+        except Exception:
+            continue
+    return seen[-40:]
+
+
+def call_gemini_batch(exam: str, subject: str, count: int, avoid_list: list[str]) -> list[dict]:
+    if not API_KEY:
+        raise RuntimeError("GEMINI_API_KEY environment variable is missing.")
+
+    avoid_block = ""
+    if avoid_list:
+        avoid_block = "\nAvoid repeating these recent questions:\n- " + "\n- ".join(avoid_list[-20:])
+
+    prompt = f"""
+You are an expert competitive exam question setter for Indian government exams (WBPSC, WBCS, SSC, Railway RRB, WB Primary TET).
+
+Generate EXACTLY {count} factually accurate, exam-standard Multiple Choice Questions (MCQs).
+- Target Exam: {exam}
+- Subject: {subject}
+{avoid_block}
+
+STRICT RULES:
+1. Return ONLY a valid JSON array of {count} objects. No markdown fences or extra commentary.
+2. Every question MUST be bilingual: accurate English AND natural, grammatically correct Bengali (বাংলা).
+3. Use plain UTF-8 characters only. NEVER use HTML entities like &#39; or &quot;.
+4. Exact schema for each object:
+{{
+  "section": "{subject}",
+  "q_en": "Question in English",
+  "q_bn": "Question in Bengali",
+  "options_en": ["Option A", "Option B", "Option C", "Option D"],
+  "options_bn": ["বিকল্প ক", "বিকল্প খ", "বিকল্প গ", "বিকল্প ঘ"],
+  "answer": 0,
+  "exp_en": "Concise explanation in English",
+  "exp_bn": "সংক্ষিপ্ত ও স্পষ্ট ব্যাখ্যা বাংলায়"
+}}
+5. "answer" must be an integer 0, 1, 2, or 3.
+"""
+
+    body = json.dumps({
+        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "temperature": 0.5,
+            "responseMimeType": "application/json",
+        },
+    }).encode("utf-8")
+
+    last_error = None
+
+    for model in MODELS_TO_TRY:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        for attempt in range(1, 3):  # 2 fast attempts per model before switching
+            req = urllib.request.Request(
+                url,
+                data=body,
+                headers={
+                    "Content-Type": "application/json",
+                    "x-goog-api-key": API_KEY,
+                },
+                method="POST",
             )
-            page_id = cur.lastrowid
-        except Exception as exc:
-            raise HTTPException(status_code=400, detail=f"Could not save page: {exc}")
-
-    watcher_manager.reload()
-    add_log(f"Added Facebook Page: {payload.page_name}", phase="SYSTEM")
-    return {"id": page_id, "message": "Page added and folder watcher reloaded."}
-
-
-@app.delete("/api/pages/{page_id}")
-def delete_page(page_id: int):
-    with get_conn() as conn:
-        conn.execute("DELETE FROM pages WHERE id = ?", (page_id,))
-    watcher_manager.reload()
-    return {"message": "Page deleted."}
-
-
-@app.post("/api/pages/{page_id}/test-token")
-def test_page_token(page_id: int):
-    with get_conn() as conn:
-        row = conn.execute(
-            "SELECT fb_page_id, page_access_token FROM pages WHERE id = ?", (page_id,)
-        ).fetchone()
-    if not row:
-        raise HTTPException(status_code=404, detail="Page not found")
-    try:
-        info = verify_page_token(row["fb_page_id"], row["page_access_token"])
-        return {"ok": True, "page": info}
-    except MetaUploadError as exc:
-        raise HTTPException(status_code=400, detail=str(exc))
-
-
-# --- Queue Endpoints ---
-@app.get("/api/queue")
-def list_queue(page_id: Optional[int] = None, status: Optional[str] = None):
-    query = """
-        SELECT r.*, p.page_name
-        FROM reels_queue r
-        JOIN pages p ON r.page_id = p.id
-        WHERE 1=1
-    """
-    params = []
-    if page_id:
-        query += " AND r.page_id = ?"
-        params.append(page_id)
-    if status:
-        query += " AND r.status = ?"
-        params.append(status)
-    query += " ORDER BY r.id DESC LIMIT 200"
-
-    with get_conn() as conn:
-        rows = conn.execute(query, params).fetchall()
-    return [dict(r) for r in rows]
-
-
-@app.patch("/api/queue/{reel_id}")
-def update_reel(reel_id: int, payload: ReelUpdate):
-    updates = {k: v for k, v in payload.model_dump().items() if v is not None}
-    if not updates:
-        return {"message": "No changes provided."}
-    update_reel_fields(reel_id, **updates)
-    return {"message": "Reel updated."}
-
-
-@app.delete("/api/queue/{reel_id}")
-def delete_reel(reel_id: int):
-    with get_conn() as conn:
-        conn.execute("DELETE FROM reels_queue WHERE id = ?", (reel_id,))
-    return {"message": "Reel removed from queue."}
-
-
-@app.post("/api/queue/{reel_id}/publish-now")
-def publish_reel_now(reel_id: int):
-    started = trigger_publish_async(reel_id)
-    if not started:
-        raise HTTPException(status_code=409, detail="Reel is already uploading.")
-    return {"message": "Upload started in background."}
-
-
-@app.post("/api/queue/{reel_id}/retry")
-def retry_reel(reel_id: int):
-    update_reel_fields(reel_id, status="QUEUED", last_error=None)
-    trigger_publish_async(reel_id)
-    return {"message": "Retry triggered."}
-
-
-# --- Reel Maker Endpoints ---
-@app.get("/api/maker/voices")
-def list_voices():
-    return AVAILABLE_VOICES
-
-
-@app.post("/api/maker/create")
-async def maker_create_reel(
-    script_text: str = Form(...),
-    voice: str = Form("en-IN-PrabhatNeural"),
-    title: str = Form("My Reel"),
-    page_id: Optional[str] = Form(None),
-    upload_to_youtube: bool = Form(False),
-    bg_file: Optional[UploadFile] = File(None),
-):
-    output_folder = None
-    if page_id and page_id.strip().isdigit():
-        with get_conn() as conn:
-            row = conn.execute("SELECT watch_folder FROM pages WHERE id = ?", (int(page_id),)).fetchone()
-            if row and row["watch_folder"] and os.path.isdir(row["watch_folder"]):
-                output_folder = row["watch_folder"]
-
-    tmp_bg_path = None
-    try:
-        if bg_file and bg_file.filename:
-            suffix = Path(bg_file.filename).suffix or ".mp4"
-            with tempfile.NamedTemporaryFile(delete=False, suffix=suffix) as tmp:
-                tmp.write(await bg_file.read())
-                tmp_bg_path = tmp.name
-
-        video_path = create_reel_video(
-            script_text=script_text,
-            voice=voice,
-            bg_path=tmp_bg_path,
-            output_folder=output_folder,
-            filename_prefix=title[:25],
-        )
-
-        yt_result = None
-        if upload_to_youtube:
-            yt_result = upload_youtube_short(
-                file_path=str(video_path),
-                title=title,
-                description=script_text,
-            )
-
-        return {
-            "ok": True,
-            "file_path": str(video_path),
-            "file_name": video_path.name,
-            "queued_for_facebook": bool(output_folder),
-            "youtube": yt_result,
-        }
-    except Exception as exc:
-        raise HTTPException(status_code=400, detail=str(exc))
-    finally:
-        if tmp_bg_path and os.path.exists(tmp_bg_path):
             try:
-                os.remove(tmp_bg_path)
-            except OSError:
-                pass
+                with urllib.request.urlopen(req, timeout=120) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+
+                raw_text = data["candidates"][0]["content"]["parts"][0]["text"].strip()
+                raw_text = re.sub(r"^```json\s*", "", raw_text, flags=re.IGNORECASE)
+                raw_text = re.sub(r"```$", "", raw_text).strip()
+
+                parsed = json.loads(raw_text)
+                if not isinstance(parsed, list) or not parsed:
+                    raise RuntimeError("Gemini returned empty or non-list JSON.")
+
+                cleaned = []
+                for q in parsed:
+                    opts_en = q.get("options_en", [])
+                    opts_bn = q.get("options_bn", [])
+                    ans = q.get("answer", 0)
+                    cleaned.append({
+                        "section": clean_text(q.get("section") or subject),
+                        "q_en": clean_text(q.get("q_en", "")),
+                        "q_bn": clean_text(q.get("q_bn", "")),
+                        "options_en": [clean_text(o) for o in opts_en[:4]] if len(opts_en) == 4 else ["A", "B", "C", "D"],
+                        "options_bn": [clean_text(o) for o in opts_bn[:4]] if len(opts_bn) == 4 else ["ক", "খ", "গ", "ঘ"],
+                        "answer": ans if isinstance(ans, int) and 0 <= ans <= 3 else 0,
+                        "exp_en": clean_text(q.get("exp_en", "")),
+                        "exp_bn": clean_text(q.get("exp_bn", "")),
+                    })
+                print(f"    -> Success using {model} (attempt {attempt}, {len(cleaned)} Qs)")
+                return cleaned
+
+            except urllib.error.HTTPError as e:
+                err_body = e.read().decode("utf-8", errors="ignore")
+                last_error = f"{model} HTTP {e.code}: {err_body[:200]}"
+                if e.code in (429, 500, 503):
+                    wait_sec = 8 * attempt
+                    print(f"    -> {model} busy (HTTP {e.code}), attempt {attempt}/2. Waiting {wait_sec}s...")
+                    time.sleep(wait_sec)
+                else:
+                    print(f"    -> {model} returned HTTP {e.code}, skipping model.")
+                    break
+            except Exception as e:
+                last_error = f"{model} error: {e}"
+                print(f"    -> {last_error} (attempt {attempt}/2)")
+                time.sleep(5)
+
+    raise RuntimeError(f"All models failed for batch. Last error: {last_error}")
 
 
-# --- YouTube Shorts Endpoints ---
-@app.get("/api/youtube/status")
-def youtube_status():
-    return is_youtube_connected()
+def generate_subject_chunked(exam: str, subject: str, total_count: int, avoid_list: list[str]) -> list[dict]:
+    """Generate in 5-question mini-batches to avoid timeouts."""
+    collected = []
+    batch_size = 5
+    while len(collected) < total_count:
+        needed = min(batch_size, total_count - len(collected))
+        print(f"  Requesting {needed} Qs ({len(collected)}/{total_count} done)...")
+        batch = call_gemini_batch(exam, subject, needed, avoid_list)
+        collected.extend(batch)
+        avoid_list.extend(q["q_en"] for q in batch)
+        if len(collected) < total_count:
+            time.sleep(3)
+    return collected[:total_count]
 
 
-@app.post("/api/youtube/secret")
-async def youtube_upload_secret(file: UploadFile = File(...)):
-    raw = (await file.read()).decode("utf-8")
-    save_client_secret_json(raw)
-    return {"ok": True, "message": "client_secret.json saved."}
+def save_progress(out_file: Path, today_str: str, ist, generated_sets: list[dict]):
+    daily_payload = {
+        "date": today_str,
+        "generated_at_ist": datetime.datetime.now(ist).isoformat(),
+        "sets": generated_sets,
+    }
+    out_file.write_text(json.dumps(daily_payload, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    all_dates = sorted([f.stem for f in DAILY_DIR.glob("*.json")], reverse=True)[:30]
+    index_payload = {
+        "updated_at": today_str,
+        "daily_dates": all_dates,
+    }
+    INDEX_FILE.write_text(json.dumps(index_payload, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
-@app.post("/api/youtube/connect")
-def youtube_connect():
-    try:
-        connect_youtube_account()
-        return {"ok": True, "message": "YouTube account connected!"}
-    except Exception as exc:
-        raise HTTPException(status_code=400, detail=str(exc))
+def main():
+    DAILY_DIR.mkdir(parents=True, exist_ok=True)
 
+    ist = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+    today_str = datetime.datetime.now(ist).strftime("%Y-%m-%d")
+    out_file = DAILY_DIR / f"{today_str}.json"
 
-@app.post("/api/youtube/upload-reel/{reel_id}")
-def youtube_upload_from_queue(reel_id: int):
-    reel = fetch_reel_with_page(reel_id)
-    if not reel:
-        raise HTTPException(status_code=404, detail="Reel not found")
-    try:
-        res = upload_youtube_short(
-            file_path=reel["file_path"],
-            title=reel.get("title") or Path(reel["file_name"]).stem,
-            description=reel.get("caption") or "",
-        )
-        return {"ok": True, "youtube": res}
-    except Exception as exc:
-        raise HTTPException(status_code=400, detail=str(exc))
+    # Resume support: load any subjects already generated today
+    generated_sets = []
+    completed_ids = set()
+    if out_file.exists():
+        try:
+            existing = json.loads(out_file.read_text(encoding="utf-8"))
+            generated_sets = existing.get("sets", [])
+            completed_ids = {s["id"] for s in generated_sets}
+            print(f"Found existing file for {today_str} with {len(completed_ids)} completed set(s).")
+        except Exception:
+            pass
 
+    avoid_list = load_recent_questions(days=7)
+    failures = 0
 
-# --- Caption Bank Endpoints ---
-@app.get("/api/captions")
-def list_captions(page_id: Optional[int] = None):
-    with get_conn() as conn:
-        if page_id:
-            rows = conn.execute(
-                "SELECT * FROM caption_bank WHERE page_id = ? ORDER BY is_used ASC, id ASC",
-                (page_id,),
-            ).fetchall()
-        else:
-            rows = conn.execute(
-                "SELECT c.*, p.page_name FROM caption_bank c JOIN pages p ON c.page_id = p.id "
-                "ORDER BY c.is_used ASC, c.id ASC LIMIT 200"
-            ).fetchall()
-    return [dict(r) for r in rows]
+    for idx, cfg in enumerate(DAILY_SUBJECTS):
+        set_id = f"daily-{today_str}-{cfg['slug']}"
+        if set_id in completed_ids:
+            print(f"[{idx + 1}/{len(DAILY_SUBJECTS)}] Skipping {cfg['subject']} (already generated today).")
+            continue
 
+        print(f"[{idx + 1}/{len(DAILY_SUBJECTS)}] Generating {cfg['subject']} ({cfg['count']} Qs)...")
+        try:
+            questions = generate_subject_chunked(cfg["exam"], cfg["subject"], cfg["count"], avoid_list)
+            generated_sets.append({
+                "id": set_id,
+                "type": "daily",
+                "date": today_str,
+                "exam": cfg["exam"],
+                "subject": cfg["subject"],
+                "title": f"Daily {cfg['subject']} ({today_str})",
+                "durationMin": cfg["count"],
+                "marksPerQ": 1,
+                "negativeMark": cfg["negativeMark"],
+                "questions": questions,
+            })
+            # Save immediately after each subject succeeds
+            save_progress(out_file, today_str, ist, generated_sets)
+            print(f"  -> Saved progress ({len(generated_sets)}/{len(DAILY_SUBJECTS)} sets).")
+        except Exception as e:
+            failures += 1
+            print(f"  -> WARNING: Could not finish {cfg['subject']}: {e}")
 
-@app.post("/api/captions/import")
-async def import_captions_csv(page_id: int = Form(...), file: UploadFile = File(...)):
-    content = (await file.read()).decode("utf-8-sig")
-    reader = csv.DictReader(io.StringIO(content))
-    inserted = 0
+        if idx < len(DAILY_SUBJECTS) - 1:
+            time.sleep(3)
 
-    with get_conn() as conn:
-        for row in reader:
-            text = (row.get("caption") or row.get("caption_text") or "").strip()
-            tags = (row.get("hashtags") or "").strip()
-            if text:
-                conn.execute(
-                    "INSERT INTO caption_bank (page_id, caption_text, hashtags) VALUES (?, ?, ?)",
-                    (page_id, text, tags),
-                )
-                inserted += 1
+    if not generated_sets:
+        raise RuntimeError("No sets could be generated today. Please re-run later.")
 
-    add_log(f"Imported {inserted} captions from {file.filename}", phase="SYSTEM")
-    return {"imported": inserted}
-
-
-# --- Logs Endpoint ---
-@app.get("/api/logs")
-def list_logs(limit: int = 100):
-    with get_conn() as conn:
-        rows = conn.execute(
-            "SELECT * FROM upload_logs ORDER BY id DESC LIMIT ?", (limit,)
-        ).fetchall()
-    return [dict(r) for r in rows]
-
-
-def _open_browser_delayed():
-    time.sleep(1.5)
-    webbrowser.open(f"http://{APP_HOST}:{APP_PORT}")
+    print(f"Done! {len(generated_sets)}/{len(DAILY_SUBJECTS)} sets saved for {today_str}.")
+    if failures:
+        print(f"Note: {failures} subject(s) skipped due to API load; next run will automatically fill them in.")
 
 
 if __name__ == "__main__":
-    threading.Thread(target=_open_browser_delayed, daemon=True).start()
-    uvicorn.run(app, host=APP_HOST, port=APP_PORT, log_config=None)
+    main()
