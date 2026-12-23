@@ -1,0 +1,858 @@
+{
+  "date": "2026-12-23",
+  "generated_at_ist": "2026-12-23T07:12:05.599915+05:30",
+  "sets": [
+    {
+      "id": "daily-2026-12-23-history-inm",
+      "type": "daily",
+      "date": "2026-12-23",
+      "exam": "WBPSC / SSC",
+      "subject": "History & Indian National Movement",
+      "title": "Daily History & Indian National Movement (2026-12-23)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0.25,
+      "questions": [
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "At which Indus Valley Civilization site was a tidal dockyard discovered?",
+          "q_bn": "সিন্ধু সভ্যতার কোন প্রত্নক্ষেত্রে একটি সামুদ্রিক পোতাশ্রয় (ডকইয়ার্ড) আবিষ্কৃত হয়েছিল?",
+          "options_en": [
+            "Kalibangan",
+            "Lothal",
+            "Dholavira",
+            "Banawali"
+          ],
+          "options_bn": [
+            "কালিবঙ্গান",
+            "লোথাল",
+            "ধোলাভিরা",
+            "বনওয়ালি"
+          ],
+          "answer": 1,
+          "exp_en": "Lothal in Gujarat was a prominent port city of the Harappan civilization featuring a massive tidal dockyard.",
+          "exp_bn": "গুজরাটের লোথাল ছিল হরপ্পা সভ্যতার একটি গুরুত্বপূর্ণ বন্দর শহর, যেখানে একটি বিশালাকার সামুদ্রিক পোতাশ্রয় আবিষ্কৃত হয়েছে।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Which Major Rock Edict of Emperor Ashoka provides details of his victory over Kalinga and his subsequent remorse?",
+          "q_bn": "সম্রাট অশোকের কোন প্রধান শিলালিপিতে কলিঙ্গ বিজয় এবং তার পরবর্তী অনুশোচনার বিবরণ পাওয়া যায়?",
+          "options_en": [
+            "Rock Edict X",
+            "Rock Edict XI",
+            "Rock Edict XII",
+            "Rock Edict XIII"
+          ],
+          "options_bn": [
+            "দশম শিলালিপি",
+            "একাদশ শিলালিপি",
+            "দ্বাদশ শিলালিপি",
+            "ত্রয়োদশ শিলালিপি"
+          ],
+          "answer": 3,
+          "exp_en": "Major Rock Edict XIII describes Ashoka's conquest of Kalinga in 261 BCE and his transformation towards Dhamma.",
+          "exp_bn": "ত্রয়োদশ শিলালিপিতে ২৬১ খ্রিস্টপূর্বাব্দে অশোকের কলিঙ্গ বিজয় এবং যুদ্ধের ক্ষয়ক্ষতিতে ব্যথিত হয়ে ধর্মে দীক্ষিত হওয়ার বিবরণ রয়েছে।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Which Sultan of Delhi introduced strict market control and price regulation policies?",
+          "q_bn": "দিল্লির কোন সুলতান কঠোর বাজার দর নিয়ন্ত্রণ ব্যবস্থা প্রবর্তন করেছিলেন?",
+          "options_en": [
+            "Iltutmish",
+            "Balban",
+            "Alauddin Khalji",
+            "Muhammad bin Tughluq"
+          ],
+          "options_bn": [
+            "ইলতুৎমিশ",
+            "বলবন",
+            "আলাউদ্দিন খলজি",
+            "মহম্মদ বিন তুঘলক"
+          ],
+          "answer": 2,
+          "exp_en": "Alauddin Khalji introduced price controls and appointed an officer called Shahna-i-Mandi to maintain a large standing army efficiently.",
+          "exp_bn": "আলাউদ্দিন খলজি কম খরচে বিশাল সৈন্যবাহিনী রক্ষণাবেক্ষণের উদ্দেশ্যে বাজার দর নিয়ন্ত্রণ করেন এবং 'শাহনা-ই-মান্ডি' নামক কর্মকর্তা নিয়োগ করেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "The Mansabdari system was introduced in the Mughal administration by which emperor?",
+          "q_bn": "মুঘল প্রশাসনে মনসবদারি প্রথা কোন সম্রাট চালু করেছিলেন?",
+          "options_en": [
+            "Babur",
+            "Humayun",
+            "Akbar",
+            "Shah Jahan"
+          ],
+          "options_bn": [
+            "বাবর",
+            "হুমায়ুন",
+            "আকবর",
+            "শাহজাহান"
+          ],
+          "answer": 2,
+          "exp_en": "Akbar introduced the Mansabdari system around 1571 to organize the civil and military administration based on rank (Zat and Sawar).",
+          "exp_bn": "সম্রাট আকবর ১৫৭১ খ্রিস্টাব্দ নাগাদ বেসামরিক ও সামরিক প্রশাসন পরিচালনার জন্য পদমর্যাদা ভিত্তিক (জাত ও সওয়ার) মনসবদারি প্রথা চালু করেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "In which year did Raja Ram Mohan Roy establish the Brahmo Sabha (later known as Brahmo Samaj)?",
+          "q_bn": "রাজা রামমোহন রায় কোন সালে 'ব্রাহ্মসভা' (পরবর্তীকালে ব্রাহ্মসমাজ) প্রতিষ্ঠা করেন?",
+          "options_en": [
+            "1815",
+            "1828",
+            "1830",
+            "1839"
+          ],
+          "options_bn": [
+            "১৮১৫",
+            "১৮২৮",
+            "১৮৩০",
+            "১৮৩৯"
+          ],
+          "answer": 1,
+          "exp_en": "Raja Ram Mohan Roy founded the Brahmo Sabha in August 1828 to promote monotheism and eradicate socio-religious evils.",
+          "exp_bn": "রাজা রামমোহন রায় একেশ্বরবাদ প্রচার এবং কুসংস্কার দূরীকরণের লক্ষ্যে ১৮২৮ সালের আগস্ট মাসে ব্রাহ্মসভা প্রতিষ্ঠা করেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who led the Revolt of 1857 in Lucknow?",
+          "q_bn": "১৮৫৭ সালের মহাবিদ্রোহে লখনউতে কে নেতৃত্ব দিয়েছিলেন?",
+          "options_en": [
+            "Begum Hazrat Mahal",
+            "Rani Lakshmibai",
+            "Kunwar Singh",
+            "Nana Saheb"
+          ],
+          "options_bn": [
+            "বেগম হজরত মহল",
+            "রানি লক্ষ্মীবাঈ",
+            "কুঁওঅর সিং",
+            "নানা সাহেব"
+          ],
+          "answer": 0,
+          "exp_en": "Begum Hazrat Mahal led the 1857 revolt in Lucknow and proclaimed her son Birjis Qadr as the Nawab of Awadh.",
+          "exp_bn": "বেগম হজরত মহল লখনউতে ১৮৫৭ সালের বিদ্রোহে নেতৃত্ব দেন এবং তাঁর পুত্র বিরজিস কদরকে অযোধ্যার নবাব হিসেবে ঘোষণা করেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who presided over the historic 1907 Surat session of the Indian National Congress where the party split into Moderates and Extremists?",
+          "q_bn": "ভারতীয় জাতীয় কংগ্রেসের ঐতিহাসিক ১৯০৭ সালের সুরাট অধিবেশনে কে সভাপতিত্ব করেছিলেন, যেখানে নরমপন্থী ও চরমপন্থীদের বিভাজন ঘটেছিল?",
+          "options_en": [
+            "Dadabhai Naoroji",
+            "Rash Behari Ghosh",
+            "Gopal Krishna Gokhale",
+            "Bal Gangadhar Tilak"
+          ],
+          "options_bn": [
+            "দাদাভাই নওরোজি",
+            "রাসবিহারী ঘোষ",
+            "গোপাল কৃষ্ণ গোখলে",
+            "বাল গঙ্গাধর তিলক"
+          ],
+          "answer": 1,
+          "exp_en": "Dr. Rash Behari Ghosh was the president of the 1907 Surat Session when ideological differences led to the Surat Split.",
+          "exp_bn": "১৯০৭ সালের সুরাট অধিবেশনে নরমপন্থী ও চরমপন্থীদের মধ্যকার মতপার্থক্যের কারণে বিভাজনের সময় ড. রাসবিহারী ঘোষ সভাপতি ছিলেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "In which year did the Kakori Train Action take place?",
+          "q_bn": "কাকোরি ট্রেন অ্যাকশন (ষড়যন্ত্র মামলা) কত সালে সংঘটিত হয়েছিল?",
+          "options_en": [
+            "1923",
+            "1925",
+            "1928",
+            "1930"
+          ],
+          "options_bn": [
+            "১৯২৩",
+            "১৯২৫",
+            "১৯২৮",
+            "১৯৩০"
+          ],
+          "answer": 1,
+          "exp_en": "The Kakori Train Action was carried out on August 9, 1925, near Lucknow by members of the Hindustan Republican Association (HRA).",
+          "exp_bn": "হিন্দুস্তান রিপাবলিকান অ্যাসোসিয়েশনের (HRA) বিপ্লবীদের দ্বারা ১৯২৫ সালের ৯ আগস্ট লখনউয়ের কাছে কাকোরি ট্রেন অ্যাকশন সংঘটিত হয়েছিল।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "The Poona Pact of 1932 was signed between Mahatma Gandhi and which prominent leader?",
+          "q_bn": "১৯৩২ সালের ঐতিহাসিক 'পুনা চুক্তি' মহাত্মা গান্ধী এবং কার মধ্যে স্বাক্ষরিত হয়েছিল?",
+          "options_en": [
+            "Subhas Chandra Bose",
+            "Dr. B. R. Ambedkar",
+            "Jawaharlal Nehru",
+            "Muhammad Ali Jinnah"
+          ],
+          "options_bn": [
+            "সুভাষচন্দ্র বসু",
+            "ড. বি. আর. আম্বেদকর",
+            "জওহরলাল নেহরু",
+            "মহম্মদ আলী জিন্নাহ"
+          ],
+          "answer": 1,
+          "exp_en": "Signed on September 24, 1932, the Poona Pact between Ambedkar and Gandhi abandoned separate electorates for depressed classes in favour of reserved seats.",
+          "exp_bn": "১৯৩২ সালের ২৪ সেপ্টেম্বর আম্বেদকর ও গান্ধীর মধ্যে পুনা চুক্তি স্বাক্ষরিত হয়, যার মাধ্যমে পৃথক নির্বাচনের বদলে দলিত শ্রেণির জন্য সংরক্ষিত আসনের ব্যবস্থা করা হয়।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "In which year did the Cabinet Mission arrive in India to discuss the framework for India's independence?",
+          "q_bn": "ভারতের স্বাধীনতা ও সংবিধান প্রণয়নের রূপরেখা নিয়ে আলোচনা করতে কোন সালে ক্যাবিনেট মিশন ভারতে এসেছিল?",
+          "options_en": [
+            "1942",
+            "1944",
+            "1946",
+            "1947"
+          ],
+          "options_bn": [
+            "১৯৪২",
+            "১৯৪৪",
+            "১৯৪৬",
+            "১৯৪৭"
+          ],
+          "answer": 2,
+          "exp_en": "The Cabinet Mission arrived in India in March 1946, comprising Lord Pethick-Lawrence, Sir Stafford Cripps, and A.V. Alexander.",
+          "exp_bn": "১৯৪৬ সালের মার্চ মাসে লর্ড পেথিক লরেন্স, স্যার স্ট্যাফোর্ড ক্রিপস এবং এ. ভি. আলেকজান্ডারের সমন্বয়ে গঠিত ক্যাবিনেট মিশন ভারতে এসেছিল।"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-23-general-science",
+      "type": "daily",
+      "date": "2026-12-23",
+      "exam": "Rail / SSC / PSC",
+      "subject": "General Science (Physics, Chemistry, Biology)",
+      "title": "Daily General Science (Physics, Chemistry, Biology) (2026-12-23)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0.33,
+      "questions": [
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which optical phenomenon is primarily responsible for the propagation of light signals through an optical fiber?",
+          "q_bn": "অপটিক্যাল ফাইবারের মধ্য দিয়ে আলোক সংকেত পরিবহনের জন্য মূলত কোন আলোকীয় ঘটনাটি দায়ী?",
+          "options_en": [
+            "Refraction",
+            "Diffraction",
+            "Total Internal Reflection",
+            "Dispersion"
+          ],
+          "options_bn": [
+            "প্রতিসরণ",
+            "অপবর্তন",
+            "অভ্যন্তরীণ পূর্ণ প্রতিফলন",
+            "বিচ্ছুরণ"
+          ],
+          "answer": 2,
+          "exp_en": "Optical fibers work on the principle of Total Internal Reflection (TIR), where light is transmitted through the core with negligible energy loss.",
+          "exp_bn": "অপটিক্যাল ফাইবার অভ্যন্তরীণ পূর্ণ প্রতিফলনের (TIR) নীতিতে কাজ করে, যার ফলে আলোক সংকেত শক্তির অপচয় ছাড়াই কোরের মধ্য দিয়ে সঞ্চালিত হয়।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Galvanisation is a method of protecting iron from rusting by coating it with a thin layer of which metal?",
+          "q_bn": "লোহাকে মরচে পড়ার হাত থেকে রক্ষা করতে গ্যালভানাইজেশন প্রক্রিয়ায় কোন ধাতুর পাতলা প্রলেপ দেওয়া হয়?",
+          "options_en": [
+            "Copper",
+            "Zinc",
+            "Tin",
+            "Aluminium"
+          ],
+          "options_bn": [
+            "তামা",
+            "দস্তা (জিঙ্ক)",
+            "টিন",
+            "অ্যালুমিনিয়াম"
+          ],
+          "answer": 1,
+          "exp_en": "Galvanisation involves coating iron or steel with a protective layer of zinc to prevent exposure to moisture and oxygen, thus preventing corrosion.",
+          "exp_bn": "লোহা বা ইস্পাতকে বাতাস ও আর্দ্রতার ক্ষতিকর প্রভাব থেকে রক্ষা করতে এবং মরচে ধরা আটকাতে তার ওপর দস্তার পাতলা প্রলেপ দেওয়া হয়।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which of the following vitamins plays a crucial role in blood coagulation (clotting)?",
+          "q_bn": "রক্ত জমাট বাঁধার (তঞ্চন) ক্ষেত্রে নিচের কোন ভিটামিনটি অত্যন্ত গুরুত্বপূর্ণ ভূমিকা পালন করে?",
+          "options_en": [
+            "Vitamin A",
+            "Vitamin D",
+            "Vitamin E",
+            "Vitamin K"
+          ],
+          "options_bn": [
+            "ভিটামিন A",
+            "ভিটামিন D",
+            "ভিটামিন E",
+            "ভিটামিন K"
+          ],
+          "answer": 3,
+          "exp_en": "Vitamin K is essential for the synthesis of prothrombin and other blood-clotting factors in the liver.",
+          "exp_bn": "যকৃতে প্রোথ্রম্বিন এবং রক্ত তঞ্চনের জন্য প্রয়োজনীয় অন্যান্য ক্লটিং উপাদান সংশ্লেষণের ক্ষেত্রে ভিটামিন K অপরিহার্য ভূমিকা পালন করে।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Hydraulic brakes used in automobiles operate directly on which scientific principle?",
+          "q_bn": "অটোমোবাইলে ব্যবহৃত হাইড্রোলিক ব্রেক সরাসরি কোন বৈজ্ঞানিক নীতির ওপর ভিত্তি করে কাজ করে?",
+          "options_en": [
+            "Archimedes' Principle",
+            "Pascal's Law",
+            "Bernoulli's Theorem",
+            "Boyle's Law"
+          ],
+          "options_bn": [
+            "আর্কিমিডিসের নীতি",
+            "পাস্কালের সূত্র",
+            "বার্নৌলির উপপাদ্য",
+            "বয়েলের সূত্র"
+          ],
+          "answer": 1,
+          "exp_en": "Hydraulic brakes work on Pascal's law, which states that pressure applied to an enclosed fluid is transmitted undiminished in all directions.",
+          "exp_bn": "হাইড্রোলিক ব্রেক পাস্কালের সূত্রের ওপর ভিত্তি করে কাজ করে, যা অনুসারে আবদ্ধ তরলের যেকোনো অংশে চাপ প্রয়োগ করলে তা সমানভাবে সবদিকে সঞ্চালিত হয়।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "What is the chemical name of common baking soda?",
+          "q_bn": "সাধারণ বেকিং সোডার রাসায়নিক নাম কী?",
+          "options_en": [
+            "Sodium carbonate",
+            "Sodium bicarbonate",
+            "Calcium oxychloride",
+            "Sodium hydroxide"
+          ],
+          "options_bn": [
+            "সোডিয়াম কার্বনেট",
+            "সোডিয়াম বাইকার্বনেট",
+            "ক্যালসিয়াম অক্সিক্লোরাইড",
+            "সোডিয়াম হাইড্রক্সাইড"
+          ],
+          "answer": 1,
+          "exp_en": "Baking soda is chemically known as Sodium hydrogen carbonate or Sodium bicarbonate (NaHCO3).",
+          "exp_bn": "বেকিং সোডার রাসায়নিক নাম হলো সোডিয়াম হাইড্রোজেন কার্বনেট বা সোডিয়াম বাইকার্বনেট (NaHCO3)।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Insulin, a peptide hormone regulating glucose metabolism, is secreted by which cells of the pancreas?",
+          "q_bn": "রক্তে গ্লুকোজের মাত্রা নিয়ন্ত্রণকারী পেপটাইড হরমোন ইনসুলিন অগ্ন্যাশয়ের কোন কোষ থেকে নিঃসৃত হয়?",
+          "options_en": [
+            "Alpha cells",
+            "Beta cells",
+            "Delta cells",
+            "F cells"
+          ],
+          "options_bn": [
+            "আলফা কোষ",
+            "বিটা কোষ",
+            "ডেল্টা কোষ",
+            "এফ কোষ"
+          ],
+          "answer": 1,
+          "exp_en": "Insulin is synthesized and secreted by the beta cells situated in the Islets of Langerhans of the pancreas.",
+          "exp_bn": "অগ্ন্যাশয়ের আইলেটস অব ল্যাঙ্গারহ্যান্সের বিটা কোষ থেকে ইনসুলিন হরমোন সংশ্লেষিত ও নিঃসৃত হয়।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "What is the SI unit of magnetic flux?",
+          "q_bn": "চৌম্বক প্রবাহের (ম্যাগনেটিক ফ্লাক্স) এসআই (SI) একক কী?",
+          "options_en": [
+            "Tesla",
+            "Weber",
+            "Henry",
+            "Gauss"
+          ],
+          "options_bn": [
+            "টেসলা",
+            "ওয়েবার",
+            "হেনরি",
+            "গাউস"
+          ],
+          "answer": 1,
+          "exp_en": "The SI unit of magnetic flux is the Weber (Wb). Tesla is the unit of magnetic flux density.",
+          "exp_bn": "চৌম্বক প্রবাহের এসআই একক হলো ওয়েবার (Wb)। অন্যদিকে টেসলা হলো চৌম্বক প্রবাহ ঘনত্বের একক।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which acid is present in ant stings that causes a sharp burning sensation?",
+          "q_bn": "পিঁপড়ের হুলে কোন অ্যাসিড উপস্থিত থাকে যা তীব্র জ্বালা সৃষ্টির কারণ?",
+          "options_en": [
+            "Methanoic acid",
+            "Acetic acid",
+            "Tartaric acid",
+            "Oxalic acid"
+          ],
+          "options_bn": [
+            "মিথানয়িক অ্যাসিড",
+            "অ্যাসিটিক অ্যাসিড",
+            "টারটারিক অ্যাসিড",
+            "অক্সালিক অ্যাসিড"
+          ],
+          "answer": 0,
+          "exp_en": "Ant stings contain methanoic acid (commonly known as formic acid, HCOOH), which triggers pain and inflammation.",
+          "exp_bn": "পিঁপড়ের হুলে মিথানয়িক অ্যাসিড (বা ফর্মিক অ্যাসিড, HCOOH) উপস্থিত থাকে, যার ফলে হুল ফোটা স্থানে ব্যথা ও জ্বালা সৃষ্টি হয়।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which human blood group is known as the universal red blood cell donor?",
+          "q_bn": "মানুষের কোন রক্তের গ্রুপকে সার্বজনীন লোহিত রক্তকণিকা দাতা (সার্বজনীন দাতা) বলা হয়?",
+          "options_en": [
+            "AB positive",
+            "AB negative",
+            "O negative",
+            "O positive"
+          ],
+          "options_bn": [
+            "AB পজিটিভ",
+            "AB নেগেটিভ",
+            "O নেগেটিভ",
+            "O পজিটিভ"
+          ],
+          "answer": 2,
+          "exp_en": "O negative (O-) blood lacks A, B, and Rh antigens, making it safe for transfusion to individuals of any blood group.",
+          "exp_bn": "O নেগেটিভ (O-) রক্তে A, B এবং Rh অ্যান্টিজেন অনুপস্থিত থাকায় এটি যেকোনো রক্তের গ্রুপের ব্যক্তিকে নিরাপদে দান করা যায়।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Heavy water is used in nuclear reactors primarily as a:",
+          "q_bn": "পারমাণবিক চুল্লিতে ভারী জল (Heavy Water) মূলত কী হিসেবে ব্যবহৃত হয়?",
+          "options_en": [
+            "Fuel",
+            "Coolant only",
+            "Moderator",
+            "Control rod material"
+          ],
+          "options_bn": [
+            "জ্বালানি",
+            "শুধুমাত্র শীতলকারী",
+            "মডারেটর (প্রশমক)",
+            "নিয়ন্ত্রণ দণ্ড"
+          ],
+          "answer": 2,
+          "exp_en": "Heavy water (Deuterium oxide, D2O) is primarily used as a moderator in nuclear reactors to slow down fast-moving neutrons.",
+          "exp_bn": "পারমাণবিক চুল্লিতে দ্রুতগামী নিউট্রনের গতি শ্লথ করার জন্য ভারী জলকে (D2O) মূলত একটি মডারেটর হিসেবে ব্যবহার করা হয়।"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-23-polity-gk",
+      "type": "daily",
+      "date": "2026-12-23",
+      "exam": "WBCS / SSC",
+      "subject": "Indian Polity, Geography & Static GK",
+      "title": "Daily Indian Polity, Geography & Static GK (2026-12-23)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0.25,
+      "questions": [
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "By which Constitutional Amendment Act were the words 'Socialist', 'Secular', and 'Integrity' added to the Preamble of the Indian Constitution?",
+          "q_bn": "কোন সংবিধান সংশোধন আইনের মাধ্যমে ভারতীয় সংবিধানের প্রস্তাবনায় 'সমাজতান্ত্রিক', 'ধর্মনিরপেক্ষ' এবং 'সংহতি' শব্দগুলি যুক্ত করা হয়েছিল?",
+          "options_en": [
+            "42nd Constitutional Amendment Act, 1976",
+            "44th Constitutional Amendment Act, 1978",
+            "52nd Constitutional Amendment Act, 1985",
+            "73rd Constitutional Amendment Act, 1992"
+          ],
+          "options_bn": [
+            "৪২তম সংবিধান সংশোধনী আইন, ১৯৭৬",
+            "৪৪তম সংবিধান সংশোধনী আইন, ১৯৭৮",
+            "৫২তম সংবিধান সংশোধনী আইন, ১৯৮৫",
+            "৭৩তম সংবিধান সংশোধনী আইন, ১৯৯২"
+          ],
+          "answer": 0,
+          "exp_en": "The 42nd Amendment Act of 1976 amended the Preamble of the Indian Constitution by adding three terms: 'Socialist', 'Secular', and 'Integrity'.",
+          "exp_bn": "১৯৭৬ সালের ৪২তম সংবিধান সংশোধনী আইনের মাধ্যমে ভারতীয় সংবিধানের প্রস্তাবনায় 'সমাজতান্ত্রিক', 'ধর্মনিরপেক্ষ' ও 'সংহতি' শব্দ তিনটি সংযোজন করা হয়।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Which Schedule of the Indian Constitution deals with the provisions regarding disqualification on grounds of defection (Anti-Defection Law)?",
+          "q_bn": "ভারতীয় সংবিধানের কোন তফসিলে দলত্যাগ বিরোধী আইন (দলত্যাগের কারণে অযোগ্যতা সংক্রান্ত বিধান) বর্ণিত রয়েছে?",
+          "options_en": [
+            "Eighth Schedule",
+            "Ninth Schedule",
+            "Tenth Schedule",
+            "Eleventh Schedule"
+          ],
+          "options_bn": [
+            "অষ্টম তফসিল",
+            "নবম তফসিল",
+            "দশম তফসিল",
+            "একাদশ তফসিল"
+          ],
+          "answer": 2,
+          "exp_en": "The Tenth Schedule was added to the Constitution by the 52nd Amendment Act, 1985, and contains the Anti-Defection Law.",
+          "exp_bn": "১৯৮৫ সালের ৫২তম সংবিধান সংশোধনীর মাধ্যমে সংবিধানে দশম তফসিল যুক্ত করা হয়, যা দলত্যাগ বিরোধী আইন নামে পরিচিত।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "The Duncan Passage separates which of the following island groups?",
+          "q_bn": "ডানকান প্যাসেজ (Duncan Passage) নিম্নলিখিত কোন দুটি দ্বীপের মধ্যবর্তী অঞ্চলে অবস্থিত?",
+          "options_en": [
+            "South Andaman and Little Andaman",
+            "North Andaman and Middle Andaman",
+            "Little Andaman and Car Nicobar",
+            "Car Nicobar and Great Nicobar"
+          ],
+          "options_bn": [
+            "দক্ষিণ আন্দামান ও লিটল আন্দামান",
+            "উত্তর আন্দামান ও মধ্য আন্দামান",
+            "লিটল আন্দামান ও কার নিকোবর",
+            "কার নিকোবর ও গ্রেট নিকোবর"
+          ],
+          "answer": 0,
+          "exp_en": "The Duncan Passage is a strait in the Indian Ocean that separates South Andaman from Little Andaman.",
+          "exp_bn": "ডানকান প্যাসেজ হলো ভারত মহাসাগরের একটি প্রণালী যা দক্ষিণ আন্দামানকে লিটল আন্দামান থেকে পৃথক করেছে।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "The river Brahmaputra originates from which glacier near Lake Manasarovar?",
+          "q_bn": "ব্রহ্মপুত্র নদ মানস সরোবরের নিকটবর্তী কোন হিমবাহ থেকে উৎপন্ন হয়েছে?",
+          "options_en": [
+            "Gangotri Glacier",
+            "Chemayungdung Glacier",
+            "Siachen Glacier",
+            "Zemu Glacier"
+          ],
+          "options_bn": [
+            "গঙ্গোত্রী হিমবাহ",
+            "চেমায়ুংদুং হিমবাহ",
+            "সিয়াচেন হিমবাহ",
+            "জেমু হিমবাহ"
+          ],
+          "answer": 1,
+          "exp_en": "The Brahmaputra River originates under the name Tsangpo from the Chemayungdung glacier in the Kailash range near Lake Manasarovar in Tibet.",
+          "exp_bn": "ব্রহ্মপুত্র নদ তিব্বতের মানস সরোবরের কাছে কৈলাস পর্বতমালার চেমায়ুংদুং হিমবাহ থেকে সাংপো নামে উৎপন্ন হয়েছে।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Which of the following Indian states has the longest mainland coastline?",
+          "q_bn": "ভারতের কোন রাজ্যের মূল ভূখণ্ডের উপকূলরেখা সবচেয়ে দীর্ঘ?",
+          "options_en": [
+            "Tamil Nadu",
+            "Andhra Pradesh",
+            "Maharashtra",
+            "Gujarat"
+          ],
+          "options_bn": [
+            "তামিলনাড়ু",
+            "অন্ধ্রপ্রদেশ",
+            "মহারাষ্ট্র",
+            "গুজরাট"
+          ],
+          "answer": 3,
+          "exp_en": "Gujarat has the longest mainland coastline in India, extending over approximately 1,600 km.",
+          "exp_bn": "ভারতের রাজ্যগুলির মধ্যে গুজরাটের উপকূলরেখা সবচেয়ে দীর্ঘ, যার দৈর্ঘ্য প্রায় ১,৬০০ কিলোমিটার।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Under which Article of the Indian Constitution does a High Court have the power to issue writs for the enforcement of Fundamental Rights?",
+          "q_bn": "ভারতীয় সংবিধানের কোন অনুচ্ছেদের অধীনে একটি হাইকোর্টের মৌলিক অধিকার বলবৎ করার জন্য রিট (Writ) জারি করার ক্ষমতা রয়েছে?",
+          "options_en": [
+            "Article 32",
+            "Article 131",
+            "Article 226",
+            "Article 143"
+          ],
+          "options_bn": [
+            "ধারা ৩২",
+            "ধারা ১৩১",
+            "ধারা ২২৬",
+            "ধারা ১৪৩"
+          ],
+          "answer": 2,
+          "exp_en": "Article 226 empowers the High Courts to issue writs for the enforcement of Fundamental Rights as well as for other legal purposes.",
+          "exp_bn": "ভারতীয় সংবিধানের ২২৬ নম্বর ধারার অধীনে হাইকোর্ট মৌলিক অধিকার প্রয়োগসহ যেকোনো আইনগত উদ্দেশ্যে রিট বা নির্দেশ জারি করতে পারে।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Keibul Lamjao, the world's only floating national park, is situated on which lake?",
+          "q_bn": "বিশ্বের একমাত্র ভাসমান জাতীয় উদ্যান 'কিবুল লামজাও' কোন হ্রদের ওপর অবস্থিত?",
+          "options_en": [
+            "Chilika Lake",
+            "Loktak Lake",
+            "Pulicat Lake",
+            "Vembanad Lake"
+          ],
+          "options_bn": [
+            "চিল্কা হ্রদ",
+            "লোকটাক হ্রদ",
+            "পুলিকট হ্রদ",
+            "ভেম্বানাদ হ্রদ"
+          ],
+          "answer": 1,
+          "exp_en": "Keibul Lamjao National Park is located on Loktak Lake in Manipur and is famous for the endangered brow-antlered deer (Sangai).",
+          "exp_bn": "কিবুল লামজাও জাতীয় উদ্যানটি মণিপুরের লোকটাক হ্রদে অবস্থিত এবং এটি বিপন্ন প্রজাতির সাঙ্গাই হরিণের প্রাকৃতিক আবাসস্থল।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Through how many Indian states does the Tropic of Cancer pass?",
+          "q_bn": "কর্কটক্রান্তি রেখা ভারতের মোট কতগুলি রাজ্যের ওপর দিয়ে অতিক্রম করেছে?",
+          "options_en": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "options_bn": [
+            "৬",
+            "৭",
+            "৮",
+            "৯"
+          ],
+          "answer": 2,
+          "exp_en": "The Tropic of Cancer (23.5° N) passes through 8 Indian states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram.",
+          "exp_bn": "কর্কটক্রান্তি রেখা (২৩.৫° উত্তর) ভারতের ৮টি রাজ্যের ওপর দিয়ে গেছে: গুজরাট, রাজস্থান, মধ্যপ্রদেশ, ছত্তিশগড়, ঝাড়খণ্ড, পশ্চিমবঙ্গ, ত্রিপুরা এবং মিজোরাম।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Sattriya, recognised as one of the eight classical dance forms of India, originated in which state?",
+          "q_bn": "ভারতের আটটি ধ্রুপদী নৃত্যের অন্যতম 'সত্রিয়া' (Sattriya) কোন রাজ্যে উদ্ভূত হয়েছে?",
+          "options_en": [
+            "Assam",
+            "Manipur",
+            "Odisha",
+            "Kerala"
+          ],
+          "options_bn": [
+            "অসম",
+            "মণিপুর",
+            "ওড়িশা",
+            "কেরল"
+          ],
+          "answer": 0,
+          "exp_en": "Sattriya originated in Assam and was introduced in the 15th century by the great Vaishnavite reformer and saint Srimanta Sankardev.",
+          "exp_bn": "সত্রিয়া নৃত্য আসামে পঞ্চদশ শতকে বৈষ্ণব সন্ত এবং সমাজ সংস্কারক শ্রীমন্ত শঙ্করদেব দ্বারা প্রবর্তিত হয়েছিল।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Who is the ex-officio Chairman of the Rajya Sabha (Council of States) in India?",
+          "q_bn": "ভারতের রাজ্যসভার পদাধিকারবলে সভাপতি (চেয়ারম্যান) কে হন?",
+          "options_en": [
+            "The President of India",
+            "The Vice-President of India",
+            "The Prime Minister of India",
+            "The Speaker of Lok Sabha"
+          ],
+          "options_bn": [
+            "ভারতের রাষ্ট্রপতি",
+            "ভারতের উপরাষ্ট্রপতি",
+            "ভারতের প্রধানমন্ত্রী",
+            "লোকসভার স্পিকার"
+          ],
+          "answer": 1,
+          "exp_en": "According to Article 64 and Article 89(1) of the Indian Constitution, the Vice-President of India is the ex-officio Chairman of the Rajya Sabha.",
+          "exp_bn": "সংবিধানের ৬৪ এবং ৮৯(১) অনুচ্ছেদ অনুসারে ভারতের উপরাষ্ট্রপতি পদাধিকারবলে রাজ্যসভার চেয়ারম্যানের দায়িত্ব পালন করেন।"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-23-tet-pedagogy-evs",
+      "type": "daily",
+      "date": "2026-12-23",
+      "exam": "WB TET",
+      "subject": "Child Development, Pedagogy & Environmental Studies",
+      "title": "Daily Child Development, Pedagogy & Environmental Studies (2026-12-23)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0,
+      "questions": [
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Who is known as the father of Operant Conditioning?",
+          "q_bn": "সক্রিয় অনুবর্তন তত্ত্বের (Operant Conditioning) প্রবক্তা কে?",
+          "options_en": [
+            "I. P. Pavlov",
+            "B. F. Skinner",
+            "E. L. Thorndike",
+            "Jean Piaget"
+          ],
+          "options_bn": [
+            "আই পি প্যাভলভ",
+            "বি এফ স্কিনার",
+            "ই এল থর্নডাইক",
+            "জিন পিয়াজে"
+          ],
+          "answer": 1,
+          "exp_en": "B. F. Skinner is widely recognized as the father of Operant Conditioning, demonstrating how behavior is influenced by reinforcement and punishment.",
+          "exp_bn": "বি এফ স্কিনারকে সক্রিয় অনুবর্তন তত্ত্বের প্রবক্তা বলা হয়, যা শেখার প্রক্রিয়ায় বলপ্রয়োগ বা পুরস্কার এবং শাস্তির ভূমিকার ওপর জোর দেয়।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "According to Jean Piaget, the stage of cognitive development characterized by abstract thinking and logical reasoning is:",
+          "q_bn": "জিন পিয়াজের তত্ত্ব অনুযায়ী, বিমূর্ত চিন্তা এবং যৌক্তিক যুক্তির স্তরটি কোনটি?",
+          "options_en": [
+            "Sensorimotor stage",
+            "Preoperational stage",
+            "Concrete operational stage",
+            "Formal operational stage"
+          ],
+          "options_bn": [
+            "সংবেদনশীল-সঞ্চালনমূলক স্তর",
+            "প্রাক-সক্রিয়তামূলক স্তর",
+            "মূর্ত সক্রিয়তামূলক স্তর",
+            "নিয়ন্ত্রিত বা মূর্তহীন সঞ্চালনমূলক স্তর / বিমূর্ত সক্রিয়তামূলক স্তর"
+          ],
+          "answer": 3,
+          "exp_en": "The Formal Operational Stage (starting from about age 12) is characterized by abstract thinking, systematic problem-solving, and logical reasoning.",
+          "exp_bn": "আনুষ্ঠানিক বা বিমূর্ত সক্রিয়তামূলক স্তরে (প্রায় ১২ বছর বয়স থেকে শুরু) শিশুরা বিমূর্ত চিন্তা এবং যৌক্তিক বিশ্লেষণ করতে সক্ষম হয়।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Which of the following gases is primarily responsible for global warming?",
+          "q_bn": "নিচের কোন গ্যাসটি বিশ্ব উষ্ণায়নের (Global Warming) জন্য প্রধানত দায়ী?",
+          "options_en": [
+            "Oxygen",
+            "Carbon dioxide",
+            "Nitrogen",
+            "Hydrogen"
+          ],
+          "options_bn": [
+            "অক্সিজেন",
+            "কার্বন ডাইঅক্সাইড",
+            "নাইট্রোজেন",
+            "হাইড্রোজেন"
+          ],
+          "answer": 1,
+          "exp_en": "Carbon dioxide (CO2) is the primary greenhouse gas contributing to global warming due to human activities like fossil fuel burning.",
+          "exp_bn": "জীবাশ্ম জ্বালানি দহন ও মানবসৃষ্ট নানা কারণে বাতাসে কার্বন ডাইঅক্সাইড বৃদ্ধি পাওয়ায় এটি বিশ্ব উষ্ণায়নের প্রধান কারণ।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Zone of Proximal Development (ZPD) is a concept associated with which psychologist?",
+          "q_bn": "নিকটবর্তী বিকাশের ক্ষেত্র বা ZPD ধারণাটি কোন মনোবিদের সঙ্গে যুক্ত?",
+          "options_en": [
+            "Lev Vygotsky",
+            "Jean Piaget",
+            "Lawrence Kohlberg",
+            "Jerome Bruner"
+          ],
+          "options_bn": [
+            "লেভ ভাইগটস্কি",
+            "জিন পিয়াজে",
+            "লরেন্স কোলবার্গ",
+            "জেরোম ব্রুনার"
+          ],
+          "answer": 0,
+          "exp_en": "Lev Vygotsky introduced the Zone of Proximal Development (ZPD) in his sociocultural theory of cognitive development.",
+          "exp_bn": "লেভ ভাইগটস্কি তাঁর সামাজিক-সাংস্কৃতিক জ্ঞানীয় বিকাশ তত্ত্বে জোন অফ প্রক্সিমাল ডেভেলপমেন্ট (ZPD) ধারণাটি প্রবর্তন করেন।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Which of the following is a non-biodegradable pollutant?",
+          "q_bn": "নিচের কোনটি একটি অপচনশীল বা অজৈবভঙ্গুর (Non-biodegradable) দূষক?",
+          "options_en": [
+            "Paper waste",
+            "Plant leaves",
+            "Plastic bags",
+            "Animal dung"
+          ],
+          "options_bn": [
+            "কাগজের বর্জ্য",
+            "উদ্ভিদের পাতা",
+            "প্লাস্টিক ব্যাগ",
+            "পশুর মলমূত্র"
+          ],
+          "answer": 2,
+          "exp_en": "Plastic bags cannot be decomposed naturally by microorganisms, making them non-biodegradable and harmful to the environment.",
+          "exp_bn": "প্লাস্টিক ব্যাগ প্রাকৃতিক উপায়ে অণুজীব দ্বারা পচনশীল নয়, তাই এটি পরিবেশের জন্য ক্ষতিকর একটি অপচনশীল দূষক।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "The Right to Education (RTE) Act came into force in India in which year?",
+          "q_bn": "ভারতে কত সালে শিক্ষালাভের অধিকার আইন (RTE Act) কার্যকর হয়?",
+          "options_en": [
+            "2005",
+            "2008",
+            "2009",
+            "2010"
+          ],
+          "options_bn": [
+            "২০০৫",
+            "২০০৮",
+            "২০০৯",
+            "২০১০"
+          ],
+          "answer": 3,
+          "exp_en": "The Right of Children to Free and Compulsory Education (RTE) Act was passed in 2009 and came into force on April 1, 2010.",
+          "exp_bn": "বিনামূল্যে ও বাধ্যতামূলক শিশুশিক্ষা অধিকার আইন (RTE Act) ২০০৯ সালে পাশ হলেও ২০১০ সালের ১লা এপ্রিল থেকে তা কার্যকর হয়।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Which layer of the atmosphere contains the ozone layer that absorbs harmful ultraviolet rays?",
+          "q_bn": "বায়ুমণ্ডলের কোন স্তরে ওজন স্তর অবস্থিত যা ক্ষতিকারক অতিবেগুনি রশ্মি শোষণ করে?",
+          "options_en": [
+            "Troposphere",
+            "Stratosphere",
+            "Mesosphere",
+            "Thermosphere"
+          ],
+          "options_bn": [
+            "ট্রপোস্ফিয়ার",
+            "স্ট্র্যাটোস্ফিয়ার",
+            "মেসোস্ফিয়ার",
+            "থার্মোস্ফিয়ার"
+          ],
+          "answer": 1,
+          "exp_en": "The stratosphere contains the ozone layer which plays a crucial role in absorbing harmful UV radiation from the sun.",
+          "exp_bn": "স্ট্র্যাটোস্ফিয়ার স্তরে ওজন গ্যাস থাকে যা সূর্য থেকে আসা ক্ষতিকারক অতিবেগুনি রশ্মি শোষণ করে জীবকুলকে রক্ষা করে।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "According to Lawrence Kohlberg, the level of moral development where morality is defined by social rules and laws is:",
+          "q_bn": "লরেন্স কোলবারগের নৈতিক বিকাশ তত্ত্ব অনুযায়ী, যে স্তরে সামাজিক নিয়ম ও আইন দ্বারা নৈতিকতা নির্ধারিত হয় সেটি হলো:",
+          "options_en": [
+            "Pre-conventional level",
+            "Conventional level",
+            "Post-conventional level",
+            "Intuitive level"
+          ],
+          "options_bn": [
+            "প্রাক-প্রথাগত স্তর",
+            "প্রথাগত স্তর",
+            "প্রথাবহির্ভূত বা উত্তর-প্রথাগত স্তর",
+            "স্বজ্ঞাত স্তর"
+          ],
+          "answer": 1,
+          "exp_en": "At the conventional level of moral development, individuals focus on conforming to social rules, laws, and societal expectations.",
+          "exp_bn": "প্রথাগত স্তরে (Conventional level) ব্যক্তি সমাজের নিয়মকানুন, আইন এবং সামাজিক প্রত্যাশা মেনে চলার মাধ্যমে নৈতিকতা বিচার করে।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "What is the primary objective of formative assessment in education?",
+          "q_bn": "শিক্ষাদানে গঠনমূলক মূল্যায়নের (Formative Assessment) প্রধান উদ্দেশ্য কী?",
+          "options_en": [
+            "To grade and rank students at the end of the year",
+            "To monitor student learning and provide ongoing feedback",
+            "To select students for higher education",
+            "To evaluate teacher performance only"
+          ],
+          "options_bn": [
+            "বছরের শেষে শিক্ষার্থীদের গ্রেড ও র‍্যাংক প্রদান করা",
+            "শিক্ষার্থীর শিখন প্রক্রিয়া পর্যবেক্ষণ করা এবং নিয়মিত মতামত বা ফিডব্যাক দেওয়া",
+            "উচ্চশিক্ষার জন্য শিক্ষার্থী নির্বাচন করা",
+            "শুধুমাত্র শিক্ষকের কর্মদক্ষতা মূল্যায়ন করা"
+          ],
+          "answer": 1,
+          "exp_en": "Formative assessment is used to monitor student learning continuously during the instructional process to provide feedback that improves teaching and learning.",
+          "exp_bn": "শিক্ষণ-শিক্ষণ চলাকালীন নিয়মিত শিক্ষার্থীদের অগ্রগতি পর্যবেক্ষণ করে প্রয়োজনীয় সংশোধনমূলক মতামত দেওয়াই গঠনমূলক মূল্যায়নের মূল লক্ষ্য।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Minamata disease is caused by poisoning due to which of the following elements?",
+          "q_bn": "মিনামাটা রোগটি নিচের কোন মৌল বা ধাতুর বিষক্রিয়ার ফলে ঘটে?",
+          "options_en": [
+            "Cadmium",
+            "Lead",
+            "Mercury",
+            "Arsenic"
+          ],
+          "options_bn": [
+            "ক্যাডমিয়াম",
+            "সীসা",
+            "পারদ",
+            "আর্সেনিক"
+          ],
+          "answer": 2,
+          "exp_en": "Minamata disease is a neurological syndrome caused by severe mercury poisoning, first identified in Minamata city, Japan.",
+          "exp_bn": "জাপানের মিনামাটা শহরে প্রথম দেখা যাওয়া এই রোগটি পারদ (Mercury) দূষণ বা বিষক্রিয়ার ফলে স্নায়ুতন্ত্রের ক্ষতির কারণে ঘটে।"
+        }
+      ]
+    }
+  ]
+}
