@@ -36,13 +36,14 @@
       </div>
     </header>
 
-    <!-- 6-Tab Navigation -->
+    <!-- 7-Tab Navigation -->
     <nav class="tabs" id="main-tabs">
       <button class="tab active" data-tab="daily">Daily Sets</button>
       <button class="tab" data-tab="fullmock">Full Mock Test</button>
       <button class="tab" data-tab="custom">Custom Maker</button>
       <button class="tab" data-tab="pyq">PYQ Library</button>
       <button class="tab" data-tab="review" id="tab-btn-review">Review Bank</button>
+      <button class="tab" data-tab="analytics">Analytics</button>
       <button class="tab" data-tab="export">Export Studio</button>
     </nav>
 
@@ -53,6 +54,7 @@
       <section id="tab-custom" class="tab-panel"></section>
       <section id="tab-pyq" class="tab-panel"></section>
       <section id="tab-review" class="tab-panel"></section>
+      <section id="tab-analytics" class="tab-panel"></section>
       <section id="tab-export" class="tab-panel"></section>
     </main>
 
@@ -73,6 +75,7 @@
   <script src="exporter.js"></script>
   <script src="generator.js"></script>
   <script src="pyq-importer.js"></script>
+  <script src="analytics.js"></script>
   <script src="app.js"></script>
   <script>
     // Register Service Worker on web (skipped inside native Capacitor APK)
