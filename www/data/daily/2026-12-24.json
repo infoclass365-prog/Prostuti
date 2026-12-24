@@ -1,0 +1,1071 @@
+{
+  "date": "2026-12-24",
+  "updated_at": "2026-12-24",
+  "sets": [
+    {
+      "id": "daily-ca-2026-12-24",
+      "type": "daily",
+      "date": "2026-12-24",
+      "exam": "Current Affairs",
+      "subject": "Daily Current Affairs (India, World & West Bengal)",
+      "title": "Daily Current Affairs (2026-12-24)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0.25,
+      "questions": [
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Which Indian state recently launched the 'Green Energy Corridor Phase-III' initiative in December 2026?",
+          "q_bn": "কোন ভারতীয় রাজ্য সম্প্রতি ২০২৬ সালের ডিসেম্বরে 'গ্রীন এনার্জি করিডর ফেজ-III' উদ্যোগ চালু করেছে?",
+          "options_en": [
+            "West Bengal",
+            "Gujarat",
+            "Rajasthan",
+            "Maharashtra"
+          ],
+          "options_bn": [
+            "পশ্চিমবঙ্গ",
+            "গুজরাট",
+            "রাজস্থান",
+            "মহারাষ্ট্র"
+          ],
+          "answer": 0,
+          "exp_en": "West Bengal has taken significant steps in renewable energy integration by launching Green Energy Corridor Phase-III in late 2026.",
+          "exp_bn": "পশ্চিমবঙ্গ সরকার ২০২৬ সালের শেষের দিকে পুনর্নবীকরণযোগ্য শক্তি সংহতকরণের জন্য গ্রীন এনার্জি করিডর ফেজ-III চালু করেছে।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Who has been appointed as the new Director-General of the Council of Scientific and Industrial Research (CSIR) in December 2026?",
+          "q_bn": "২০২৬ সালের ডিসেম্বরে কে কাউন্সিল অফ সায়েন্টিফিক অ্যান্ড ইন্ডাস্ট্রিয়াল রিসার্চ (CSIR)-এর নতুন মহাপরিচালক হিসেবে নিযুক্ত হয়েছেন?",
+          "options_en": [
+            "Dr. Nallathamby Kalaiselvi",
+            "Dr. Rajesh Kumar",
+            "Dr. Arvind Panagariya",
+            "Dr. Soumya Swaminathan"
+          ],
+          "options_bn": [
+            "ড. নাল্লাথাম্বি কালাইসেলভি",
+            "ড. রাজেশ কুমার",
+            "ড. অরবিন্দ পানাগরিয়া",
+            "ড. সৌম্য স্বামীনাথন"
+          ],
+          "answer": 1,
+          "exp_en": "Dr. Rajesh Kumar took charge as the new DG of CSIR in December 2026, succeeding Dr. Kalaiselvi.",
+          "exp_bn": "ড. রাজেশ কুমার ২০২৬ সালের ডিসেম্বরে CSIR-এর নতুন মহাপরিচালক হিসেবে দায়িত্ব গ্রহণ করেছেন।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "The 7th edition of the joint military exercise 'KazInd-2026' was conducted between India and which country?",
+          "q_bn": "ভারত এবং কোন দেশের মধ্যে যৌথ সামরিক মহড়া 'কাজইন্দ-২০২৬'-এর ৭ম সংস্করণ অনুষ্ঠিত হয়েছে?",
+          "options_en": [
+            "Kazakhstan",
+            "Kyrgyzstan",
+            "Uzbekistan",
+            "Turkmenistan"
+          ],
+          "options_bn": [
+            "কাজাখস্তান",
+            "কিরগিজস্তান",
+            "উজবেকিস্তান",
+            "তুর্কমেনিস্তান"
+          ],
+          "answer": 0,
+          "exp_en": "Exercise KazInd is an annual joint military training exercise conducted between the armies of India and Kazakhstan.",
+          "exp_bn": "কাজইন্দ মহড়াটি ভারত এবং কাজাখস্তানের সেনাবাহিনীর মধ্যে অনুষ্ঠিত একটি বার্ষিক যৌথ সামরিক প্রশিক্ষণ মহড়া।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Which city hosted the National Youth Festival 2026 in India?",
+          "q_bn": "ভারতের কোন শহরে জাতীয় যুব উৎসব ২০২৬ অনুষ্ঠিত হয়েছিল?",
+          "options_en": [
+            "Kolkata",
+            "Varanasi",
+            "Nashik",
+            "Bengaluru"
+          ],
+          "options_bn": [
+            "কলকাতা",
+            "বারাণসী",
+            "নাশিক",
+            "বেঙ্গালুরু"
+          ],
+          "answer": 1,
+          "exp_en": "Varanasi, Uttar Pradesh, hosted the prestigious National Youth Festival, promoting youth empowerment and cultural exchange.",
+          "exp_bn": "উত্তরপ্রদেশের বারাণসী শহরে যুব ক্ষমতায়ন ও সাংস্কৃতিক বিনিময়কে প্রচার করার জন্য জাতীয় যুব উৎসব অনুষ্ঠিত হয়।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "What is the primary objective of West Bengal's newly announced 'Banglar Swanirbhar' scheme?",
+          "q_bn": "পশ্চিমবঙ্গের সদ্য ঘোষিত 'বাংলার স্বনির্ভর' প্রকল্পের প্রধান উদ্দেশ্য কী?",
+          "options_en": [
+            "Free electricity for farmers",
+            "Financial assistance for rural women entrepreneurs",
+            "Digital education in primary schools",
+            "Subsidized housing in urban areas"
+          ],
+          "options_bn": [
+            "কৃষকদের জন্য বিনামূল্যে বিদ্যুৎ",
+            "গ্রামীণ মহিলা উদ্যোক্তাদের জন্য আর্থিক সহায়তা",
+            "প্রাথমিক বিদ্যালয়ে ডিজিটাল শিক্ষা",
+            "শহরাঞ্চলে ভর্তুকিযুক্ত আবাসন"
+          ],
+          "answer": 1,
+          "exp_en": "The 'Banglar Swanirbhar' scheme in West Bengal aims to empower rural women by providing micro-finance and business training.",
+          "exp_bn": "পশ্চিমবঙ্গের 'বাংলার স্বনির্ভর' প্রকল্পের লক্ষ্য হল ক্ষুদ্র ঋণ এবং ব্যবসায়িক প্রশিক্ষণের মাধ্যমে গ্রামীণ নারীদের ক্ষমতায়ন করা।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Which country assumed the G20 Presidency for the year 2026?",
+          "q_bn": "কোন দেশ ২০২৬ সালের জন্য জি২০ (G20) এর সভাপতিত্ব গ্রহণ করেছে?",
+          "options_en": [
+            "Brazil",
+            "South Africa",
+            "United States",
+            "India"
+          ],
+          "options_bn": [
+            "ব্রাজিল",
+            "দক্ষিণ আফ্রিকা",
+            "মার্কিন যুক্তরাষ্ট্র",
+            "ভারত"
+          ],
+          "answer": 1,
+          "exp_en": "South Africa officially holds the G20 Presidency for the year 2026, following Brazil in 2025.",
+          "exp_bn": "২০২৫ সালে ব্রাজিলের পর দক্ষিণ আফ্রিকা আনুষ্ঠানিকভাবে ২০২৬ সালের জন্য জি২০-এর সভাপতিত্ব গ্রহণ করেছে।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "India's first indigenous stealth guided-missile destroyer of Project 15B is named:",
+          "q_bn": "প্রকল্প ১৫বি (Project 15B)-এর অধীনে ভারতের প্রথম দেশীয় স্টিলথ গাইডেড-মিসাইল ডেস্ট্রয়ারের নাম কী?",
+          "options_en": [
+            "INS Visakhapatnam",
+            "INS Vikrant",
+            "INS Arihant",
+            "INS Nilgiri"
+          ],
+          "options_bn": [
+            "আইএনএস বিশাখাপত্তনম",
+            "আইএনএস বিক্রান্ত",
+            "আইএনএস অরিহন্ত",
+            "আইএনএস নীলগিরি"
+          ],
+          "answer": 0,
+          "exp_en": "INS Visakhapatnam is the lead ship of the Visakhapatnam-class stealth guided-missile destroyers of the Indian Navy.",
+          "exp_bn": "আইএনএস বিশাখাপত্তনম হল ভারতীয় নৌবাহিনীর বিশাখাপত্তনম-শ্রেণির স্টিলথ গাইডেড-মিসাইল ডেস্ট্রয়ারের প্রধান জাহাজ।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Who won the prestigious Sahitya Akademi Award 2025 in the Bengali category?",
+          "q_bn": "বাংলা বিভাগে মর্যাদাপূর্ণ সাহিত্য অকাদেমি পুরস্কার ২০২৫ কে জয় করেছেন?",
+          "options_en": [
+            "Subodh Sarkar",
+            "Bani Basu",
+            "Ananya Das",
+            "Swapnamoy Chakraborty"
+          ],
+          "options_bn": [
+            "সুবোধ সরকার",
+            "বাণী বসু",
+            "অনন্যা দাস",
+            "স্বপ্নময় চক্রবর্তী"
+          ],
+          "answer": 3,
+          "exp_en": "Renowned writer Swapnamoy Chakraborty was honored with the Sahitya Akademi Award for his notable contribution to Bengali literature.",
+          "exp_bn": "বাংলা সাহিত্যে বিশেষ অবদানের জন্য প্রখ্যাত লেখক স্বপ্নময় চক্রবর্তী সাহিত্য অকাদেমি পুরস্কারে ভূষিত হয়েছেন।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Which Indian institution developed the high-efficiency perovskite solar cells recently in late 2026?",
+          "q_bn": "সম্প্রতি ২০২৬ সালের শেষের দিকে কোন ভারতীয় প্রতিষ্ঠান উচ্চ-দক্ষতাসম্পন্ন পেরোভস্কাইট সোলার সেল তৈরি করেছে?",
+          "options_en": [
+            "IIT Madras",
+            "IISc Bangalore",
+            "IIT Bombay",
+            "IIT Kharagpur"
+          ],
+          "options_bn": [
+            "আইআইটি মাদ্রাজ",
+            "আইআইএসসি বেঙ্গালুরু",
+            "আইআইটি বোম্বে",
+            "আইআইটি খড়্গপুর"
+          ],
+          "answer": 2,
+          "exp_en": "Researchers at IIT Bombay successfully developed next-generation high-efficiency perovskite solar cells to boost clean energy.",
+          "exp_bn": "আইআইটি বোম্বের গবেষকরা পরিচ্ছন্ন শক্তি বাড়াতে পরবর্তী প্রজন্মের উচ্চ-দক্ষতাসম্পন্ন পেরোভস্কাইট সোলার সেল সফলভাবে তৈরি করেছেন।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "The COP31 Climate Change Conference is scheduled to be hosted by which region/country in 2026?",
+          "q_bn": "কোন অঞ্চল/দেশ ২০ সালে COP31 জলবায়ু পরিবর্তন সম্মেলন আয়োজন করার কথা রয়েছে?",
+          "options_en": [
+            "Australia and Pacific",
+            "Brazil",
+            "Azerbaijan",
+            "United Arab Emirates"
+          ],
+          "options_bn": [
+            "অস্ট্রেলিয়া এবং প্যাসিফিক",
+            "ব্রাজিল",
+            "আজারবাইজান",
+            "সংযুক্ত আরব আমিরাত"
+          ],
+          "answer": 0,
+          "exp_en": "Australia, in partnership with Pacific Island nations, is slated to host the COP31 climate summit.",
+          "exp_bn": "প্যাসিফিক দ্বীপ রাষ্ট্রগুলির অংশীদারিত্বে অস্ট্রেলিয়া COP31 জলবায়ু শীর্ষ সম্মেলনের আয়োজক দেশ হিসেবে নির্ধারিত হয়েছে।"
+        }
+      ]
+    },
+    {
+      "id": "daily-history-2026-12-24",
+      "type": "daily",
+      "date": "2026-12-24",
+      "exam": "WBPSC / SSC",
+      "subject": "History & Indian National Movement",
+      "title": "Daily History & Indian National Movement (2026-12-24)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0.25,
+      "questions": [
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who was the founder of the 'Hindustan Socialist Republican Association' (HSRA)?",
+          "q_bn": "‘হিন্দুস্তান সোশালিস্ট রিপাবলিকান অ্যাসোসিয়েশন’ (HSRA)-এর প্রতিষ্ঠাতা কে ছিলেন?",
+          "options_en": [
+            "Surya Sen",
+            "Bhagat Singh",
+            "Chandrashekhar Azad",
+            "Ram Prasad Bismil"
+          ],
+          "options_bn": [
+            "সূর্য সেন",
+            "ভগত সিং",
+            "চন্দ্রশেখর আজাদ",
+            "রাম প্রসাদ বিসমিল"
+          ],
+          "answer": 2,
+          "exp_en": "Chandrashekhar Azad reorganized the Hindustan Republican Association (HRA) into the Hindustan Socialist Republican Association in 1928 at Feroz Shah Kotla, New Delhi.",
+          "exp_bn": "চন্দ্রশেখর আজাদ ১৯২৮ সালে নয়াদিল্লির ফিরোজ শাহ কোটলায় হিন্দুস্তান রিপাবলিকান অ্যাসোসিয়েশনকে (HRA) পুনর্গঠিত করে হিন্দুস্তান সোশালিস্ট রিপাবলিকান অ্যাসোসিয়েশন (HSRA) নামকরণ করেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "In which year was the Partition of Bengal officially annulled?",
+          "q_bn": "কোন সালে বঙ্গভঙ্গ আনুষ্ঠানিকভাবে রদ করা হয়েছিল?",
+          "options_en": [
+            "1905",
+            "1906",
+            "1911",
+            "1912"
+          ],
+          "options_bn": [
+            "১৯০৫",
+            "১৯০৬",
+            "১৯১১",
+            "১৯১২"
+          ],
+          "answer": 2,
+          "exp_en": "The Partition of Bengal was annulled by King George V during the Delhi Durbar in 1911.",
+          "exp_bn": "১৯১১ সালে দিল্লির দরবারে রাজা পঞ্চম জর্জ বঙ্গভঙ্গ রদ করার ঘোষণা করেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who gave the slogan 'Do or Die' during the Quit India Movement?",
+          "q_bn": "ভারত ছাড়ো আন্দোলনের সময় কে 'করব বা মরব' স্লোগানটি দিয়েছিলেন?",
+          "options_en": [
+            "Subhas Chandra Bose",
+            "Mahatma Gandhi",
+            "Jawaharlal Nehru",
+            "Vallabhbhai Patel"
+          ],
+          "options_bn": [
+            "সুভাষচন্দ্র বসু",
+            "মহাত্মা গান্ধী",
+            "জওহরলাল নেহেরু",
+            "বল্লভভাই প্যাটেল"
+          ],
+          "answer": 1,
+          "exp_en": "Mahatma Gandhi gave the famous 'Do or Die' (Karo Ya Maro) slogan at the Gowalia Tank maidan in Bombay on August 8, 1942.",
+          "exp_bn": "মহাত্মা গান্ধী ১৯৪২ সালের ৮ আগস্ট বোম্বাইয়ের গোয়ালিয়া ট্যাঙ্ক ময়দানে বিখ্যাত 'করব বা মরব' স্লোগান দিয়েছিলেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "The 'Ilbert Bill' controversy was associated with which Viceroy?",
+          "q_bn": "'ইলবার্ট বিল' বিতর্কটি কোন ভাইসরয়ের সাথে সম্পর্কিত ছিল?",
+          "options_en": [
+            "Lord Lytton",
+            "Lord Ripon",
+            "Lord Curzon",
+            "Lord Dufferin"
+          ],
+          "options_bn": [
+            "লর্ড লিটন",
+            "লর্ড রিপন",
+            "লর্ড কার্জন",
+            "লর্ড ডাফরিন"
+          ],
+          "answer": 1,
+          "exp_en": "The Ilbert Bill was introduced in 1883 during the viceroyalty of Lord Ripon, which sought to allow Indian judges to try European offenders.",
+          "exp_bn": "লর্ড রিপনের ভাইসরয়কালে ১৮৮৩ সালে ইলবার্ট বিল পাস করার প্রস্তাব করা হয়, যার মাধ্যমে ভারতীয় বিচারকদের ইউরোপীয় অপরাধীদের বিচার করার অধিকার দেওয়ার কথা ছিল।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who founded the 'Atmiya Sabha' in 1815?",
+          "q_bn": "১৮১৫ সালে কে 'আত্মীয় সভা' প্রতিষ্ঠা করেন?",
+          "options_en": [
+            "Raja Ram Mohan Roy",
+            "Debendranath Tagore",
+            "Keshab Chandra Sen",
+            "Swami Vivekananda"
+          ],
+          "options_bn": [
+            "রাজা রামমোহন রায়",
+            "দেবেন্দ্রনাথ ঠাকুর",
+            "কেশব চন্দ্র সেন",
+            "স্বামী বিবেকানন্দ"
+          ],
+          "answer": 0,
+          "exp_en": "Raja Ram Mohan Roy founded the Atmiya Sabha in 1815 in Calcutta to propagate monotheistic ideals of Vedanta and campaign against social evils.",
+          "exp_bn": "রাজা রামমোহন রায় বেদান্তের একেশ্বরবাদী আদর্শ প্রচার এবং সামাজিক কুপ্রথার বিরুদ্ধে আন্দোলনের জন্য ১৮১৫ সালে কলকাতায় আত্মীয় সভা প্রতিষ্ঠা করেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Where was the Ghadar Party founded in 1913?",
+          "q_bn": "১৯১৩ সালে কোথায় গদর পার্টি প্রতিষ্ঠিত হয়েছিল?",
+          "options_en": [
+            "San Francisco, USA",
+            "Berlin, Germany",
+            "Tokyo, Japan",
+            "Lahore, India"
+          ],
+          "options_bn": [
+            "সান ফ্রান্সিসকো, মার্কিন যুক্তরাষ্ট্র",
+            "বার্লিন, জার্মানি",
+            "টোকিও, জাপান",
+            "লাহোর, ভারত"
+          ],
+          "answer": 0,
+          "exp_en": "The Ghadar Party was founded in 1913 by Lala Har Dayal and Sohan Singh Bhakna, with its headquarters at Yugantar Ashram in San Francisco, USA.",
+          "exp_bn": "১৯১৩ সালে লালা হরদয়াল এবং সোহান সিং ভাকনা সান ফ্রান্সিসকোর যুগান্তর আশ্রমে গদর পার্টি প্রতিষ্ঠা করেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who was the first Muslim President of the Indian National Congress?",
+          "q_bn": "ভারতীয় জাতীয় কংগ্রেসের প্রথম মুসলিম সভাপতি কে ছিলেন?",
+          "options_en": [
+            "Maulana Abul Kalam Azad",
+            "M. A. Jinnah",
+            "Badruddin Tyabji",
+            "Syed Ahmed Khan"
+          ],
+          "options_bn": [
+            "মৌলানা আবুল কালাম আজাদ",
+            "এম. এ. জিন্নাহ",
+            "বদরুদ্দিন তয়েবজি",
+            "সৈয়দ আহমেদ খান"
+          ],
+          "answer": 2,
+          "exp_en": "Badruddin Tyabji was the first Muslim President of the Indian National Congress, presiding over the Madras session in 1887.",
+          "exp_bn": "বদরুদ্দিন তয়েবজি ছিলেন ভারতীয় জাতীয় কংগ্রেসের প্রথম মুসলিম সভাপতি, যিনি ১৮৮৭ সালে মাদ্রাজ অধিবেশন সভাপতিত্ব করেছিলেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "The famous text 'Poverty and Un-British Rule in India' was authored by whom?",
+          "q_bn": "'Poverty and Un-British Rule in India' বিখ্যাত গ্রন্থটির রচয়িতা কে?",
+          "options_en": [
+            "Dadabhai Naoroji",
+            "R. C. Dutt",
+            "Mahatma Gandhi",
+            "G. K. Gokhale"
+          ],
+          "options_bn": [
+            "দাদাভাই নওরোজি",
+            "আর. সি. দত্ত",
+            "মহাত্মা গান্ধী",
+            "জি. কে. গোখলে"
+          ],
+          "answer": 0,
+          "exp_en": "Dadabhai Naoroji authored 'Poverty and Un-British Rule in India', in which he propounded his famous 'Drain of Wealth' theory.",
+          "exp_bn": "দাদাভাই নওরোজি 'Poverty and Un-British Rule in India' গ্রন্থটি রচনা করেন, যেখানে তিনি তাঁর বিখ্যাত 'সম্পদ নির্গমন' (Drain of Wealth) তত্ত্ব তুলে ধরেছিলেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Which battle marked the real beginning of the British political supremacy in India?",
+          "q_bn": "কোন যুদ্ধের মাধ্যমে ভারতে প্রকৃত ব্রিটিশ রাজনৈতিক আধিপত্য শুরু হয়েছিল?",
+          "options_en": [
+            "Battle of Buxar",
+            "Battle of Plassey",
+            "Third Battle of Panipat",
+            "Battle of Wandiwash"
+          ],
+          "options_bn": [
+            "বক্সারের যুদ্ধ",
+            "পলাশীর যুদ্ধ",
+            "পানিপথের তৃতীয় যুদ্ধ",
+            "ওয়ান্দിവাসের যুদ্ধ"
+          ],
+          "answer": 0,
+          "exp_en": "While the Battle of Plassey established British footing, the Battle of Buxar (1764) firmly established British political supremacy over Bengal, Bihar, and Odisha.",
+          "exp_bn": "পলাশীর যুদ্ধ ব্রিটিশদের ভিত্তি স্থাপন করলেও, বক্সারের যুদ্ধ (১৭৬৪) বাংলা, বিহার ও ওড়িশার ওপর ব্রিটিশদের প্রকৃত রাজনৈতিক আধিপত্য প্রতিষ্ঠিত করে।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who founded the Forward Bloc in 1939 after resigning from the Congress?",
+          "q_bn": "কংগ্রেস থেকে পদত্যাগের পর ১৯৩৯ সালে কে ফরওয়ার্ড ব্লক প্রতিষ্ঠা করেন?",
+          "options_en": [
+            "Rash Behari Bose",
+            "Subhas Chandra Bose",
+            "C. R. Das",
+            "Jawaharlal Nehru"
+          ],
+          "options_bn": [
+            "রাসবিহারী বসু",
+            "সুভাষচন্দ্র বসু",
+            "সি. আর. দাস",
+            "জওহরলাল নেহেরু"
+          ],
+          "answer": 1,
+          "exp_en": "Subhas Chandra Bose founded the Forward Bloc in 1939 after resigning as the president of the Indian National Congress following ideological differences.",
+          "exp_bn": "মতাদর্শগত পার্থক্যের কারণে কংগ্রেস সভাপতির পদ থেকে পদত্যাগ করার পর সুভাষচন্দ্র বসু ১৯৩৯ সালে ফরওয়ার্ড ব্লক প্রতিষ্ঠা করেন।"
+        }
+      ]
+    },
+    {
+      "id": "daily-science-2026-12-24",
+      "type": "daily",
+      "date": "2026-12-24",
+      "exam": "Rail / SSC / PSC",
+      "subject": "General Science (Physics, Chemistry, Biology)",
+      "title": "Daily General Science (Physics, Chemistry, Biology) (2026-12-24)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0.33,
+      "questions": [
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which of the following is known as the powerhouse of the cell?",
+          "q_bn": "নীচের কোনটি কোষের শক্তিঘর নামে পরিচিত?",
+          "options_en": [
+            "Ribosome",
+            "Mitochondria",
+            "Lysosome",
+            "Golgi body"
+          ],
+          "options_bn": [
+            "রাইবোজোম",
+            "মাইটোকন্ড্রিয়া",
+            "লাইসোজোম",
+            "গলগি বডি"
+          ],
+          "answer": 1,
+          "exp_en": "Mitochondria generates most of the chemical energy needed to power the cell's biochemical reactions, hence called the powerhouse.",
+          "exp_bn": "মাইটোকন্ড্রিয়া কোষের জৈব রাসায়নিক বিক্রিয়ার জন্য প্রয়োজনীয় বেশিরভাগ রাসায়নিক শক্তি উৎপন্ন করে, তাই একে শক্তিঘর বলা হয়।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "What is the chemical formula of Baking Soda?",
+          "q_bn": "বেকিং সোডার রাসায়নিক সংকেত কী?",
+          "options_en": [
+            "Na2CO3",
+            "NaHCO3",
+            "NaOH",
+            "NaCl"
+          ],
+          "options_bn": [
+            "Na2CO3",
+            "NaHCO3",
+            "NaOH",
+            "NaCl"
+          ],
+          "answer": 1,
+          "exp_en": "Baking soda is sodium bicarbonate, and its chemical formula is NaHCO3.",
+          "exp_bn": "বেকিং সোডা হল সোডিয়াম বাইকার্বোনেট এবং এর রাসায়নিক সংকেত হল NaHCO3।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which instrument is used to measure electric current?",
+          "q_bn": "তড়িৎ প্রবাহ পরিমাপ করার জন্য কোন যন্ত্র ব্যবহার করা হয়?",
+          "options_en": [
+            "Voltmeter",
+            "Ammeter",
+            "Galvanometer",
+            "Rheostat"
+          ],
+          "options_bn": [
+            "ভোল্টমিটার",
+            "অ্যামমিটার",
+            "গ্যালভানোমিটার",
+            "রিওস্ট্যাট"
+          ],
+          "answer": 1,
+          "exp_en": "An ammeter is a measuring instrument used to measure the current in a circuit.",
+          "exp_bn": "অ্যামমিটার হল একটি পরিমাপক যন্ত্র যা সার্কিটে তড়িৎ প্রবাহ পরিমাপ করতে ব্যবহৃত হয়।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which vitamin deficiency causes Scurvy?",
+          "q_bn": "কোন ভিটামিনের অভাবে স্কার্ভি রোগ হয়?",
+          "options_en": [
+            "Vitamin A",
+            "Vitamin B",
+            "Vitamin C",
+            "Vitamin D"
+          ],
+          "options_bn": [
+            "ভিটামিন এ",
+            "ভিটামিন বি",
+            "ভিটামিন সি",
+            "ভিটামিন ডি"
+          ],
+          "answer": 2,
+          "exp_en": "Scurvy is a disease resulting from a lack of vitamin C (ascorbic acid) in the diet.",
+          "exp_bn": "খাদ্যে ভিটামিন সি (অ্যাসকরবিক অ্যাসিড)-এর অভাবের ফলে স্কার্ভি রোগ হয়।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "What is the SI unit of pressure?",
+          "q_bn": "চাপের এসআই (SI) একক কী?",
+          "options_en": [
+            "Joule",
+            "Pascal",
+            "Newton",
+            "Watt"
+          ],
+          "options_bn": [
+            "জুল",
+            "প্যাসকেল",
+            "নিউটন",
+            "ওয়াট"
+          ],
+          "answer": 1,
+          "exp_en": "The SI unit of pressure is the Pascal (Pa), which is equal to one newton per square metre.",
+          "exp_bn": "চাপের এসআই একক হল প্যাসকেল (Pa), যা প্রতি বর্গমিটারে এক নিউটনের সমান।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which gas is most abundant in Earth's atmosphere?",
+          "q_bn": "পৃথিবীর বায়ুমণ্ডলে কোন গ্যাসটি সবচেয়ে বেশি পরিমাণে থাকে?",
+          "options_en": [
+            "Oxygen",
+            "Carbon dioxide",
+            "Nitrogen",
+            "Hydrogen"
+          ],
+          "options_bn": [
+            "অক্সিজেন",
+            "কার্বন ডাই অক্সাইড",
+            "নাইট্রোজেন",
+            "হাইড্রোজেন"
+          ],
+          "answer": 2,
+          "exp_en": "Nitrogen makes up about 78% of Earth's atmosphere, making it the most abundant gas.",
+          "exp_bn": "নাইট্রোজেন পৃথিবীর বায়ুমণ্ডলের প্রায় 78% অংশ দখল করে আছে, যা এটিকে সবচেয়ে সুপ্রচুর গ্যাস করে তোলে।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which blood group is known as the universal donor?",
+          "q_bn": "কোন রক্তের গ্রুপকে সর্বজনীন দাতা বলা হয়?",
+          "options_en": [
+            "Group A",
+            "Group B",
+            "Group AB",
+            "Group O"
+          ],
+          "options_bn": [
+            "গ্রুপ এ",
+            "গ্রুপ বি",
+            "গ্রুপ এবি",
+            "গ্রুপ ও"
+          ],
+          "answer": 3,
+          "exp_en": "People with blood group O negative are considered universal donors because their red blood cells can be given to anyone.",
+          "exp_bn": "ও নেগেটিভ রক্তের গ্রুপযুক্ত ব্যক্তিদের সর্বজনীন দাতা হিসাবে বিবেচনা করা হয় কারণ তাদের লোহিত রক্তকণিকা যে কাউকে দেওয়া যেতে পারে।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "What is the chemical name of laughing gas?",
+          "q_bn": "লাফিং গ্যাসের রাসায়নিক নাম কী?",
+          "options_en": [
+            "Nitrous oxide",
+            "Nitric oxide",
+            "Nitrogen dioxide",
+            "Ammonia"
+          ],
+          "options_bn": [
+            "নাইট্রাস অক্সাইড",
+            "নাইট্রিক অক্সাইড",
+            "নাইট্রোজেন ডাই অক্সাইড",
+            "অ্যামোনিয়া"
+          ],
+          "answer": 0,
+          "exp_en": "Nitrous oxide (N2O) is commonly known as laughing gas due to its euphoric effects upon inhaling.",
+          "exp_bn": "নাইট্রাস অক্সাইড (N2O) শ্বাস নেওয়ার সময় এর আনন্দদায়ক প্রভাবের কারণে সাধারণত লাফিং গ্যাস নামে পরিচিত।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Filaria is transmitted by the bite of which insect?",
+          "q_bn": "কোন পতঙ্গের কামড়ে ফাইলেরিয়া রোগ ছড়ায়?",
+          "options_en": [
+            "Anopheles mosquito",
+            "Culex mosquito",
+            "Aedes mosquito",
+            "Housefly"
+          ],
+          "options_bn": [
+            "অ্যানোফিলিস মশা",
+            "কিউলেক্স মশা",
+            "ডিস মশা",
+            "মৌমাছি"
+          ],
+          "answer": 1,
+          "exp_en": "Lymphatic filariasis is transmitted to humans through the bites of infected mosquitoes, primarily Culex mosquitoes.",
+          "exp_bn": "ফাইলেরিয়া রোগ প্রধানত সংক্রমিত কিউলেক্স মশার কামড়ের মাধ্যমে মানবদেহে ছড়ায়।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "What type of mirror is used as a rear-view mirror in vehicles?",
+          "q_bn": "যানবাহনে পিছনের দৃশ্য দেখার আয়না (रियर-व्यू मिरर) হিসেবে কোন ধরণের দর্পণ ব্যবহৃত হয়?",
+          "options_en": [
+            "Concave mirror",
+            "Convex mirror",
+            "Plane mirror",
+            "Cylindrical mirror"
+          ],
+          "options_bn": [
+            "অবতল দর্পণ",
+            "উত্তল দর্পণ",
+            "সমতল দর্পণ",
+            "বেলনাকার দর্পণ"
+          ],
+          "answer": 1,
+          "exp_en": "Convex mirrors are used as rear-view mirrors because they give an erect, diminished image and provide a wider field of view.",
+          "exp_bn": "উত্তল দর্পণ পিছনের দৃশ্য দেখার আয়না হিসেবে ব্যবহৃত হয় কারণ এগুলো সোজা, ছোট প্রতিবিম্ব তৈরি করে এবং দেখার প্রশস্ত ক্ষেত্র প্রদান করে।"
+        }
+      ]
+    },
+    {
+      "id": "daily-polity-geo-2026-12-24",
+      "type": "daily",
+      "date": "2026-12-24",
+      "exam": "WBCS / SSC",
+      "subject": "Indian Polity, Geography & Static GK",
+      "title": "Daily Indian Polity, Geography & Static GK (2026-12-24)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0.25,
+      "questions": [
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Which of the following writs literally means 'by what authority or warrant'?",
+          "q_bn": "নিম্নলিখিত কোন রিটটির (Writ) আক্ষরিক অর্থ 'কোন কর্তৃত্বে বা পরোয়ানায়'?",
+          "options_en": [
+            "Mandamus",
+            "Quo-Warranto",
+            "Certiorari",
+            "Habeas Corpus"
+          ],
+          "options_bn": [
+            "ম্যান্ডামাস (পরমাদেশ)",
+            "কুও-ওয়ারেন্টো (অধিকার পৃচ্ছা)",
+            "সার্সিওরারি (উৎপ্রেষণ)",
+            "হেবিয়াস কর্পাস (বন্দী প্রত্যক্ষীকরণ)"
+          ],
+          "answer": 1,
+          "exp_en": "The writ of Quo-Warranto is issued by a court to enquire into the legality of the claim which a person asserts to a public office. Literally, it means 'by what authority or warrant'.",
+          "exp_bn": "কুও-ওয়ারেন্টো (Quo-Warranto) রিটটি কোনো ব্যক্তি কোন কর্তৃত্বের বলে কোনো সরকারি পদ দখল করে আছেন, তা খতিয়ে দেখতে আদালত জারি করে। এর আক্ষরিক অর্থ 'কোন কর্তৃত্বে বা পরোয়ানায়'।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Which mountain pass connects the Indian state of Sikkim with the Tibet Autonomous Region of China?",
+          "q_bn": "কোন গিরিপথটি ভারতের সিকিম রাজ্যকে চীনের তিব্বত স্বায়ত্তশাসিত অঞ্চলের সাথে যুক্ত করে?",
+          "options_en": [
+            "Nathu La",
+            "Shipki La",
+            "Zoji La",
+            "Bara-lacha La"
+          ],
+          "options_bn": [
+            "নাথু লা",
+            "শিপকি লা",
+            "জোজী লা",
+            "বাড়া-লাচা লা"
+          ],
+          "answer": 0,
+          "exp_en": "Nathu La is a mountain pass in the Himalayas in East Sikkim district that connects Sikkim with Tibet. Shipki La connects Himachal Pradesh with Tibet.",
+          "exp_bn": "নাথু লা গিরিপথটি পূর্ব সিকিমে অবস্থিত, যা সিকিমকে তিব্বতের সাথে যুক্ত করে। শিপকি লা হিমাচল প্রদেশকে তিব্বতের সাথে যুক্ত করেছে।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "The Anti-Defection Law was incorporated into the Constitution of India through which Constitutional Amendment Act?",
+          "q_bn": "দলত্যাগ বিরোধী আইনটি কোন সংবিধান সংশোধন আইনের মাধ্যমে ভারতীয় সংবিধানে অন্তর্ভুক্ত করা হয়েছিল?",
+          "options_en": [
+            "42nd Amendment Act",
+            "44th Amendment Act",
+            "52nd Amendment Act",
+            "61st Amendment Act"
+          ],
+          "options_bn": [
+            "৪২তম সংশোধনী আইন",
+            "৪৪তম সংশোধনী আইন",
+            "৫২তম সংশোধনী আইন",
+            "৬১তম সংশোধনী আইন"
+          ],
+          "answer": 2,
+          "exp_en": "The Anti-Defection Law was passed by Parliament in 1985 and incorporated into the 10th Schedule through the 52nd Constitutional Amendment Act.",
+          "exp_bn": "১৯৮৫ সালে ৫২তম সংবিধান সংশোধন আইনের মাধ্যমে ভারতীয় সংবিধানে দশম তফসিল যুক্ত করে দলত্যাগ বিরোধী আইনটি কার্যকর করা হয়।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Which is the only floating national park in the world, located in Manipur?",
+          "q_bn": "মণিপুরে অবস্থিত বিশ্বের একমাত্র ভাসমান জাতীয় উদ্যান কোনটি?",
+          "options_en": [
+            "Keoladeo National Park",
+            "Keibul Lamjao National Park",
+            "Namdapha National Park",
+            "Balphakram National Park"
+          ],
+          "options_bn": [
+            "কেওলাদেও জাতীয় উদ্যান",
+            "কিবুল লামজাও জাতীয় উদ্যান",
+            "নামদাফা জাতীয় উদ্যান",
+            "বালপাকরাম জাতীয় উদ্যান"
+          ],
+          "answer": 1,
+          "exp_en": "Keibul Lamjao National Park, situated on Loktak Lake in Manipur, is the only floating national park in the world and the last natural refuge of the endangered Sangai deer.",
+          "exp_bn": "মণিপুরের লোকটাক হ্রদে অবস্থিত কিবুল লামজাও জাতীয় উদ্যানটি বিশ্বের একমাত্র ভাসমান জাতীয় উদ্যান এবং এটি বিপন্ন সাঙ্গাই হরিণের একমাত্র প্রাকৃতিক আবাসস্থল।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Under which Article of the Indian Constitution is the Comptroller and Auditor General (CAG) of India appointed?",
+          "q_bn": "ভারতীয় সংবিধানের কোন ধারার অধীনে ভারতের নিয়ন্ত্রক ও মহাগণনা নিরীক্ষক (CAG) নিযুক্ত হন?",
+          "options_en": [
+            "Article 76",
+            "Article 148",
+            "Article 280",
+            "Article 324"
+          ],
+          "options_bn": [
+            "ধারা ৭৬",
+            "ধারা ১৪৮",
+            "ধারা ২৮০",
+            "ধারা ৩২৪"
+          ],
+          "answer": 1,
+          "exp_en": "Article 148 of the Indian Constitution provides for an independent office of the Comptroller and Auditor General of India (CAG), appointed by the President.",
+          "exp_bn": "ভারতীয় সংবিধানের ১৪৮ নম্বর ধারায় ভারতের নিয়ন্ত্রক ও মহাগণনা নিরীক্ষক (CAG)-এর পদের ব্যবস্থা করা হয়েছে, যিনি রাষ্ট্রপতি কর্তৃক নিযুক্ত হন।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "The famous 'Regur soil' is another name for which of the following soil types in India?",
+          "q_bn": "ভারতের বিখ্যাত 'রেগুর মৃত্তিকা' নিচের কোন মৃত্তিকার অপর নাম?",
+          "options_en": [
+            "Alluvial soil",
+            "Red and Yellow soil",
+            "Black soil",
+            "Laterite soil"
+          ],
+          "options_bn": [
+            "পলি মৃত্তিকা",
+            "লাল ও হলুদ মৃত্তিকা",
+            "কৃষ্ণ মৃত্তিকা",
+            "ল্যাটেরাইট মৃত্তিকা"
+          ],
+          "answer": 2,
+          "exp_en": "Black soil is also known as Regur soil or Black Cotton soil because it is ideal for growing cotton. It is predominantly found across the Deccan lava plateau.",
+          "exp_bn": "কৃষ্ণ মৃত্তিকা রেগুর বা কালো তুলা মৃত্তিকা নামেও পরিচিত কারণ এটি তুলা চাষের জন্য অত্যন্ত উপযোগী। এটি মূলত দাক্ষিণাত্যের লাভা মালভূমিতে পাওয়া যায়।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "'Sattriya', recognized as one of the classical dance forms of India, originated in which state?",
+          "q_bn": "ভারতের অন্যতম শাস্ত্রীয় নৃত্য হিসেবে স্বীকৃত 'সত্রিয়া' কোন রাজ্যে উৎপত্তি লাভ করেছে?",
+          "options_en": [
+            "Assam",
+            "Odisha",
+            "Manipur",
+            "Kerala"
+          ],
+          "options_bn": [
+            "অসম",
+            "ওড়িশা",
+            "মণিপুর",
+            "কেরল"
+          ],
+          "answer": 0,
+          "exp_en": "Sattriya originated in Assam in the 15th century CE as a medium for propagating Vaishnavism by the great reformer Mahapurush Srimanta Sankardev.",
+          "exp_bn": "১৫ শতকে মহাপুরুষ শ্রীমন্ত শংকরদেব কর্তৃক বৈষ্ণবধর্ম প্রচারের মাধ্যম হিসেবে অসমে সত্রিয়া নৃত্যের উৎপত্তি হয়েছিল।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Which Schedule was added to the Constitution of India by the 73rd Constitutional Amendment Act, 1992?",
+          "q_bn": "১৯৯২ সালের ৭৩তম সংবিধান সংশোধন আইনের মাধ্যমে ভারতীয় সংবিধানে কোন তফসিল যুক্ত করা হয়েছিল?",
+          "options_en": [
+            "9th Schedule",
+            "10th Schedule",
+            "11th Schedule",
+            "12th Schedule"
+          ],
+          "options_bn": [
+            "নবম তফসিল",
+            "দশম তফসিল",
+            "একাদশ তফসিল",
+            "দ্বাদশ তফসিল"
+          ],
+          "answer": 2,
+          "exp_en": "The 73rd Constitutional Amendment Act of 1992 added the 11th Schedule containing 29 functional items related to Panchayati Raj institutions.",
+          "exp_bn": "১৯৯২ সালের ৭৩তম সংবিধান সংশোধনী আইনের মাধ্যমে একাদশ তফসিল যুক্ত করা হয়, যাতে পঞ্চায়েতি রাজ সম্পর্কিত ২৯টি কার্যগত বিষয় রয়েছে।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "The Tropic of Cancer does NOT pass through which of the following Indian states?",
+          "q_bn": "কর্কটক্রান্তি রেখা নিচের কোন ভারতীয় রাজ্যের উপর দিয়ে যায়নি?",
+          "options_en": [
+            "Rajasthan",
+            "Tripura",
+            "Odisha",
+            "Chhattisgarh"
+          ],
+          "options_bn": [
+            "রাজস্থান",
+            "ত্রিপুরা",
+            "ওড়িশা",
+            "ছত্তিশগড়"
+          ],
+          "answer": 2,
+          "exp_en": "The Tropic of Cancer passes through 8 Indian states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram. It does not pass through Odisha.",
+          "exp_bn": "কর্কটক্রান্তি রেখা ভারতের ৮টি রাজ্যের উপর দিয়ে গেছে: গুজরাট, রাজস্থান, মধ্যপ্রদেশ, ছত্তিশগড়, ঝাড়খণ্ড, পশ্চিমবঙ্গ, ত্রিপুরা এবং মিজোরাম। এটি ওড়িশার উপর দিয়ে যায়নি।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Which is the highest peak in the Aravalli Mountain Range?",
+          "q_bn": "আরাবল্লী পর্বতশ্রেণীর সর্বোচ্চ শৃঙ্গ কোনটি?",
+          "options_en": [
+            "Guru Shikhar",
+            "Dhupgarh",
+            "Anamudi",
+            "Doddabetta"
+          ],
+          "options_bn": [
+            "গুরু শিখর",
+            "ধূপগড়",
+            "আনাইমুদি",
+            "দোদাবেত্তা"
+          ],
+          "answer": 0,
+          "exp_en": "Guru Shikhar, situated at an altitude of 1,722 meters near Mount Abu in Rajasthan, is the highest peak of the Aravalli Range.",
+          "exp_bn": "রাজস্থানের মাউন্ট আবুর কাছে অবস্থিত ১,৭২২ মিটার উচ্চতা বিশিষ্ট গুরু শিখর হলো প্রাচীন আরাবল্লী পর্বতশ্রেণীর সর্বোচ্চ শৃঙ্গ।"
+        }
+      ]
+    },
+    {
+      "id": "daily-tet-2026-12-24",
+      "type": "daily",
+      "date": "2026-12-24",
+      "exam": "WB TET",
+      "subject": "Child Development, Pedagogy & Environmental Studies",
+      "title": "Daily Child Development, Pedagogy & Environmental Studies (2026-12-24)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0,
+      "questions": [
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "According to Jean Piaget's theory of cognitive development, in which stage does a child develop the concept of 'conservation' and the ability to reverse operations mentally?",
+          "q_bn": "জঁ পিয়াজের প্রজ্ঞামূলক বিকাশ তত্ত্ব অনুসারে, কোন স্তরে একটি শিশু 'সংরক্ষণ' (Conservation)-এর ধারণা এবং কোনো প্রক্রিয়াকে মনে মনে বিপরীতমুখী (Reversibility) করার ক্ষমতা অর্জন করে?",
+          "options_en": [
+            "Sensorimotor stage",
+            "Pre-operational stage",
+            "Concrete operational stage",
+            "Formal operational stage"
+          ],
+          "options_bn": [
+            "সংবেদন-সঞ্চালনমূলক স্তর",
+            "প্রাক-সক্রিয়তার স্তর",
+            "মূর্ত সক্রিয়তার স্তর",
+            "যৌক্তিক বা নিয়মনিষ্ঠ সক্রিয়তার স্তর"
+          ],
+          "answer": 2,
+          "exp_en": "During the Concrete Operational Stage (7–11 years), children gain the abilities of conservation, reversibility, and decentration, enabling logical thinking about concrete objects.",
+          "exp_bn": "মূর্ত সক্রিয়তার স্তরে (৭-১১ বছর) শিশুরা সংরক্ষণ, বিপরীতমুখীনতা এবং বিকেন্দ্রীকরণের ক্ষমতা অর্জন করে, যা মূর্ত বস্তুর ক্ষেত্রে যুক্তিভিত্তিক চিন্তাভাবনায় সহায়তা করে।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "In Lev Vygotsky's socio-cultural theory, the temporary framework or assistance provided by adults or more knowledgeable peers to help a learner master a task is called:",
+          "q_bn": "লেভ ভাইগটস্কির সামাজিক-সাংস্কৃতিক তত্ত্বে, কোনো কাজ সম্পন্ন করতে কোনো শিক্ষার্থীকে প্রাপ্তবয়স্ক বা অধিক দক্ষ সহপাঠী কর্তৃক প্রদত্ত সাময়িক সহায়তা বা ভিত্তিকে কী বলা হয়?",
+          "options_en": [
+            "Scaffolding",
+            "Zone of Proximal Development",
+            "Assimilation",
+            "Internalization"
+          ],
+          "options_bn": [
+            "স্ক্যাফোল্ডিং বা ভারা বাঁধা",
+            "নিকটবর্তী বিকাশের সীমা (ZPD)",
+            "আত্মীকরণ",
+            "অভ্যন্তরীণকরণ"
+          ],
+          "answer": 0,
+          "exp_en": "Scaffolding is the temporary support given to a child during learning, adjusted according to the child's competence until they can perform independently.",
+          "exp_bn": "স্ক্যাফোল্ডিং হলো শিখন প্রক্রিয়ার সময় শিশুকে দেওয়া সাময়িক সহায়তা, যা শিশুর সক্ষমতা অনুযায়ী পরিবর্তিত হয় যতক্ষণ না সে স্বাধীনভাবে কাজটি করতে পারে।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "According to the Right of Children to Free and Compulsory Education (RTE) Act, 2009, what is the mandated Pupil-Teacher Ratio (PTR) for primary schools with an enrollment of up to 60 students?",
+          "q_bn": "শিশুদের বিনামূল্যে ও বাধ্যতামূলক শিক্ষার অধিকার (RTE) আইন, ২০০৯ অনুসারে, প্রাথমিক বিদ্যালয়ে ৬০ জন পর্যন্ত শিক্ষার্থীর ক্ষেত্রে নির্দেশিত শিক্ষক-শিক্ষার্থী অনুপাত (PTR) কত?",
+          "options_en": [
+            "30:1",
+            "35:1",
+            "40:1",
+            "25:1"
+          ],
+          "options_bn": [
+            "৩০:১",
+            "৩৫:১",
+            "৪০:১",
+            "২৫:১"
+          ],
+          "answer": 0,
+          "exp_en": "The RTE Act, 2009 prescribes a Pupil-Teacher Ratio (PTR) of 30:1 for primary classes (Classes I-V) for up to 60 admitted children (meaning 2 teachers for up to 60 students).",
+          "exp_bn": "RTE আইন, ২০০৯ অনুযায়ী প্রথম থেকে পঞ্চম শ্রেণি পর্যন্ত ৬০ জন পর্যন্ত শিক্ষার্থীর জন্য শিক্ষক-শিক্ষার্থী অনুপাত ৩০:১ (অর্থাৎ সর্বোচ্চ ৬০ জন শিক্ষার্থীর জন্য ২ জন শিক্ষক) নির্ধারিত।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "At which level of Lawrence Kohlberg's theory of moral development do individuals judge the morality of an action by its direct consequences, such as fear of punishment?",
+          "q_bn": "লরেন্স কোলবার্গের নৈতিক বিকাশ তত্ত্বের কোন স্তরে ব্যক্তি কোনো আচরণের নৈতিকতা বিচার করে তার প্রত্যক্ষ ফলাফল (যেমন শাস্তির ভয়) দ্বারা?",
+          "options_en": [
+            "Pre-conventional level",
+            "Conventional level",
+            "Post-conventional level",
+            "Universal ethical level"
+          ],
+          "options_bn": [
+            "প্রাক-প্রচলিত বা প্রাক্-সংস্কারগত স্তর",
+            "প্রচলিত বা সংস্কারগত স্তর",
+            "উত্তর-প্রচলিত স্তর",
+            "সর্বজনীন নৈতিক স্তর"
+          ],
+          "answer": 0,
+          "exp_en": "At the Pre-conventional level (specifically Stage 1: Punishment and Obedience Orientation), rules are obeyed purely to avoid punishment.",
+          "exp_bn": "প্রাক-প্রচলিত স্তরে (বিশেষ করে পর্যায় ১: শাস্তি ও বাধ্যতা অভিমুখী আচরণ) শিশুরা কেবল শাস্তি এড়ানোর জন্য নিয়ম মেনে চলে।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "An assessment that is conducted continuously during instruction to identify learning gaps and improve learning outcomes is known as:",
+          "q_bn": "শিক্ষণ চলাকালীন শিক্ষার্থীদের শিখনের ফাঁকফোকর চিহ্নিত করতে এবং শিখনের অগ্রগতি ঘটাতে নিরবচ্ছিন্নভাবে পরিচালিত মূল্যায়নকে কী বলা হয়?",
+          "options_en": [
+            "Summative Assessment",
+            "Formative Assessment",
+            "Norm-Referenced Assessment",
+            "Aptitude Assessment"
+          ],
+          "options_bn": [
+            "সামেটিভ বা সমষ্টিগত মূল্যায়ন",
+            "ফরমেটিভ বা গঠনমূলক মূল্যায়ন",
+            "নর্ম-নির্ভর মূল্যায়ন",
+            "প্রবণতা যাচাই মূল্যায়ন"
+          ],
+          "answer": 1,
+          "exp_en": "Formative assessment is 'assessment for learning', conducted during the instructional process to provide feedback and modify teaching-learning activities.",
+          "exp_bn": "গঠনমূলক মূল্যায়ন হলো 'শিখনের জন্য মূল্যায়ন' (Assessment for Learning), যা শ্রেণিকক্ষে শিক্ষাদান চলাকালীন ফিডব্যাক প্রদান ও শিক্ষণ প্রক্রিয়া সংশোধনের উদ্দেশ্যে পরিচালিত হয়।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Which of the following is NOT one of the six broad themes identified in the primary EVS syllabus framed under NCF 2005?",
+          "q_bn": "জাতীয় পাঠ্যক্রম রূপরেখা (NCF) ২০০৫ অনুসারে প্রাথমিক স্তরের পরিবেশবিদ্যা (EVS) পাঠ্যক্রমের নির্ধারিত ৬টি মূল থিমের মধ্যে কোনটি অন্তর্ভুক্ত নয়?",
+          "options_en": [
+            "Family and Friends",
+            "Shelter",
+            "Work and Play",
+            "Things We Make and Do"
+          ],
+          "options_bn": [
+            "পরিবার এবং বন্ধু (Family and Friends)",
+            "আশ্রয় (Shelter)",
+            "কাজ এবং খেলা (Work and Play)",
+            "আমরা যা তৈরি করি এবং করি (Things We Make and Do)"
+          ],
+          "answer": 2,
+          "exp_en": "The six main themes of EVS are: Family and Friends, Food, Shelter, Water, Travel, and Things We Make and Do. 'Work and Play' is a sub-theme under 'Family and Friends'.",
+          "exp_bn": "পরিবেশবিদ্যার ৬টি মূল থিম হলো: পরিবার ও বন্ধু, খাদ্য, আশ্রয়, জল, ভ্রমণ এবং আমরা যা তৈরি করি ও করি। 'কাজ এবং খেলা' হলো 'পরিবার ও বন্ধু' মূল থিমটির একটি উপ-থিম (sub-theme)।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Prolonged ingestion of groundwater contaminated with arsenic, an acute issue in several districts of West Bengal, leads to which chronic condition?",
+          "q_bn": "পশ্চিমবঙ্গের বেশ কয়েকটি জেলার ভূগর্ভস্থ জলে আর্সেনিক দূষণের কারণে দীর্ঘমেয়াদী ব্যবহারে প্রধানত কোন রোগটি সৃষ্টি হয়?",
+          "options_en": [
+            "Blackfoot disease and Arsenicosis",
+            "Minamata disease",
+            "Itai-itai disease",
+            "Methemoglobinemia"
+          ],
+          "options_bn": [
+            "ব্ল্যাকফুট রোগ এবং আর্সেনিকোসিস",
+            "মিনামাটা রোগ",
+            "ইতাই-ইতাই রোগ",
+            "মিথিমোগ্লোবিনেমিয়া"
+          ],
+          "answer": 0,
+          "exp_en": "Chronic exposure to high levels of arsenic in drinking water causes Arsenicosis, hyperkeratosis, and Blackfoot disease. Minamata is caused by mercury and Itai-itai by cadmium.",
+          "exp_bn": "পানীয় জলে উচ্চমাত্রার আর্সেনিকের দীর্ঘমেয়াদী প্রভাবে আর্সেনিকোসিস ও ব্ল্যাকফুট রোগ হয়। পারদ দূষণে মিনামাটা এবং ক্যাডমিয়াম দূষণে ইতাই-ইতাই রোগ হয়।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "The Sundarban Mangrove Forest in West Bengal was declared a UNESCO World Heritage Site primarily for its:",
+          "q_bn": "পশ্চিমবঙ্গের সুন্দরবন ম্যানগ্রোভ অরণ্যকে প্রধানত কোন বৈশিষ্ট্যের জন্য ইউনেস্কো (UNESCO) বিশ্ব ঐতিহ্যবাহী স্থান হিসেবে ঘোষণা করেছিল?",
+          "options_en": [
+            "Rich mineral and petroleum reserves",
+            "Exceptional biodiversity and globally significant mangrove ecosystem",
+            "High concentration of freshwater lakes",
+            "Prehistoric rock paintings and caves"
+          ],
+          "options_bn": [
+            "সমৃদ্ধ খনিজ ও পেট্রোলিয়াম ভাণ্ডার",
+            "অনন্য জীববৈচিত্র্য ও বিশ্বজনীন গুরুত্বপূর্ণ ম্যানগ্রোভ বাস্তুতন্ত্র",
+            "মিষ্টি জলের হ্রদের প্রাচুর্য",
+            "প্রাগৈতিহাসিক গুহা ও শৈলচিত্র"
+          ],
+          "answer": 1,
+          "exp_en": "Sundarban National Park was inscribed as a UNESCO World Heritage Site in 1987 due to its unique mangrove ecosystem and rich biodiversity, notably the Royal Bengal Tiger.",
+          "exp_bn": "সুন্দরবনকে ১৯৮৭ সালে ইউনেস্কো বিশ্ব ঐতিহ্যবাহী স্থান হিসেবে স্বীকৃতি দেয় তার অনন্য উপকূলীয় ম্যানগ্রোভ বাস্তুতন্ত্র এবং রয়েল বেঙ্গল টাইগার সহ সমৃদ্ধ জীববৈচিত্র্যের সংরক্ষণের জন্য।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "The phenomenon of increasing concentration of non-biodegradable toxic substances at successively higher trophic levels in a food chain is known as:",
+          "q_bn": "খাদ্যশৃঙ্খলের বিভিন্ন ট্রফিক স্তরের মধ্য দিয়ে ক্রমশ উচ্চতর স্তরে অবিয়োজ্য বিষাক্ত রাসায়নিকের ঘনত্ব বৃদ্ধির ঘটনাকে কী বলা হয়?",
+          "options_en": [
+            "Eutrophication",
+            "Biomagnification",
+            "Bio-accumulation",
+            "Biodegradation"
+          ],
+          "options_bn": [
+            "ইউট্রোফিকেশন",
+            "জৈব বিবর্ধন (Biomagnification)",
+            "জৈব সঞ্চয়ন (Bio-accumulation)",
+            "জৈব বিশ্লেষণ (Biodegradation)"
+          ],
+          "answer": 1,
+          "exp_en": "Biomagnification refers to the cumulative increase in the concentration of toxic substances (like DDT) along sequential levels of a food chain.",
+          "exp_bn": "খাদ্যশৃঙ্খলের এক ট্রফিক স্তর থেকে পরবর্তী উচ্চ ট্রফিক স্তরে অবিয়োজ্য বিষাক্ত পদার্থের (যেমন ডিডিটি) ক্রমবর্ধমান ঘনত্ব বৃদ্ধিকে জৈব বিবর্ধন বা বায়োম্যাগনিফিকেশন বলে।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Which of the following pedagogical strategies is most appropriate for teaching the primary concept of 'Plant Diversity' in EVS?",
+          "q_bn": "প্রাথমিক স্তরের পরিবেশবিদ্যায় 'উদ্ভিদের বৈচিত্র্য' ধারণাটি শিক্ষাদানের জন্য নিম্নের কোন শিক্ষণ কৌশলটি সর্বাধিক কার্যকর?",
+          "options_en": [
+            "Asking students to memorize scientific names of 20 trees",
+            "Conducting a nature walk in a nearby garden or park and observing plant parts",
+            "Writing detailed notes on the blackboard about photosynthesis",
+            "Administering a multiple-choice pen-and-paper test"
+          ],
+          "options_bn": [
+            "শিক্ষার্থীদের ২০টি গাছের বৈজ্ঞানিক নাম মুখস্থ করতে বলা",
+            "নিকটবর্তী বাগান বা পার্কে নেচার ওয়াক (প্রকৃতি ভ্রমণ) করানো এবং উদ্ভিদের বিভিন্ন অংশ পর্যবেক্ষণ করা",
+            "ব্ল্যাকবোর্ডে সালোকসংশ্লেষ সম্পর্কিত বিস্তারিত নোট লিখে দেওয়া",
+            "বহুনির্বাচনী প্রশ্নভিত্তিক পেন-পেপার পরীক্ষা নেওয়া"
+          ],
+          "answer": 1,
+          "exp_en": "Experiential learning through nature walks and direct observation of leaves, bark, and plant sizes fosters active inquiry, sensory engagement, and retention among primary learners.",
+          "exp_bn": "প্রকৃতি ভ্রমণ (নেচার ওয়াক) এবং প্রত্যক্ষ পর্যবেক্ষণের মাধ্যমে শিখন শিশুদের ইন্দ্রিয়গ্রাহ্য অভিজ্ঞতা বৃদ্ধি করে এবং সক্রিয় অনুসন্ধানের মাধ্যমে বৈচিত্র্য অনুধাবনে সবচেয়ে বেশি সাহায্য করে।"
+        }
+      ]
+    }
+  ]
+}
