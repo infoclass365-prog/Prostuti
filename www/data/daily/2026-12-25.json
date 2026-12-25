@@ -1,0 +1,1071 @@
+{
+  "date": "2026-12-25",
+  "updated_at": "2026-12-25",
+  "sets": [
+    {
+      "id": "daily-ca-2026-12-25",
+      "type": "daily",
+      "date": "2026-12-25",
+      "exam": "Current Affairs",
+      "subject": "Daily Current Affairs (India, World & West Bengal)",
+      "title": "Daily Current Affairs (2026-12-25)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0.25,
+      "questions": [
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Which city hosted the 7th Indian Ocean Conference held in December 2026?",
+          "q_bn": "ডিেম্বর ২০২৬-এ অনুষ্ঠিত সপ্তম ভারত মহাসাগর সম্মেলনের আয়োজন কোন শহর করেছিল?",
+          "options_en": [
+            "New Delhi",
+            "Kolkata",
+            "Mumbai",
+            "Chennai"
+          ],
+          "options_bn": [
+            "নতুন দিল্লি",
+            "কলকাতা",
+            "মুম্বাই",
+            "চেন্নাই"
+          ],
+          "answer": 0,
+          "exp_en": "New Delhi hosted the 7th Indian Ocean Conference, focusing on regional security and economic cooperation.",
+          "exp_bn": "আঞ্চলিক নিরাপত্তা এবং অর্থনৈতিক সহযোগিতার ওপর ফোকাস করে সপ্তম ভারত মহাসাগর সম্মেলনের আয়োজন করেছিল নতুন দিল্লি।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Recently, which state government in India launched the 'Bangashree' skill development initiative?",
+          "q_bn": "সম্প্রতি ভারতের কোন রাজ্য সরকার 'বঙ্গশ্রী' দক্ষতা উন্নয়ন উদ্যোগ চালু করেছে?",
+          "options_en": [
+            "Odisha",
+            "West Bengal",
+            "Bihar",
+            "Assam"
+          ],
+          "options_bn": [
+            "ওড়িশা",
+            "পশ্চিমবঙ্গ",
+            "বিহার",
+            "আসাম"
+          ],
+          "answer": 1,
+          "exp_en": "The Government of West Bengal launched the 'Bangashree' initiative to boost vocational training and employment for youth.",
+          "exp_bn": "যুবকদের বৃত্তিমূলক প্রশিক্ষণ ও কর্মসংস্থান বৃদ্ধির জন্য পশ্চিমবঙ্গ সরকার 'বঙ্গশ্রী' উদ্যোগ চালু করেছে।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Who has been appointed as the new Chief Election Commissioner of India in late 2026?",
+          "q_bn": "২০২৬ সালের শেষের দিকে ভারতের নতুন প্রধান নির্বাচন কমিশনার হিসেবে কে নিযুক্ত হয়েছেন?",
+          "options_en": [
+            "Rajiv Kumar",
+            "Arun Goel",
+            "Gyanesh Kumar",
+            "Sanjay Malhotra"
+          ],
+          "options_bn": [
+            "রাজীব কুমার",
+            "অরুণ গোয়েল",
+            "জ্ঞানেশ কুমার",
+            "সঞ্জয় মালহোত্রা"
+          ],
+          "answer": 2,
+          "exp_en": "Gyanesh Kumar took charge as the Chief Election Commissioner of India following the succession schedule.",
+          "exp_bn": "উত্তরাধিকার সময়সূচী অনুসারে জ্ঞানেশ কুমার ভারতের প্রধান নির্বাচন কমিশনার হিসেবে দায়িত্ব গ্রহণ করেছেন।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Which country successfully launched its first deep-sea exploration submersible named 'Jiaolong-2'?",
+          "q_bn": "কোন দেশ 'জিয়াওলোং-২' নামক তাদের প্রথম গভীর সমুদ্র অনুসন্ধানকারী সাবমার্সিবল সফলভাবে উৎক্ষেপণ করেছে?",
+          "options_en": [
+            "Japan",
+            "China",
+            "South Korea",
+            "United States"
+          ],
+          "options_bn": [
+            "জাপান",
+            "চীন",
+            "দক্ষিণ কোরিয়া",
+            "মার্কিন যুক্তরাষ্ট্র"
+          ],
+          "answer": 1,
+          "exp_en": "China successfully tested its advanced deep-sea exploration submersible 'Jiaolong-2' for marine research.",
+          "exp_bn": "সামুদ্রিক গবেষণার জন্য চীন তাদের উন্নত গভীর সমুদ্র অনুসন্ধানকারী সাবমার্সিবল 'জিয়াওলোং-২' সফলভাবে পরীক্ষা করেছে।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "The famous Gangasagar Mela, held annually in West Bengal, takes place in which district?",
+          "q_bn": "পশ্চিমবঙ্গে প্রতি বছর অনুষ্ঠিত বিখ্যাত গঙ্গাসাগর মেলা কোন জেলায় অনুষ্ঠিত হয়?",
+          "options_en": [
+            "Purba Medinipur",
+            "South 24 Parganas",
+            "North 24 Parganas",
+            "Howrah"
+          ],
+          "options_bn": [
+            "পূর্ব মেদিনীপুর",
+            "দক্ষিণ ২৪ পরগনা",
+            "উত্তর ২৪ পরগনা",
+            "হাওড়া"
+          ],
+          "answer": 1,
+          "exp_en": "Gangasagar Mela is held annually on Sagar Island in the South 24 Parganas district of West Bengal.",
+          "exp_bn": "পশ্চিমবঙ্গের দক্ষিণ ২৪ পরগনা জেলার সাগর দ্বীপে প্রতি বছর গঙ্গাসাগর মেলা অনুষ্ঠিত হয়।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Which Indian institution recently developed an AI-based early warning system for landslides?",
+          "q_bn": "কোন ভারতীয় প্রতিষ্ঠান সম্প্রতি ভূমিধসের জন্য একটি এআই-ভিত্তিক প্রাথমিক সতর্কবার্তা ব্যবস্থা তৈরি করেছে?",
+          "options_en": [
+            "IIT Madras",
+            "IIT Bombay",
+            "IISc Bangalore",
+            "IIT Mandi"
+          ],
+          "options_bn": [
+            "আইআইটি মাদ্রাজ",
+            "আইআইটি বোম্বে",
+            "আইআইএসসি ব্যাঙ্গালোর",
+            "আইআইটি মান্ডি"
+          ],
+          "answer": 3,
+          "exp_en": "Researchers at IIT Mandi have developed an advanced AI-based system to provide early warnings against landslides.",
+          "exp_bn": "আইআইটি মান্ডির গবেষকরা ভূমিধসের বিরুদ্ধে প্রাথমিক সতর্কতা প্রদানের জন্য একটি উন্নত এআই-ভিত্তিক ব্যবস্থা তৈরি করেছেন।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "What is the theme of the World Economic Forum (WEF) Annual Meeting for 2027?",
+          "q_bn": "২০২৭ সালের বিশ্ব অর্থনৈতিক ফোরামের (WEF) বার্ষিক সভার থিম কী?",
+          "options_en": [
+            "Rebuilding Trust",
+            "Collaboration in a Fragmented World",
+            "Shaping the Post-Recovery Era",
+            "A New Era for Global Stability"
+          ],
+          "options_bn": [
+            "বিশ্বাস পুনর্নির্মাণ",
+            "একটি খণ্ডিত বিশ্বে সহযোগিতা",
+            "পুনরুদ্ধার-পরবর্তী যুগ গঠন",
+            "বৈশ্বিক স্থিতিশীলতার জন্য একটি নতুন যুগ"
+          ],
+          "answer": 0,
+          "exp_en": "The World Economic Forum announced 'Rebuilding Trust' as the overarching theme for its upcoming annual discourses.",
+          "exp_bn": "বিশ্ব অর্থনৈতিক ফোরাম তাদের আসন্ন বার্ষিক আলোচনার জন্য 'বিশ্বাস পুনর্নির্মাণ' কে প্রধান থিম হিসেবে ঘোষণা করেছে।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Who won the prestigious Sahitya Akademi Award 2025 for Bengali literature?",
+          "q_bn": "বাংলা সাহিত্যে মর্যাদাপূর্ণ সাহিত্য অকাদেমি পুরস্কার ২০২৫ কে অর্জন করেছেন?",
+          "options_en": [
+            "Subodh Sarkar",
+            "Bani Basu",
+            "Sanjib Chattopadhyay",
+            "Pracheta Gupta"
+          ],
+          "options_bn": [
+            "সুবোধ সরকার",
+            "বাণী বসু",
+            "সঞ্জীব চট্টোপাধ্যায়",
+            "প্রচেত গুপ্ত"
+          ],
+          "answer": 3,
+          "exp_en": "Pracheta Gupta received the Sahitya Akademi Award 2025 for his notable contribution to Bengali literature.",
+          "exp_bn": "বাংলা সাহিত্যে তাঁর উল্লেখযোগ্য অবদানের জন্য প্রচেত গুপ্ত সাহিত্য অকাদেমি পুরস্কার ২০২৫ লাভ করেছেন।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Which country assumed the presidency of the G20 for the year 2026?",
+          "q_bn": "কোন দেশ ২০২৬ সালের জন্য জি২০-এর সভাপতির পদ গ্রহণ করেছে?",
+          "options_en": [
+            "Brazil",
+            "South Africa",
+            "India",
+            "United States"
+          ],
+          "options_bn": [
+            "ব্রাজিল",
+            "দক্ষিণ আফ্রিকা",
+            "ভারত",
+            "মার্কিন যুক্তরাষ্ট্র"
+          ],
+          "answer": 1,
+          "exp_en": "South Africa holds the G20 presidency for the year 2026, succeeding Brazil.",
+          "exp_bn": "ব্রাজিলের পরে দক্ষিণ আফ্রিকা ২০২৬ সালের জন্য জি২০-এর প্রেসিডেন্সি ধরে রেখেছে।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "India's first underwater metro train service, operationalized recently, runs across which river in West Bengal?",
+          "q_bn": "ভারতের প্রথম জলের নিচের মেট্রো ট্রেন পরিষেবা, যা সম্প্রতি চালু হয়েছে, পশ্চিমবঙ্গের কোন নদীর নিচ দিয়ে চলাচল করে?",
+          "options_en": [
+            "Hooghly River",
+            "Teesta River",
+            "Damodar River",
+            "Rupnarayan River"
+          ],
+          "options_bn": [
+            "হুগলি নদী",
+            "তিস্তা নদী",
+            "দোদর নদী",
+            "রূপনারায়ণ নদী"
+          ],
+          "answer": 0,
+          "exp_en": "The underwater metro service in Kolkata connects Howrah and Kolkata by running under the Hooghly River.",
+          "exp_bn": "কলকাতার জলের নিচের মেট্রো পরিষেবা হুগলি নদীর নিচ দিয়ে হাওড়া এবং কলকাতাকে সংযুক্ত করেছে।"
+        }
+      ]
+    },
+    {
+      "id": "daily-history-2026-12-25",
+      "type": "daily",
+      "date": "2026-12-25",
+      "exam": "WBPSC / SSC",
+      "subject": "History & Indian National Movement",
+      "title": "Daily History & Indian National Movement (2026-12-25)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0.25,
+      "questions": [
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who was the founder of the 'Hindustan Socialist Republican Association' (HSRA)?",
+          "q_bn": "'হিন্দুস্তান সোশ্যালিস্ট রিপাবলিকান অ্যাসোসিয়েশন' (HSRA)-এর প্রতিষ্ঠাতা কে ছিলেন?",
+          "options_en": [
+            "Bhagat Singh",
+            "Chandrashekhar Azad",
+            "Sachindra Sanyal",
+            "Batukeshwar Dutt"
+          ],
+          "options_bn": [
+            "ভগত সিং",
+            "চন্দ্রশেখর আজাদ",
+            "শচীন্দ্র স্যান্যাল",
+            "বাটুকেশ্বর দত্ত"
+          ],
+          "answer": 1,
+          "exp_en": "Chandrashekhar Azad reorganized the Hindustan Republican Association (HRA) into the Hindustan Socialist Republican Association (HSRA) in 1928 at Feroz Shah Kotla, Delhi.",
+          "exp_bn": "চন্দ্রশেখর আজাদ ১৯২৮ সালে দিল্লির ফিরোজ শাহ কোটলা ময়দানে হিন্দুস্তান রিপাবলিকান অ্যাসোসিয়েশন (HRA)-কে পুনর্গঠন করে হিন্দুস্তান সোশ্যালিস্ট রিপাবলিকান অ্যাসোসিয়েশন (HSRA) নাম দেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "In which year was the Partition of Bengal officially annulled?",
+          "q_bn": "কোন সালে বঙ্গভঙ্গ আনুষ্ঠানিকভাবে রদ করা হয়েছিল?",
+          "options_en": [
+            "1905",
+            "1906",
+            "1911",
+            "1912"
+          ],
+          "options_bn": [
+            "১৯০৫",
+            "১৯০৬",
+            "১৯১১",
+            "১৯১২"
+          ],
+          "answer": 2,
+          "exp_en": "The Partition of Bengal was annulled in 1911 during the Delhi Durbar, announced by King George V.",
+          "exp_bn": "পঞ্চম জর্জের দিল্লি দরবারে ১৯১১ সালে বঙ্গভঙ্গ রদ করা হয়।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who wrote the famous nationalist book 'Poverty and Un-British Rule in India'?",
+          "q_bn": "বিখ্যাত জাতীয়তাবাদী গ্রন্থ 'পভার্টি অ্যান্ড আন-ব্রিটিশ রুল ইন ইন্ডিয়া' কে লিখেছেন?",
+          "options_en": [
+            "Dadabhai Naoroji",
+            "R.C. Dutt",
+            "Mahatma Gandhi",
+            "G.K. Gokhale"
+          ],
+          "options_bn": [
+            "দাদাভাই নওরোজি",
+            "আর. সি. দত্ত",
+            "মহাত্মা গান্ধী",
+            "জি. কে. গোখলে"
+          ],
+          "answer": 0,
+          "exp_en": "Dadabhai Naoroji, known as the 'Grand Old Man of India', authored this book which propounded the famous 'Drain Theory'.",
+          "exp_bn": "'ভারতের গ্র্যান্ড ওল্ড ম্যান' নামে পরিচিত দাদাভাই নওরোজি এই গ্রন্থটি রচনা করেন, যাতে বিখ্যাত 'সম্পদ নির্গমন তত্ত্ব' (Drain Theory) তুলে ধরা হয়েছে।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "The 'Instrument of Accession' was signed by the princely states to join India. Who was the main architect behind this integration?",
+          "q_bn": "দেশীয় রাজ্যগুলি ভারতে যোগদানের জন্য 'ইনস্ট্রুমেন্ট অফ অ্যাকসেশন' (Instrument of Accession) স্বাক্ষর করেছিল। এই একত্রীকরণের পেছনের মূল স্থপতি কে ছিলেন?",
+          "options_en": [
+            "Jawaharlal Nehru",
+            "Lord Mountbatten",
+            "Sardar Vallabhbhai Patel",
+            "C. Rajagopalachari"
+          ],
+          "options_bn": [
+            "জওহরলাল নেহরু",
+            "লর্ড মাউন্টব্যাটেন",
+            "সর্দার বল্লভভাই প্যাটেল",
+            "সি. রাজাগোপালাচারী"
+          ],
+          "answer": 2,
+          "exp_en": "Sardar Vallabhbhai Patel, the first Home Minister of India, played the pivotal role in the political integration of India.",
+          "exp_bn": "ভারতের প্রথম স্বরাষ্ট্রমন্ত্রী সর্দার বল্লভভাই প্যাটেল ভারতের রাজনৈতিক একত্রীকরণে অত্যন্ত গুরুত্বপূর্ণ ভূমিকা পালন করেছিলেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "At which Congress session was the historic 'Poorna Swaraj' (Complete Independence) resolution passed?",
+          "q_bn": "কংগ্রেসের কোন অধিবেশনে ঐতিহাসিক 'পূর্ণ স্বরাজ'-এর প্রস্তাব গৃহীত হয়েছিল?",
+          "options_en": [
+            "Calcutta Session, 1928",
+            "Lahore Session, 1929",
+            "Karachi Session, 1931",
+            "Tripuri Session, 1939"
+          ],
+          "options_bn": [
+            "কলকাতা অধিবেশন, ১৯২৮",
+            "লাহোর অধিবেশন, ১৯২৯",
+            "করাচি অধিবেশন, ১৯৩১",
+            "ত্রিপুরী অধিবেশন, ১৯৩৯"
+          ],
+          "answer": 1,
+          "exp_en": "The Lahore Session of 1929, presided over by Jawaharlal Nehru, passed the Poorna Swaraj resolution.",
+          "exp_bn": "জওহরলাল নেহরুর সভাপতিত্বে ১৯২৯ সালের লাহোর অধিবেশনে পূর্ণ স্বরাজের প্রস্তাব পাস হয়।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who founded the 'Atmiya Sabha' in 1815 in Calcutta?",
+          "q_bn": "১৮১৫ সালে কলকাতায় কে 'আত্মীয় সভা' প্রতিষ্ঠা করেন?",
+          "options_en": [
+            "Raja Ram Mohan Roy",
+            "Debendranath Tagore",
+            "Keshab Chandra Sen",
+            "Ishwar Chandra Vidyasagar"
+          ],
+          "options_bn": [
+            "রাজা রামমোহন রায়",
+            "দেবেন্দ্রনাথ ঠাকুর",
+            "কেশব চন্দ্র সেন",
+            "ঈশ্বরচন্দ্র বিদ্যাসাগর"
+          ],
+          "answer": 0,
+          "exp_en": "Raja Ram Mohan Roy founded Atmiya Sabha in 1815 to propagate monotheistic ideals and campaign against social evils.",
+          "exp_bn": "একেকত্ববাদ প্রচার ও সামাজিক কুসংস্কারের বিরুদ্ধে লড়াই করার জন্য রাজা রামমোহন রায় ১৮১৫ সালে আত্মীয় সভা প্রতিষ্ঠা করেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Which Governor-General introduced the Ryotwari Settlement in southern India?",
+          "q_bn": "কোন গভর্নর-জেনারেল দক্ষিণ ভারতে রিয়তওয়ারী বন্দোবস্ত প্রবর্তন করেছিলেন?",
+          "options_en": [
+            "Lord Cornwallis",
+            "Lord Wellesley",
+            "Sir Thomas Munro",
+            "Lord Dalhousie"
+          ],
+          "options_bn": [
+            "লর্ড কর্নওয়ালিস",
+            "লর্ড ওয়েলেসলি",
+            "স্যার থমাস মুনরো",
+            "লর্ড ডালহৌসি"
+          ],
+          "answer": 2,
+          "exp_en": "Sir Thomas Munro introduced the Ryotwari system, primarily in the Madras presidency, where the land revenue was collected directly from the ryots (cultivators).",
+          "exp_bn": "স্যার থমাস মুনরো মূলত মাদ্রাজ প্রেসিডেন্সিতে রিয়তওয়ারী ব্যবস্থা প্রবর্তন করেন, যেখানে কৃষকদের কাছ থেকে সরাসরি রাজস্ব আদায় করা হতো।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "The 'Cabinet Mission' came to India in which year?",
+          "q_bn": "'ক্যাবিনেট মিশন' কোন সালে ভারতে আসে?",
+          "options_en": [
+            "1942",
+            "1945",
+            "1946",
+            "1947"
+          ],
+          "options_bn": [
+            "১৯৪২",
+            "১৯৪৫",
+            "১৯৪৬",
+            "১৯৪৭"
+          ],
+          "answer": 2,
+          "exp_en": "The Cabinet Mission arrived in India in March 1946 to discuss the transfer of power and formulate the constitution-making machinery.",
+          "exp_bn": "ক্ষমতা হস্তান্তর এবং সংবিধান রচনার প্রস্তুতি নিতে ক্যাবিনেট মিশন বা মন্ত্রী মিশন মার্চ ১৯৪৬ সালে ভারতে আসে।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who gave the title 'Mahatma' to Mohandas Karamchand Gandhi?",
+          "q_bn": "মোহনদাস করমচাঁদ গান্ধীকে 'মহাত্মা' উপাধি কে দিয়েছিলেন?",
+          "options_en": [
+            "Rabindranath Tagore",
+            "Subhas Chandra Bose",
+            "Bal Gangadhar Tilak",
+            "Gopal Krishna Gokhale"
+          ],
+          "options_bn": [
+            "রবীন্দ্রনাথ ঠাকুর",
+            "সুভাষচন্দ্র বসু",
+            "বাল গঙ্গাধর তিলক",
+            "গোপাল কৃষ্ণ গোখলে"
+          ],
+          "answer": 0,
+          "exp_en": "Nobel laureate Rabindranath Tagore bestowed the title 'Mahatma' upon M.K. Gandhi.",
+          "exp_bn": "নোবেলজয়ী কবিগুরু রবীন্দ্রনাথ ঠাকুর এম. কে. গান্ধীকে 'মহাত্মা' উপাধিতে ভূষিত করেছিলেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "In which session did the Indian National Congress split into Moderates and Extremists?",
+          "q_bn": "ভারতীয় জাতীয় কংগ্রেসের কোন অধিবেশনে নরমপন্থী ও চরমপন্থীদের মধ্যে বিভাজন ঘটেছিল?",
+          "options_en": [
+            "Banaras Session, 1905",
+            "Calcutta Session, 1906",
+            "Surat Session, 1907",
+            "Lucknow Session, 1916"
+          ],
+          "options_bn": [
+            "বনারস অধিবেশন, ১৯০৫",
+            "কলকাতা অধিবেশন, ১৯০৬",
+            "সুরাট অধিবেশন, ১৯০৭",
+            "লখনউ অধিবেশন, ১৯১৬"
+          ],
+          "answer": 2,
+          "exp_en": "The INC split into Moderates and Extremists during the Surat Session of 1907, famously known as the 'Surat Split'.",
+          "exp_bn": "১৯০৭ সালের সুরাট অধিবেশনে কংগ্রেসের নরমপন্থী ও চরমপন্থী এই দুই ভাগে বিভাজন ঘটে, যা 'সুরাট ভগ্ন' নামে পরিচিত।"
+        }
+      ]
+    },
+    {
+      "id": "daily-science-2026-12-25",
+      "type": "daily",
+      "date": "2026-12-25",
+      "exam": "Rail / SSC / PSC",
+      "subject": "General Science (Physics, Chemistry, Biology)",
+      "title": "Daily General Science (Physics, Chemistry, Biology) (2026-12-25)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0.33,
+      "questions": [
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which of the following is known as the powerhouse of the cell?",
+          "q_bn": "নীচের কোনটি কোষের শক্তিঘর (Powerhouse) নামে পরিচিত?",
+          "options_en": [
+            "Ribosome",
+            "Mitochondria",
+            "Lysosome",
+            "Nucleus"
+          ],
+          "options_bn": [
+            "রাইবোজোম",
+            "মাইটোকন্ড্রিয়া",
+            "লাইসোজোম",
+            "নিউক্লিয়াস"
+          ],
+          "answer": 1,
+          "exp_en": "Mitochondria is called the powerhouse of the cell because it generates chemical energy (ATP) needed for biochemical reactions.",
+          "exp_bn": "মাইটোকন্ড্রিয়াকে কোষের শক্তিঘর বলা হয় কারণ এটি জৈব রাসায়নিক বিক্রিয়ার জন্য প্রয়োজনীয় রাসায়নিক শক্তি (ATP) উৎপন্ন করে।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "What is the chemical formula of Washing Soda?",
+          "q_bn": "ওয়াশিং সোডার রাসায়নিক সংকেত কী?",
+          "options_en": [
+            "NaHCO3",
+            "Na2CO3.10H2O",
+            "NaOH",
+            "CaCO3"
+          ],
+          "options_bn": [
+            "NaHCO3",
+            "Na2CO3.10H2O",
+            "NaOH",
+            "CaCO3"
+          ],
+          "answer": 1,
+          "exp_en": "Washing soda is chemically known as Sodium Carbonate Decahydrate with the formula Na2CO3.10H2O.",
+          "exp_bn": "ওয়াশিং সোডার রাসায়নিক নাম সোডিয়াম কার্বনেট ডেকাহাইড্রেট এবং এর সংকেত হল Na2CO3.10H2O।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which instrument is used to measure the purity of milk?",
+          "q_bn": "দুধের বিশুদ্ধতা পরিমাপ করতে কোন যন্ত্রটি ব্যবহার করা হয়?",
+          "options_en": [
+            "Lactometer",
+            "Hydrometer",
+            "Barometer",
+            "Manometer"
+          ],
+          "options_bn": [
+            "ল্যাক্টোমিটার",
+            "হাইড্রামিটার",
+            "ব্যারোমিটার",
+            "ম্যানোমিটার"
+          ],
+          "answer": 0,
+          "exp_en": "A lactometer is an instrument used to check the purity of milk by measuring its density.",
+          "exp_bn": "ল্যাক্টোমিটার হল এমন একটি যন্ত্র যা দুধের ঘনত্ব পরিমাপ করে তার বিশুদ্ধতা পরীক্ষা করতে ব্যবহৃত হয়।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which vitamin is essential for the clotting of blood?",
+          "q_bn": "রক্ত তঞ্চন বা জমাট বাঁধতে কোন ভিটামিনটি অপরিহার্য?",
+          "options_en": [
+            "Vitamin A",
+            "Vitamin B",
+            "Vitamin C",
+            "Vitamin K"
+          ],
+          "options_bn": [
+            "ভিটামিন এ",
+            "ভিটামিন বি",
+            "ভিটামিন সি",
+            "ভিটামিন কে"
+          ],
+          "answer": 3,
+          "exp_en": "Vitamin K plays a major role in blood clotting, helping the body heal wounds properly.",
+          "exp_bn": "ভিটামিন কে রক্ত জমাট বাঁধতে প্রধান ভূমিকা পালন করে, যা শরীরকে সঠিকভাবে ক্ষত নিরাময় করতে সাহায্য করে।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "What is the S.I. unit of electrical resistance?",
+          "q_bn": "তড়িৎ রোদের এস.আই. (S.I.) একক কী?",
+          "options_en": [
+            "Volt",
+            "Ampere",
+            "Ohm",
+            "Watt"
+          ],
+          "options_bn": [
+            "ভোল্ট",
+            "অ্যাম্পিয়ার",
+            "ওহম",
+            "ওয়াট"
+          ],
+          "answer": 2,
+          "exp_en": "The S.I. unit of electrical resistance is the ohm (named after Georg Simon Ohm).",
+          "exp_bn": "তড়িৎ রোদের এস.আই. একক হল ওহম (বিজ্ঞানী জর্জ সাইমন ওহমের নামানুসারে)।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which gas is released during photosynthesis?",
+          "q_bn": "আলোকসংশ্লেষণের সময় কোন গ্যাস নির্গত হয়?",
+          "options_en": [
+            "Carbon dioxide",
+            "Oxygen",
+            "Nitrogen",
+            "Hydrogen"
+          ],
+          "options_bn": [
+            "কার্বন ডাই অক্সাইড",
+            "অক্সিজেন",
+            "নাইট্রোজেন",
+            "হাইড্রোজেন"
+          ],
+          "answer": 1,
+          "exp_en": "During photosynthesis, plants take in carbon dioxide and water, and release oxygen as a byproduct.",
+          "exp_bn": "আলোকসংশ্লেষণের সময় উদ্ভিদ কার্বন ডাই অক্সাইড ও জল গ্রহণ করে এবং উপজাত হিসেবে অক্সিজেন ত্যাগ করে।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which of the following is the lightest metal?",
+          "q_bn": "নীচের কোনটি সবচেয়ে হালকা ধাতু?",
+          "options_en": [
+            "Lithium",
+            "Hydrogen",
+            "Helium",
+            "Sodium"
+          ],
+          "options_bn": [
+            "লিথিয়াম",
+            "হাইড্রোজেন",
+            "হিলিয়াম",
+            "সোডিয়াম"
+          ],
+          "answer": 0,
+          "exp_en": "Lithium is the lightest of all alkali metals and the lightest solid element.",
+          "exp_bn": "লিথিয়াম সমস্ত ক্ষার ধাতুর মধ্যে সবচেয়ে হালকা এবং এটি সবচেয়ে হালকা কঠিন মৌল।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Bile juice is secreted by which of the following organs?",
+          "q_bn": "পিত্তরস নীচের কোন অঙ্গ দ্বারা ক্ষরিত হয়?",
+          "options_en": [
+            "Pancreas",
+            "Stomach",
+            "Liver",
+            "Kidney"
+          ],
+          "options_bn": [
+            "অগ্ন্যাশয়",
+            "পাকস্থলী",
+            "যকৃত",
+            "বৃক্ক"
+          ],
+          "answer": 2,
+          "exp_en": "Bile juice is produced and secreted by the liver and stored in the gall bladder.",
+          "exp_bn": "পিত্তরস যকৃত দ্বারা উৎপাদিত ও ক্ষরিত হয় এবং পিত্তথলীতে জমা থাকে।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Why does a swimming pool appear to be shallower than it actually is?",
+          "q_bn": "একটি সাঁতারের পুকুর বা জলের জলাশয়কে তার প্রকৃত গভীরতার চেয়ে কম গভীর মনে হয় কেন?",
+          "options_en": [
+            "Reflection",
+            "Refraction",
+            "Scattering",
+            "Total Internal Reflection"
+          ],
+          "options_bn": [
+            "প্রতিফলন",
+            "প্রতিসরণ",
+            "বিচ্ছুরণ",
+            "পূর্ণ অভ্যন্তরীণ প্রতিফলন"
+          ],
+          "answer": 1,
+          "exp_en": "The apparent shallower depth of a swimming pool is due to the refraction of light as it passes from water to air.",
+          "exp_bn": "আলোর প্রতিসরণের কারণে (জল থেকে বাতাসে আলো আসার সময়) সাঁতারের পুকুরকে তার প্রকৃত গভীরতার চেয়ে কম গভীর মনে হয়।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "What is the chemical name of Baking Soda?",
+          "q_bn": "বেকিং সোডার রাসায়নিক নাম কী?",
+          "options_en": [
+            "Sodium carbonate",
+            "Sodium bicarbonate",
+            "Sodium chloride",
+            "Sodium hydroxide"
+          ],
+          "options_bn": [
+            "সোডিয়াম কার্বনেট",
+            "সোডিয়াম বাইকার্বনেট",
+            "সোডিয়াম ক্লোরাইড",
+            "সোডিয়াম হাইড্রোক্সাইড"
+          ],
+          "answer": 1,
+          "exp_en": "Baking soda is chemically known as Sodium Bicarbonate (NaHCO3).",
+          "exp_bn": "বেকিং সোডার রাসায়নিক নাম হল সোডিয়াম বাইকার্বনেট (NaHCO3)।"
+        }
+      ]
+    },
+    {
+      "id": "daily-polity-geo-2026-12-25",
+      "type": "daily",
+      "date": "2026-12-25",
+      "exam": "WBCS / SSC",
+      "subject": "Indian Polity, Geography & Static GK",
+      "title": "Daily Indian Polity, Geography & Static GK (2026-12-25)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0.25,
+      "questions": [
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Which article of the Indian Constitution deals with the establishment and constitution of Supreme Court?",
+          "q_bn": "ভারতের সংবিধানের কোন অনুচ্ছেদে সুপ্রীম কোর্ট গঠন এবং প্রতিষ্ঠার কথা বলা হয়েছে?",
+          "options_en": [
+            "Article 124",
+            "Article 131",
+            "Article 143",
+            "Article 148"
+          ],
+          "options_bn": [
+            "অনুচ্ছেদ ১২৪",
+            "অনুচ্ছেদ ১৩১",
+            "অনুচ্ছেদ ১৪৩",
+            "অনুচ্ছেদ ১৪৮"
+          ],
+          "answer": 0,
+          "exp_en": "Article 124 of the Indian Constitution provides for the establishment and constitution of the Supreme Court of India.",
+          "exp_bn": "ভারতের সংবিধানের ১২৪ নম্বর অনুচ্ছেদে ভারতের সুপ্রীম কোর্টের প্রতিষ্ঠা ও গঠন সংক্রান্ত বিধান রয়েছে।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "The 'Daspalla' Wildlife Sanctuary is located in which Indian state?",
+          "q_bn": "'দাসপল্লা' বন্যপ্রাণী অভয়ারণ্যটি ভারতের কোন রাজ্যে অবস্থিত?",
+          "options_en": [
+            "Odisha",
+            "Jharkhand",
+            "Chhattisgarh",
+            "Madhya Pradesh"
+          ],
+          "options_bn": [
+            "ওড়িশা",
+            "ঝাড়খণ্ড",
+            "ছত্তিশগড়",
+            "মধ্যপ্রদেশ"
+          ],
+          "answer": 0,
+          "exp_en": "Daspalla Wildlife Sanctuary is located in the Nayagarh district of Odisha.",
+          "exp_bn": "দাসপল্লা বন্যপ্রাণী অভয়ারণ্যটি ওড়িশার নয়গড় জেলায় অবস্থিত।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Who acts as the Chairman of the Rajya Sabha in the Parliament of India?",
+          "q_bn": "ভারতের সংসদের রাজ্যসভার চেয়ারম্যান হিসেবে কে দায়িত্ব পালন করেন?",
+          "options_en": [
+            "President of India",
+            "Prime Minister of India",
+            "Vice President of India",
+            "Speaker of Lok Sabha"
+          ],
+          "options_bn": [
+            "ভারতের রাষ্ট্রপতি",
+            "ভারতের প্রধানমন্ত্রী",
+            "ভারতের উপরাষ্ট্রপতি",
+            "লোকসভার স্পিকার"
+          ],
+          "answer": 2,
+          "exp_en": "The Vice President of India is the ex-officio Chairman of the Rajya Sabha.",
+          "exp_bn": "ভারতের উপরাষ্ট্রপতি পদাধিকারবলে রাজ্যসভার চেয়ারম্যান হন।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Which river forms the famous 'Jonha Falls' in Jharkhand?",
+          "q_bn": "ঝাড়খণ্ডের বিখ্যাত 'জোনহা জলপ্রপাত' কোন নদী দ্বারা গঠিত হয়েছে?",
+          "options_en": [
+            "Subarnarekha River",
+            "Raru River",
+            "Damodar River",
+            "Barakar River"
+          ],
+          "options_bn": [
+            "সুবর্ণরেখা নদী",
+            "রারু নদী",
+            "দামোদর নদী",
+            "বরাকর নদী"
+          ],
+          "answer": 1,
+          "exp_en": "The Jonha Falls, also known as Gangahru Falls, is created by the Raru River in Jharkhand.",
+          "exp_bn": "ঝাড়খণ্ডের রারু নদীর দ্বারা জোনহা জলপ্রপাত (যা গঙ্গাঝরু জলপ্রপাত নামেও পরিচিত) সৃষ্টি হয়েছে।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "The concept of 'Concurrent List' in the Indian Constitution is borrowed from the constitution of which country?",
+          "q_bn": "ভারতীয় সংবিধানে 'যুগ্ম তালিকা' (Concurrent List)-র ধারণাটি কোন দেশের সংবিধান থেকে নেওয়া হয়েছে?",
+          "options_en": [
+            "USA",
+            "Australia",
+            "Canada",
+            "Ireland"
+          ],
+          "options_bn": [
+            "মার্কিন যুক্তরাষ্ট্র",
+            "অস্ট্রেলিয়া",
+            "কানাডা",
+            "আয়ারল্যান্ড"
+          ],
+          "answer": 1,
+          "exp_en": "The Concurrent List in the Indian Constitution was borrowed from the Australian Constitution.",
+          "exp_bn": "ভারতীয় সংবিধানের যুগ্ম তালিকার ধারণাটি অস্ট্রেলিয়ার সংবিধান থেকে গৃহੀত হয়েছে।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Nathu La pass connects India with which neighboring country?",
+          "q_bn": "নাথু লা পাস ভারতকে কোন প্রতিবেশী দেশের সাথে সংযুক্ত করেছে?",
+          "options_en": [
+            "Nepal",
+            "Bhutan",
+            "China",
+            "Myanmar"
+          ],
+          "options_bn": [
+            "নেপাল",
+            "ভুটান",
+            "চীন",
+            "মিয়ানমার"
+          ],
+          "answer": 2,
+          "exp_en": "Nathu La is a mountain pass in the Himalayas that connects the Indian state of Sikkim with Tibet, China.",
+          "exp_bn": "নাথু লা হল হিমালয়ের একটি পাহাড়ি পাস যা ভারতের সিকিম রাজ্যকে চীনের তিব্বতের সাথে সংযুক্ত করে।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Under which Constitutional Amendment Act was the voting age reduced from 21 years to 18 years?",
+          "q_bn": "কোন সংবিধান সংশোধনী আইনের মাধ্যমে ভোটাধিকারের বয়স ২১ বছর থেকে কমিয়ে ১৮ বছর করা হয়েছিল?",
+          "options_en": [
+            "42nd Amendment Act",
+            "44th Amendment Act",
+            "61st Amendment Act",
+            "73rd Amendment Act"
+          ],
+          "options_bn": [
+            "৪২তম সংশোধনী আইন",
+            "৪৪তম সংশোধনী আইন",
+            "৬১তম সংশোধনী আইন",
+            "৭৩তম সংশোধনী আইন"
+          ],
+          "answer": 2,
+          "exp_en": "The 61st Constitutional Amendment Act of 1988 reduced the voting age of elections to the Lok Sabha and Legislative Assemblies from 21 to 18 years.",
+          "exp_bn": "১৯৮৮ সালের ৬১তম সংবিধান সংশোধনী আইনের মাধ্যমে লোকসভা এবং বিধানসভা নির্বাচনে ভোটদানের বয়স ২১ বছর থেকে কমিয়ে ১৮ বছর করা হয়।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Which of the following mountain ranges separates the Indo-Gangetic Plain from the Deccan Plateau?",
+          "q_bn": "নিচের কোন পর্বতমালা সিন্ধু-গঙ্গা সমভূমিকে দাক্ষিণাত্য মালভূমি থেকে পৃথক করেছে?",
+          "options_en": [
+            "Aravalli",
+            "Vindhya",
+            "Satpura",
+            "Ajanta"
+          ],
+          "options_bn": [
+            "আরাবল্লী",
+            "বিন্ধ্য",
+            "সাতপুরা",
+            "অজন্তা"
+          ],
+          "answer": 1,
+          "exp_en": "The Vindhya range acts as a major geographical divider between the northern Indo-Gangetic plains and the southern Deccan plateau.",
+          "exp_bn": "বিন্ধ্য পর্বতমালা উত্তর ভারতের সিন্ধু-গঙ্গা সমভূমি এবং দক্ষিণ ভারতের দাক্ষিণাত্য মালভূমির মধ্যে একটি প্রধান ভৌগোলিক বিভাজক হিসেবে কাজ করে।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Who was the first Chief Election Commissioner of Independent India?",
+          "q_bn": "স্বাধীন ভারতের প্রথম মুখ্য নির্বাচন কমিশনার কে ছিলেন?",
+          "options_en": [
+            "Sukumar Sen",
+            "K.V.K. Sundaram",
+            "S.P. Sen Verma",
+            "T. Swaminathan"
+          ],
+          "options_bn": [
+            "সুকুমার সেন",
+            "কে.ভি.কে. সুন্দরম",
+            "এস.পি. সেন ভার্মা",
+            "টি. স্বামীনাথন"
+          ],
+          "answer": 0,
+          "exp_en": "Sukumar Sen was the first Chief Election Commissioner of India, serving from 1950 to 1958.",
+          "exp_bn": "সুকুমার সেন ছিলেন ভারতের প্রথম মুখ্য নির্বাচন কমিশনার, যিনি ১৯৫০ থেকে ১৯৫৮ সাল পর্যন্ত দায়িত্ব পালন করেছিলেন।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "The 'Loktak Lake', famous for floating Phumdis, is located in which state?",
+          "q_bn": "ভাসমান ফুমদির জন্য বিখ্যাত 'লোকটাক হ্রদ' কোন রাজ্যে অবস্থিত?",
+          "options_en": [
+            "Meghalaya",
+            "Manipur",
+            "Tripura",
+            "Assam"
+          ],
+          "options_bn": [
+            "মেঘালয়",
+            "মণিপুর",
+            "ত্রিপুরা",
+            "আসাম"
+          ],
+          "answer": 1,
+          "exp_en": "Loktak Lake is the largest freshwater lake in Northeast India, located in Manipur, and is famous for the Phumdis floating over it.",
+          "exp_bn": "লোকটাক হ্রদ উত্তর-পূর্ব ভারতের বৃহত্তম মিষ্টি জলের হ্রদ, যা মণিপুরে অবস্থিত এবং এর ওপর ভাসমান ফুমদির জন্য বিখ্যাত।"
+        }
+      ]
+    },
+    {
+      "id": "daily-tet-2026-12-25",
+      "type": "daily",
+      "date": "2026-12-25",
+      "exam": "WB TET",
+      "subject": "Child Development, Pedagogy & Environmental Studies",
+      "title": "Daily Child Development, Pedagogy & Environmental Studies (2026-12-25)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0,
+      "questions": [
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "According to Jean Piaget, the stage of cognitive development in which a child develops object permanence is:",
+          "q_bn": "জিন পিয়াজে-র মতে, প্রজ্ঞামূলক বিকাশের কোন স্তরে শিশুর মধ্যে বস্তু স্থায়ীত্ব (Object permanence) বিকশিত হয়?",
+          "options_en": [
+            "Sensorimotor stage",
+            "Pre-operational stage",
+            "Concrete operational stage",
+            "Formal operational stage"
+          ],
+          "options_bn": [
+            "সংবেদনশীল-সঞ্চালনমূলক স্তর",
+            "প্রাক-সক্রিয়তামূলক স্তর",
+            "মূর্ত সক্রিয়তামূলক স্তর",
+            "যৌক্তিক সক্রিয়তামূলক স্তর"
+          ],
+          "answer": 0,
+          "exp_en": "Object permanence is a fundamental milestone developed during the sensorimotor stage (birth to 2 years) according to Piaget.",
+          "exp_bn": "পিয়াজে-র তত্ত্ব অনুযায়ী, সংবেদনশীল-সঞ্চালনমূলক স্তরে (জন্ম থেকে ২ বছর) শিশুর মধ্যে বস্তু স্থায়ীত্ব অর্জিত হয়।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Which of the following is considered a primary agent of socialization for a young child?",
+          "q_bn": "নিচের কোনটি একটি ছোট শিশুর সামাজিকীকরণের প্রাথমিক মাধ্যম হিসেবে বিবেচিত হয়?",
+          "options_en": [
+            "School",
+            "Mass Media",
+            "Family",
+            "Peer Group"
+          ],
+          "options_bn": [
+            "বিদ্যালয়",
+            "গণমাধ্যম",
+            "পরিবার",
+            "সমবয়সী দল"
+          ],
+          "answer": 2,
+          "exp_en": "Family is the primary agent of socialization as the child's earliest interactions and learning happen within the family.",
+          "exp_bn": "পরিবার হলো সামাজিকীকরণের প্রাথমিক মাধ্যম কারণ শিশুর প্রথম মিথস্ক্রিয়া এবং শিক্ষা পরিবারের মাধ্যমেই শুরু হয়।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "The concept of Zone of Proximal Development (ZPD) was proposed by:",
+          "q_bn": "সম্ভাব্য বিকাশের ক্ষেত্র বা জোন অফ প্রক্সিমাল ডেভেলপমেন্ট (ZPD)-র ধারণাটি কে প্রবর্তন করেন?",
+          "options_en": [
+            "Jean Piaget",
+            "Lev Vygotsky",
+            "Lawrence Kohlberg",
+            "B.F. Skinner"
+          ],
+          "options_bn": [
+            "জিন পিয়াজে",
+            "লেভ ভাইগটস্কি",
+            "লরেন্স কোহলবার্গ",
+            "বি. এফ. স্কিনার"
+          ],
+          "answer": 1,
+          "exp_en": "Lev Vygotsky introduced the concept of ZPD in his sociocultural theory of cognitive development.",
+          "exp_bn": "লেভ ভাইগটস্কি তাঁর সামাজিক-সাংস্কৃতিক প্রজ্ঞামূলক বিকাশ তত্ত্বে ZPD-র ধারণাটি প্রবর্তন করেন।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Which gas is primarily responsible for global warming?",
+          "q_bn": "গ্লোবাল ওয়ার্মিং বা বিশ্ব উষ্ণায়নের জন্য প্রধানত কোন গ্যাসটি দায়ী?",
+          "options_en": [
+            "Oxygen",
+            "Carbon Dioxide",
+            "Nitrogen",
+            "Argon"
+          ],
+          "options_bn": [
+            "অক্সিজেন",
+            "কার্বন ডাই অক্সাইড",
+            "নাইট্রোজেন",
+            "আর্গন"
+          ],
+          "answer": 1,
+          "exp_en": "Carbon Dioxide (CO2) is the primary greenhouse gas contributing to global warming.",
+          "exp_bn": "কার্বন ডাই অক্সাইড (CO2) বিশ্ব উষ্ণায়নে অবদান রাখা প্রধান গ্রিনহাউস গ্যাস।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Continuous and Comprehensive Evaluation (CCE) emphasizes:",
+          "q_bn": "ধারাবাহিক ও ব্যাপক মূল্যায়ন (CCE)-তে কোনটির ওপর জোর দেওয়া হয়?",
+          "options_en": [
+            "Summative assessment only",
+            "Continuous testing of rote memory",
+            "Assessment of both scholastic and co-scholastic aspects",
+            "Ranking students based on marks"
+          ],
+          "options_bn": [
+            "শুধুমাত্র অন্তিম মূল্যায়ন",
+            "মুখস্থ বিদ্যার ধারাবাহিক পরীক্ষা",
+            "শিক্ষাগত এবং সহ-শিক্ষাগত উভয় দিকের মূল্যায়ন",
+            "নম্বরের ভিত্তিতে শিক্ষার্থীদের র‍্যাঙ্কিং করা"
+          ],
+          "answer": 2,
+          "exp_en": "CCE focuses on the holistic development of the child by evaluating both academic and personal-social qualities.",
+          "exp_bn": "CCE শিক্ষার্থীর শিক্ষাগত এবং ব্যক্তিগত-সামাজিক উভয় গুণাবলীর মূল্যায়ন করে সর্বাঙ্গীন বিকাশের ওপর গুরুত্ব দেয়।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Which of the following is a non-biodegradable pollutant?",
+          "q_bn": "নিচের কোনটি একটি অপচনশীল বা অবায়বীয় দূষক (Non-biodegradable pollutant)?",
+          "options_en": [
+            "Vegetable peels",
+            "Paper waste",
+            "Plastic bag",
+            "Animal dung"
+          ],
+          "options_bn": [
+            "সবজির খোসা",
+            "কাগজের বর্জ্য",
+            "প্লাস্টিক ব্যাগ",
+            "পশুর মল"
+          ],
+          "answer": 2,
+          "exp_en": "Plastics cannot be easily decomposed by micro-organisms, making them non-biodegradable pollutants.",
+          "exp_bn": "প্লাস্টিক অণুজীব দ্বারা সহজে পচে না, তাই এটি একটি অপচনশীল দূষক।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Dyslexia is primarily associated with difficulty in:",
+          "q_bn": "ডিসলেক্সিয়া সমস্যাটি মূলত কোনটির সাথে সম্পর্কিত?",
+          "options_en": [
+            "Reading",
+            "Drawing",
+            "Swimming",
+            "Listening to music"
+          ],
+          "options_bn": [
+            "পঠন (Reading)",
+            "অঙ্কন",
+            "সাঁতার কাটা",
+            "গান শোনা"
+          ],
+          "answer": 0,
+          "exp_en": "Dyslexia is a learning disability that primarily affects a person's ability to read and process language.",
+          "exp_bn": "ডিসলেক্সিয়া হলো একটি শিখন অক্ষমতা যা মূলত পঠন এবং ভাষা প্রক্রিয়াকরণকে প্রভাবিত করে।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "World Environment Day is celebrated every year on:",
+          "q_bn": "প্রতি বছর কোন দিনে বিশ্ব পরিবেশ দিবস পালিত হয়?",
+          "options_en": [
+            "5th June",
+            "22nd April",
+            "16th September",
+            "1st December"
+          ],
+          "options_bn": [
+            "৫ই জুন",
+            "২২শে এপ্রিল",
+            "১৬ই সেপ্টেম্বর",
+            "পহেলা ডিসেম্বর"
+          ],
+          "answer": 0,
+          "exp_en": "World Environment Day is celebrated globally on June 5th to encourage awareness and action for the environment.",
+          "exp_bn": "পরিবেশের সুরক্ষার জন্য সচেতনতা ও পদক্ষেপ উৎসাহিত করতে প্রতি বছর ৫ই জুন বিশ্ব পরিবেশ দিবস পালিত হয়।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "According to Howard Gardner’s Theory of Multiple Intelligences, the ability to understand oneself is known as:",
+          "q_bn": "হাওয়ার্ড গার্ডনারের বহু-বুদ্ধিমত্তা তত্ত্ব অনুসারে, নিজের সম্পর্কে বোঝার দক্ষতাকে কী বলা হয়?",
+          "options_en": [
+            "Interpersonal Intelligence",
+            "Intrapersonal Intelligence",
+            "Spatial Intelligence",
+            "Naturalistic Intelligence"
+          ],
+          "options_bn": [
+            "আন্তঃব্যক্তিক বুদ্ধি (Interpersonal)",
+            "অন্তঃব্যক্তিক বুদ্ধি (Intrapersonal)",
+            "স্থানিক বুদ্ধি (Spatial)",
+            "প্রাকৃতিক বুদ্ধি (Naturalistic)"
+          ],
+          "answer": 1,
+          "exp_en": "Intrapersonal intelligence involves the capacity to understand oneself, one's feelings, and motivations.",
+          "exp_bn": "অন্তঃব্যক্তিক বুদ্ধি বলতে নিজের অনুভূতি, চিন্তা এবং প্রেরণা বোঝার ক্ষমতাকে বোঝায়।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "The Chipko Movement in India was primarily related to:",
+          "q_bn": "ভারতের চিপকো আন্দোলন মূলত কোনটির সাথে সম্পর্কিত ছিল?",
+          "options_en": [
+            "Water conservation",
+            "Forest and tree conservation",
+            "Protection of wild tigers",
+            "Air pollution control"
+          ],
+          "options_bn": [
+            "জল সংরক্ষণ",
+            "বন ও গাছ সংরক্ষণ",
+            "বন্য বাঘ রক্ষা",
+            "বায়ু দূষণ নিয়ন্ত্রণ"
+          ],
+          "answer": 1,
+          "exp_en": "The Chipko Movement was a forest conservation movement in India where people hugged trees to prevent them from being cut down.",
+          "exp_bn": "চিপকো আন্দোলন ছিল ভারতের একটি বন সংরক্ষণ আন্দোলন যেখানে মানুষ গাছ কাটা রোধ করতে গাছকে জড়িয়ে ধরেছিল।"
+        }
+      ]
+    }
+  ]
+}
