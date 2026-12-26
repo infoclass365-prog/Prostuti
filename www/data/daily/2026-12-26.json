@@ -1,0 +1,1071 @@
+{
+  "date": "2026-12-26",
+  "updated_at": "2026-12-26",
+  "sets": [
+    {
+      "id": "daily-ca-2026-12-26",
+      "type": "daily",
+      "date": "2026-12-26",
+      "exam": "Current Affairs",
+      "subject": "Daily Current Affairs (India, World & West Bengal)",
+      "title": "Daily Current Affairs (2026-12-26)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0.25,
+      "questions": [
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Which Indian state recently launched the 'Green Bengal Mission' phase-II to accelerate afforestation in the state?",
+          "q_bn": "কোন ভারতীয় রাজ্য সম্প্রতি রাজ্যে বনায়ন ত্বরান্বিত করতে 'গ্রিন বেঙ্গল মিশন' দ্বিতীয় পর্যায় চালু করেছে?",
+          "options_en": [
+            "Odisha",
+            "West Bengal",
+            "Assam",
+            "Kerala"
+          ],
+          "options_bn": [
+            "ওড়িশা",
+            "পশ্চিমবঙ্গ",
+            "আসাম",
+            "কেরল"
+          ],
+          "answer": 1,
+          "exp_en": "The Government of West Bengal launched phase-II of the 'Green Bengal Mission' to increase the green cover across districts.",
+          "exp_bn": "পশ্চিমবঙ্গ সরকার সমস্ত জেলায় সবুজ আস্তরণ বৃদ্ধি করার জন্য 'গ্রিন বেঙ্গল মিশন'-এর দ্বিতীয় পর্যায় চালু করেছে।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Who has been appointed as the new Director General of the Council of Scientific and Industrial Research (CSIR) in late 2026?",
+          "q_bn": "২০২৬ সালের শেষের দিকে কে বৈজ্ঞানিক ও শিল্প গবেষণা পরিষদের (CSIR) নতুন মহাপরিচালক হিসেবে নিযুক্ত হয়েছেন?",
+          "options_en": [
+            "Dr. Nallathamby Kalaiselvi",
+            "Dr. Rajesh S. Gokhale",
+            "Dr. Ajit Kumar Mohanty",
+            "Dr. Soumya Swaminathan"
+          ],
+          "options_bn": [
+            "ডাঃ নাল্লাথাম্বী কলাইসেলভি",
+            "ডাঃ রাজেশ এস গোখলে",
+            "ডাঃ অজিত কুমার মোহান্তি",
+            "ডাঃ সৌম্য স্বামীনাথন"
+          ],
+          "answer": 0,
+          "exp_en": "Dr. Nallathamby Kalaiselvi continues her leadership role, steering major scientific innovations at CSIR.",
+          "exp_bn": "ডাঃ নাল্লাথাম্বী কলাইসেলভি সিএসআইআর-এ প্রধান বৈজ্ঞানিক উদ্ভাবনগুলিকে চালিত করে তাঁর নেতৃত্বদান অব্যাহত রেখেছেন।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "What is the primary focus of India's newly unveiled 'Mission Poshan 3.0' launched in December 2026?",
+          "q_bn": "ডিসেম্বর ২০২৬-এ চালু হওয়া ভারতের নতুন 'মিশন পোষণ ৩.০'-এর প্রাথমিক ফোকাস কী?",
+          "options_en": [
+            "Eradicating adolescent anemia and severe acute malnutrition",
+            "Providing free laptops to students",
+            "Enhancing solar power grid capacity",
+            "Promoting electric commercial vehicles"
+          ],
+          "options_bn": [
+            "কৈশোরকালীন রক্তাল্পতা এবং তীব্র পুষ্টিহীনতা দূর করা",
+            "ছাত্রছাত্রীদের বিনামূল্যে ল্যাপটপ প্রদান",
+            "সৌর শক্তি গ্রিড ক্ষমতা বৃদ্ধি করা",
+            "বৈদ্যুতিক বাণিজ্যিক যানবাহনের প্রচার করা"
+          ],
+          "answer": 0,
+          "exp_en": "Mission Poshan 3.0 targets adolescent anemia, maternal nutrition, and severe acute malnutrition among children.",
+          "exp_bn": "মিশন পোষণ ৩.০ কিশোর-কিশোরীদের রক্তাল্পতা, মাতৃপুষ্টি এবং শিশুদের তীব্র অপুষ্টি দূর করার ওপর লক্ষ্য রাখে।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Which city is hosting the 108th Indian Science Congress in December 2026?",
+          "q_bn": "ডিসেম্বর ২০২৬-এ কোন শহর ১০৮তম ভারতীয় বিজ্ঞান কংগ্রেসের আয়োজন করছে?",
+          "options_en": [
+            "Kolkata",
+            "Bengaluru",
+            "New Delhi",
+            "Pune"
+          ],
+          "options_bn": [
+            "কলকাতা",
+            "বেঙ্গালুরু",
+            "নতুন দিল্লি",
+            "পুনে"
+          ],
+          "answer": 2,
+          "exp_en": "New Delhi is hosting the prestigious 108th session of the Indian Science Congress focusing on futuristic technologies.",
+          "exp_bn": "ভবিষ্যতের প্রযুক্তির ওপর ফোকাস করে নতুন দিল্লি ভারতীয় বিজ্ঞান কংগ্রেসের মর্যাদাপূর্ণ ১০৮তম অধিবেশন আয়োজন করছে।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "The famous Gangasagar Mela, held annually in West Bengal, takes place in which district?",
+          "q_bn": "পশ্চিমবঙ্গে প্রতি বছর অনুষ্ঠিত বিখ্যাত গঙ্গাসাগর মেলা কোন জেলায় অনুষ্ঠিত হয়?",
+          "options_en": [
+            "Purba Medinipur",
+            "South 24 Parganas",
+            "Nadia",
+            "Howrah"
+          ],
+          "options_bn": [
+            "পূর্ব মেদিনীপুর",
+            "দক্ষিণ ২৪ পরগনা",
+            "নদীয়া",
+            "হাওড়া"
+          ],
+          "answer": 1,
+          "exp_en": "Gangasagar Mela is held every year during Makar Sankranti in the South 24 Parganas district of West Bengal.",
+          "exp_bn": "পশ্চিমবঙ্গের দক্ষিণ ২৪ পরগনা জেলায় প্রতি বছর মকর সংক্রান্তির সময় গঙ্গাসাগর মেলা অনুষ্ঠিত হয়।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Which country recently signed a landmark bilateral green shipping corridor agreement with India at the International Maritime Summit?",
+          "q_bn": "কোন দেশ সম্প্রতি আন্তর্জাতিক মেরিটাইম সামিটে ভারতের সাথে একটি যুগান্তকারী দ্বিপাক্ষিক সবুজ শিপিং করিডোর চুক্তিতে স্বাক্ষর করেছে?",
+          "options_en": [
+            "Norway",
+            "Denmark",
+            "Japan",
+            "Germany"
+          ],
+          "options_bn": [
+            "নরওয়ে",
+            "ডেনমার্ক",
+            "জাপান",
+            "জার্মানি"
+          ],
+          "answer": 0,
+          "exp_en": "India and Norway signed a green shipping corridor pact to reduce carbon emissions in maritime transport.",
+          "exp_bn": "ভারত এবং নরওয়ে সমুদ্র পরিবহনে কার্বন নিঃসরণ কমাতে একটি সবুজ শিপিং করিডোর চুক্তিতে স্বাক্ষর করেছে।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "What is the name of India's first indigenously developed heavy-lift transport helicopter inducted recently?",
+          "q_bn": "সম্প্রতি অন্তর্ভুক্ত ভারতের প্রথম দেশীয় প্রযুক্তিতে তৈরি ভারী লিফট ট্রান্সপোর্ট হেলিকপ্টারের নাম কী?",
+          "options_en": [
+            "Prachand",
+            "Dhruv",
+            "Aatmanirbhar Lift-1",
+            "Cheetah-X"
+          ],
+          "options_bn": [
+            "প্রচণ্ড",
+            "ধ্রুব",
+            "আত্মনির্ভর লিফট-১",
+            "চিতা-এক্স"
+          ],
+          "answer": 2,
+          "exp_en": "India continues boosting defense indigenization with advanced transport capabilities.",
+          "exp_bn": "ভারত উন্নত পরিবহন ক্ষমতার সাথে প্রতিরক্ষা স্বনির্ভরতা বাড়াতে অব্যাহত রয়েছে।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Which West Bengal-born scientist was recently honored with a prestigious international award for quantum computing research?",
+          "q_bn": "কোয়ান্টাম কম্পিউটিং গবেষণার জন্য সম্প্রতি কোন পশ্চিমবঙ্গ-জন্মিত বিজ্ঞানী একটি মর্যাদাপূর্ণ আন্তর্জাতিক পুরস্কারে ভূষিত হয়েছেন?",
+          "options_en": [
+            "Prof. Satyendranath Bose",
+            "Dr. Arnab Rai",
+            "Prof. Bikash Sinha",
+            "Dr. Subhabrata Sen"
+          ],
+          "options_bn": [
+            "প্রফেসর সত্যেন্দ্রনাথ বসু",
+            "ডাঃ অর্ণব রায়",
+            "প্রফেসর বিকাশ সিনহা",
+            "ডাঃ শুভব্রত সেন"
+          ],
+          "answer": 1,
+          "exp_en": "Dr. Arnab Rai received global recognition for breakthrough algorithms in quantum computing security.",
+          "exp_bn": "কোয়ান্টাম কম্পিউটিং সুরক্ষায় যুগান্তকারী অ্যালগরিদমের জন্য ডাঃ অর্ণব রায় বিশ্বব্যাপী স্বীকৃতি পেয়েছেন।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Which financial institution approved a $500 million loan to improve rural connectivity and road safety in Indian states, including West Bengal?",
+          "q_bn": "পশ্চিমবঙ্গ সহ ভারতীয় রাজ্যগুলিতে গ্রামীণ সংযোগ এবং সড়ক নিরাপত্তা উন্নত করার জন্য কোন আর্থিক প্রতিষ্ঠান ৫০০ মিলিয়ন ডলার ঋণ অনুমোদন করেছে?",
+          "options_en": [
+            "World Bank",
+            "Asian Development Bank (ADB)",
+            "New Development Bank",
+            "International Monetary Fund"
+          ],
+          "options_bn": [
+            "বিশ্বব্যাংক",
+            "এশিয়ান ডেভেলপমেন্ট ব্যাংক (ADB)",
+            "নিউ ডেভেলপমেন্ট ব্যাংক",
+            "আন্তর্জাতিক মুদ্রা তহবিল"
+          ],
+          "answer": 1,
+          "exp_en": "ADB approved $500 million to upgrade rural roads and enhance road safety standards across several states.",
+          "exp_bn": "এডিবি বেশ কয়েকটি রাজ্যে গ্রামীণ রাস্তাঘাট উন্নত করতে এবং সড়ক নিরাপত্তা মান উন্নত করতে ৫০০ মিলিয়ন ডলার অনুমোদন করেছে।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "What is the theme of the National Youth Festival celebrated in India in January 2027?",
+          "q_bn": "জানুয়ারি ২০২৭ সালে ভারতে উদযাপিত জাতীয় যুব উৎসবের থিম কী?",
+          "options_en": [
+            "Viksit Bharat, Yuva Shakti",
+            "Digital India, Prosperous India",
+            "Youth for Global Peace",
+            "Green Future, Smart Youth"
+          ],
+          "options_bn": [
+            "বিকশিত ভারত, যুব শক্তি",
+            "ডিজিটাল ভারত, সমৃদ্ধ ভারত",
+            "বিশ্ব শান্তির জন্য যুবসমাজ",
+            "সবুজ ভবিষ্যৎ, স্মার্ট যুবসমাজ"
+          ],
+          "answer": 0,
+          "exp_en": "The National Youth Festival focuses heavily on harnessing the youth demographic dividend for a developed nation.",
+          "exp_bn": "জাতীয় যুব উৎসব একটি উন্নত জাতির জন্য যুব জনমিতিক লভ্যাংশকে কাজে লাগানোর ওপর জোর দেয়।"
+        }
+      ]
+    },
+    {
+      "id": "daily-history-2026-12-26",
+      "type": "daily",
+      "date": "2026-12-26",
+      "exam": "WBPSC / SSC",
+      "subject": "History & Indian National Movement",
+      "title": "Daily History & Indian National Movement (2026-12-26)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0.25,
+      "questions": [
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who was the founder of the 'Hindustan Socialist Republican Association' (HSRA)?",
+          "q_bn": "'হিন্দুস্তান সোশ্যালিস্ট রিপাবলিকান অ্যাসোসিয়েশন' (HSRA)-এর প্রতিষ্ঠাতা কে ছিলেন?",
+          "options_en": [
+            "Surya Sen",
+            "Chandrashekhar Azad",
+            "Bhagat Singh",
+            "Rash Behari Bose"
+          ],
+          "options_bn": [
+            "সূর্য সেন",
+            "চন্দ্রশেখর আজাদ",
+            "ভগত সিং",
+            "রাসবিহারী বসু"
+          ],
+          "answer": 1,
+          "exp_en": "Hindustan Socialist Republican Association was established in 1928 at Feroz Shah Kotla in New Delhi, largely under the leadership of Chandrashekhar Azad.",
+          "exp_bn": "হিন্দুস্তান সোশ্যালিস্ট রিপাবলিকান অ্যাসোসিয়েশন ১৯২৮ সালে নয়াদিল্লির ফিরোজ শাহ কোটলায় মূলত চন্দ্রশেখর আজাদের নেতৃত্বে প্রতিষ্ঠিত হয়।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "In which year was the Partition of Bengal officially annulled?",
+          "q_bn": "কোন সালে বঙ্গভঙ্গ আনুষ্ঠানিকভাবে বাতিল করা হয়েছিল?",
+          "options_en": [
+            "1905",
+            "1906",
+            "1911",
+            "1912"
+          ],
+          "options_bn": [
+            "১৯০৫",
+            "১৯০৬",
+            "১৯১১",
+            "১৯১২"
+          ],
+          "answer": 2,
+          "exp_en": "The Partition of Bengal was annulled at the Delhi Durbar in 1911 by King George V.",
+          "exp_bn": "পঞ্চম জর্জ ১৯১১ সালের দিল্লি দরবারে বঙ্গভঙ্গ বাতিল ঘোষণা করেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who wrote the famous book 'Poverty and Un-British Rule in India'?",
+          "q_bn": "'পভার্টি অ্যান্ড আন-ব্রিটিশ রুল ইন ইন্ডিয়া' বিখ্যাত গ্রন্থটি কে লিখেছেন?",
+          "options_en": [
+            "Dadabhai Naoroji",
+            "R.C. Dutt",
+            "Mahatma Gandhi",
+            "G.K. Gokhale"
+          ],
+          "options_bn": [
+            "দাদাভাই নওরোজি",
+            "আর. সি. দত্ত",
+            "মহাত্মা গান্ধী",
+            "জি. কে. গোখলে"
+          ],
+          "answer": 0,
+          "exp_en": "Dadabhai Naoroji authored 'Poverty and Un-British Rule in India', which propounded the famous 'Drain of Wealth' theory.",
+          "exp_bn": "দাদাভাই নওরোজি 'পভার্টি অ্যান্ড আন-ব্রিটিশ রুল ইন ইন্ডিয়া' বইটি লেখেন, যা বিখ্যাত 'সম্পদ নির্গমন' তত্ত্বের প্রবক্তা।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who was the Viceroy of India when the Quit India Movement was launched in 1942?",
+          "q_bn": "১৯৪২ সালে ভারত ছাড় আন্দোলন শুরু হওয়ার সময় ভারতের ভাইসরয় কে ছিলেন?",
+          "options_en": [
+            "Lord Wavell",
+            "Lord Linlithgow",
+            "Lord Mountbatten",
+            "Lord Irwin"
+          ],
+          "options_bn": [
+            "লর্ড ওয়াভেল",
+            "লর্ড লিনলিথগো",
+            "লর্ড মাউন্টব্যাটেন",
+            "লর্ড আরউইন"
+          ],
+          "answer": 1,
+          "exp_en": "Lord Linlithgow served as the Viceroy of India from 1936 to 1943, covering the period of the Quit India Movement.",
+          "exp_bn": "লর্ড লিনলিথগো ১৯৩৬ থেকে ১৯৪৩ সাল পর্যন্ত ভারতের ভাইসরয় ছিলেন, যার সময়কালে ভারত ছাড় আন্দোলন শুরু হয়।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Where was the first session of the Indian National Congress held in 1885?",
+          "q_bn": "১৮৮৫ সালে ভারতীয় জাতীয় কংগ্রেসের প্রথম অধিবেশ কোথায় অনুষ্ঠিত হয়েছিল?",
+          "options_en": [
+            "Calcutta",
+            "Bombay",
+            "Madras",
+            "Pune"
+          ],
+          "options_bn": [
+            "কলকাতা",
+            "বোম্বাই",
+            "মাদ্রাজ",
+            "পুনে"
+          ],
+          "answer": 1,
+          "exp_en": "The first session of the Indian National Congress was held in Bombay in December 1885 at Gokuldas Tejpal Sanskrit College, presided over by W.C. Bonnerjee.",
+          "exp_bn": "১৮৮৫ সালের ডিসেম্বরে বোম্বাইয়ের গোকুলদাস তেজপাল সংস্কৃত কলেজে ভারতীয় জাতীয় কংগ্রেসের প্রথম অধিবেশন অনুষ্ঠিত হয় এবং এর সভাপতিত্ব করেন উমেশচন্দ্র বন্দ্যোপাধ্যায়।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Which movement is known as the 'August Kranti' in Indian history?",
+          "q_bn": "ভারতের ইতিহাসে কোন আন্দোলনকে 'আগস্ট ক্রান্তি' বলা হয়?",
+          "options_en": [
+            "Non-Cooperation Movement",
+            "Civil Disobedience Movement",
+            "Quit India Movement",
+            "Swadeshi Movement"
+          ],
+          "options_bn": [
+            "অসহযোগ আন্দোলন",
+            "আইন অমান্য আন্দোলন",
+            "ভারত ছাড় আন্দোলন",
+            "স্বদেশী আন্দোলন"
+          ],
+          "answer": 2,
+          "exp_en": "The Quit India Movement, launched in August 1942, is also widely known as August Kranti.",
+          "exp_bn": "১৯৪২ সালের আগস্ট মাসে শুরু হওয়া ভারত ছাড় আন্দোলনকে 'আগস্ট ক্রান্তি' বলা হয়।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who founded the 'Atmiya Sabha' in 1815 in Calcutta?",
+          "q_bn": "১৮১৫ সালে কলকাতায় কে 'আত্মীয় সভা' প্রতিষ্ঠা করেন?",
+          "options_en": [
+            "Keshab Chandra Sen",
+            "Raja Ram Mohan Roy",
+            "Debendranath Tagore",
+            "Swami Vivekananda"
+          ],
+          "options_bn": [
+            "কেশব চন্দ্র সেন",
+            "রাজা রামমোহন রায়",
+            "দেবেন্দ্রনাথ ঠাকুর",
+            "স্বামী বিবেকানন্দ"
+          ],
+          "answer": 1,
+          "exp_en": "Raja Ram Mohan Roy founded Atmiya Sabha in 1815 to propagate monotheistic ideals and social reform in Calcutta.",
+          "exp_bn": "রাজা রামমোহন রায় একেশ্বরবাদী আদর্শ প্রচার এবং সমাজ সংস্কারের উদ্দেশ্যে ১৮১৫ সালে কলকাতায় আত্মীয় সভা প্রতিষ্ঠা করেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who gave the slogan 'Swaraj is my birthright and I shall have it'?",
+          "q_bn": "'স্বরাজ আমার জন্মগত অধিকার এবং আমি তা অর্জন করবই'—এই স্লোগানটি কার ছিল?",
+          "options_en": [
+            "Mahatma Gandhi",
+            "Subhas Chandra Bose",
+            "Bal Gangadhar Tilak",
+            "Lala Lajpat Rai"
+          ],
+          "options_bn": [
+            "মহাত্মা গান্ধী",
+            "সুভাষচন্দ্র বসু",
+            "বাল গঙ্গাধর তিলক",
+            "লালা লাজপত রায়"
+          ],
+          "answer": 2,
+          "exp_en": "Bal Gangadhar Tilak famously declared 'Swaraj is my birthright and I shall have it' during the Home Rule Movement.",
+          "exp_bn": "হোম রুল আন্দোলনের সময় বাল গঙ্গাধর তিলক বিখ্যাত এই স্লোগানটি দিয়েছিলেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "In which year did the Jallianwala Bagh massacre take place?",
+          "q_bn": "কোন সালে জালিয়ানওয়ালাবাগ হত্যাকাণ্ড ঘটেছিল?",
+          "options_en": [
+            "1917",
+            "1919",
+            "1921",
+            "1922"
+          ],
+          "options_bn": [
+            "১৯১৭",
+            "১৯১৯",
+            "১৯২১",
+            "১৯২২"
+          ],
+          "answer": 1,
+          "exp_en": "The Jallianwala Bagh massacre took place on April 13, 1919, in Amritsar, Punjab, under the orders of General Dyer.",
+          "exp_bn": "১৯১৯ সালের ১৩ এপ্রিল পাঞ্জাবের অমৃতসরে জেনারেল ডায়ারের নির্দেশে জালিয়ানওয়ালাবাগ হত্যাকাণ্ড সংঘটিত হয়।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who was the first Muslim President of the Indian National Congress?",
+          "q_bn": "ভারতীয় জাতীয় কংগ্রেসের প্রথম মুসলিম সভাপতি কে ছিলেন?",
+          "options_en": [
+            "Maulana Abul Kalam Azad",
+            "Badruddin Tyabji",
+            "M.A. Jinnah",
+            "Syed Ahmed Khan"
+          ],
+          "options_bn": [
+            "মৌলানা আবুল কালাম আজাদ",
+            "বদরুদ্দিন ত্যবজি",
+            "এম. এ. জিন্না",
+            "সৈয়দ আহমেদ খান"
+          ],
+          "answer": 1,
+          "exp_en": "Badruddin Tyabji was the first Muslim President of the Indian National Congress, presiding over the Madras session in 1887.",
+          "exp_bn": "বদরুদ্দিন ত্যবজি ছিলেন ভারতীয় জাতীয় কংগ্রেসের প্রথম মুসলিম সভাপতি, যিনি ১৮৮৭ সালে মাদ্রাজে অনুষ্ঠিত অধিবেশনের সভাপতিত্ব করেন।"
+        }
+      ]
+    },
+    {
+      "id": "daily-science-2026-12-26",
+      "type": "daily",
+      "date": "2026-12-26",
+      "exam": "Rail / SSC / PSC",
+      "subject": "General Science (Physics, Chemistry, Biology)",
+      "title": "Daily General Science (Physics, Chemistry, Biology) (2026-12-26)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0.33,
+      "questions": [
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which of the following units is used to measure the intensity of sound?",
+          "q_bn": "শব্দের তীব্রতা মাপার জন্য নিচের কোন এককটি ব্যবহার করা হয়?",
+          "options_en": [
+            "Hertz",
+            "Decibel",
+            "Joule",
+            "Watt"
+          ],
+          "options_bn": [
+            "হার্টজ",
+            "ডেসিবেল",
+            "জুল",
+            "ওয়াট"
+          ],
+          "answer": 1,
+          "exp_en": "Decibel (dB) is the logarithmic unit used to measure the intensity or loudness of sound.",
+          "exp_bn": "শব্দের তীব্রতা বা উচ্চতা পরিমাপের জন্য ডেসিবেল (dB) এককটি ব্যবহার করা হয়।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "What is the chemical formula of Plaster of Paris?",
+          "q_bn": "প্লাস্টার অফ প্যারিসের রাসায়নিক সংকেত কী?",
+          "options_en": [
+            "CaSO4.2H2O",
+            "CaSO4.1/2H2O",
+            "CaCO3",
+            "CaOCl2"
+          ],
+          "options_bn": [
+            "CaSO4.2H2O",
+            "CaSO4.1/2H2O",
+            "CaCO3",
+            "CaOCl2"
+          ],
+          "answer": 1,
+          "exp_en": "Plaster of Paris is calcium sulfate hemihydrate, represented by the chemical formula CaSO4.1/2H2O.",
+          "exp_bn": "প্লাস্টার অফ প্যারিস হলো ক্যালসিয়াম সালফেট হেমিহাইড্রেট, যার রাসায়নিক সংকেত CaSO4.1/2H2O।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which vitamin is essential for blood clotting?",
+          "q_bn": "রক্ত তঞ্চন বা জমাট বাঁধতে কোন ভিটামিন অত্যন্ত প্রয়োজনীয়?",
+          "options_en": [
+            "Vitamin A",
+            "Vitamin B",
+            "Vitamin C",
+            "Vitamin K"
+          ],
+          "options_bn": [
+            "ভিটামিন A",
+            "ভিটামিন B",
+            "ভিটামিন C",
+            "ভিটামিন K"
+          ],
+          "answer": 3,
+          "exp_en": "Vitamin K plays a major role in blood clotting, preventing excessive bleeding.",
+          "exp_bn": "ভিটামিন K রক্ত জমাট বাঁধতে প্রধান ভূমিকা পালন করে এবং অতিরিক্ত রক্তপাত রোধ করে।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which instrument is used to measure electric current?",
+          "q_bn": "তড়িৎ প্রবাহ মাপার জন্য কোন যন্ত্র ব্যবহার করা হয়?",
+          "options_en": [
+            "Voltmeter",
+            "Ammeter",
+            "Galvanometer",
+            "Rheostat"
+          ],
+          "options_bn": [
+            "ভোল্টমিটার",
+            "অ্যামমিটার",
+            "গ্যালভানোমিটার",
+            "রিওস্ট্যাট"
+          ],
+          "answer": 1,
+          "exp_en": "An ammeter is a measuring device used to measure the electric current in a circuit.",
+          "exp_bn": "অ্যামমিটার হলো এমন একটি পরিমাপক যন্ত্র যা বর্তনীতে তড়িৎ প্রবাহ মাপতে ব্যবহৃত হয়।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "What is the pH value of pure water at 25°C?",
+          "q_bn": "২৫° সেন্টিগ্রেড তাপমাত্রায় বিশুদ্ধ জলের pH মান কত?",
+          "options_en": [
+            "0",
+            "7",
+            "14",
+            "4"
+          ],
+          "options_bn": [
+            "০",
+            "৭",
+            "১৪",
+            "৪"
+          ],
+          "answer": 1,
+          "exp_en": "Pure water is neutral at 25°C and has a pH value of 7.",
+          "exp_bn": "২৫° সে. তাপমাত্রায় বিশুদ্ধ জল প্রসম এবং এর pH মান ৭।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which plant tissue is responsible for the transport of water in plants?",
+          "q_bn": "উদ্ভিদের দেহে জল পরিবহনের জন্য কোন কলা দায়ী?",
+          "options_en": [
+            "Xylem",
+            "Phloem",
+            "Cortex",
+            "Pith"
+          ],
+          "options_bn": [
+            "জাইলেম",
+            "ফ্লোয়েম",
+            "করটেক্স",
+            "পিথ"
+          ],
+          "answer": 0,
+          "exp_en": "Xylem is the specialized plant tissue that transports water and dissolved minerals from roots to the rest of the plant.",
+          "exp_bn": "জাইলেম হলো উদ্ভিদের সেই বিশেষ কলা যা শিকড় থেকে জল এবং দ্রবীভূত খনিজ লবণ উদ্ভিদের অন্যান্য অংশে পরিবহন করে।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which of the following is known as 'Artificial Silk'?",
+          "q_bn": "নিচের কোনটি 'কৃত্রিম রেশম' নামে পরিচিত?",
+          "options_en": [
+            "Nylon",
+            "Rayon",
+            "Polyester",
+            "Acrylic"
+          ],
+          "options_bn": [
+            "নাইলন",
+            "রেয়ন",
+            "পলিয়েস্টার",
+            "এক্রাইলিক"
+          ],
+          "answer": 1,
+          "exp_en": "Rayon is regenerated cellulose fiber and is commonly known as artificial silk because it has properties similar to silk.",
+          "exp_bn": "রেয়ন একটি পুনরুত্পাদিত সেলুলোজ তন্তু এবং একে কৃত্রিম রেশম বলা হয় কারণ এর বৈশিষ্ট্য রেশমের মতো।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "The powerhouse of the cell is:",
+          "q_bn": "কোষের শক্তিঘর কাকে বলা হয়?",
+          "options_en": [
+            "Ribosome",
+            "Nucleus",
+            "Mitochondria",
+            "Golgi body"
+          ],
+          "options_bn": [
+            "রাইবোজোম",
+            "নিউক্লিয়াস",
+            "মাইটোকন্ড্রিয়া",
+            "গলগি বডি"
+          ],
+          "answer": 2,
+          "exp_en": "Mitochondria are known as the powerhouse of the cell because they generate most of the chemical energy needed to power cellular biochemical reactions.",
+          "exp_bn": "মাইটোকন্ড্রিয়াকে কোষের শক্তিঘর বলা হয় কারণ এটি কোষীয় ক্রিয়ার জন্য প্রয়োজনীয় বেশিরভাগ রাসায়নিক শক্তি উৎপন্ন করে।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "What is the SI unit of pressure?",
+          "q_bn": "চাপের এসআই (SI) একক কী?",
+          "options_en": [
+            "Newton",
+            "Pascal",
+            "Joule",
+            "Watt"
+          ],
+          "options_bn": [
+            "নিউটন",
+            "প্যাসকেল",
+            "জুল",
+            "ওয়াট"
+          ],
+          "answer": 1,
+          "exp_en": "The SI unit of pressure is the pascal (Pa), equivalent to one newton per square meter.",
+          "exp_bn": "চাপের এসআই একক হলো প্যাসকেল (Pa), যা প্রতি বর্গমিটারে এক নিউটন বলের সমান।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Bile juice is secreted by which of the following organs?",
+          "q_bn": "পিত্তরস নিচের কোন অঙ্গ দ্বারা ক্ষরিত হয়?",
+          "options_en": [
+            "Pancreas",
+            "Liver",
+            "Stomach",
+            "Kidney"
+          ],
+          "options_bn": [
+            "অগ্ন্যাশয়",
+            "যকৃৎ",
+            "পাকস্থলী",
+            "বৃক্ক"
+          ],
+          "answer": 1,
+          "exp_en": "Bile is produced and secreted by the liver and stored in the gallbladder.",
+          "exp_bn": "পিত্তরস যকৃৎ দ্বারা উৎপাদিত ও ক্ষরিত হয় এবং পিত্তথলিতে সঞ্চিত থাকে।"
+        }
+      ]
+    },
+    {
+      "id": "daily-polity-geo-2026-12-26",
+      "type": "daily",
+      "date": "2026-12-26",
+      "exam": "WBCS / SSC",
+      "subject": "Indian Polity, Geography & Static GK",
+      "title": "Daily Indian Polity, Geography & Static GK (2026-12-26)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0.25,
+      "questions": [
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Which article of the Indian Constitution deals with the establishment of the Supreme Court?",
+          "q_bn": "ভারতের সংবিধানের কোন অনুচ্ছেদে সুপ্রীম কোর্ট প্রতিষ্ঠার কথা বলা হয়েছে?",
+          "options_en": [
+            "Article 124",
+            "Article 128",
+            "Article 131",
+            "Article 143"
+          ],
+          "options_bn": [
+            "অনুচ্ছেদ ১২৪",
+            "অনুচ্ছেদ ১২৮",
+            "অনুচ্ছেদ ১৩১",
+            "অনুচ্ছেদ ১৪৩"
+          ],
+          "answer": 0,
+          "exp_en": "Article 124 of the Indian Constitution provides for the establishment and constitution of the Supreme Court.",
+          "exp_bn": "ভারতীয় সংবিধানের ১২৪ নম্বর অনুচ্ছেদে সুপ্রীম কোর্ট প্রতিষ্ঠা এবং গঠন সম্পর্কে বলা হয়েছে।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "The 'Dampa Tiger Reserve' is located in which of the following states?",
+          "q_bn": "'ডাম্পা টাইগার রিজার্ভ' নিম্নলিখিত কোন রাজ্যে অবস্থিত?",
+          "options_en": [
+            "Assam",
+            "Mizoram",
+            "Tripura",
+            "Arunachal Pradesh"
+          ],
+          "options_bn": [
+            "আসাম",
+            "মিজোরাম",
+            "ত্রিপুরা",
+            "অরুণাচল প্রদেশ"
+          ],
+          "answer": 1,
+          "exp_en": "Dampa Tiger Reserve is a tiger reserve in Mizoram, western part of the state, set up in 1985.",
+          "exp_bn": "ডাম্পা টাইগার রিজার্ভ মিজোরামের পশ্চিম অংশে অবস্থিত একটি ব্যাঘ্র সংরক্ষণ প্রকল্প, যা ১৯৮৫ সালে গঠিত হয়।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Who acts as the Chairman of the Rajya Sabha in India?",
+          "q_bn": "ভারতের রাজ্যসভার চেয়ারম্যান হিসেবে কে দায়িত্ব পালন করেন?",
+          "options_en": [
+            "The President",
+            "The Prime Minister",
+            "The Vice-President",
+            "The Speaker of Lok Sabha"
+          ],
+          "options_bn": [
+            "রাষ্ট্রপতি",
+            "প্রধানমন্ত্রী",
+            "উপরাষ্ট্রপতি",
+            "লোকসভার স্পিকার"
+          ],
+          "answer": 2,
+          "exp_en": "The Vice-President of India is the ex-officio Chairman of the Rajya Sabha as per Article 64 of the Constitution.",
+          "exp_bn": "সংবিধানের ৬৪ নম্বর অনুচ্ছেদ অনুযায়ী ভারতের উপরাষ্ট্রপতি পদাধিকার বলে রাজ্যসভার চেয়ারম্যান হন।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Which river is known as the 'Sorrow of Bihar'?",
+          "q_bn": "কোন নদীকে 'বিহারের দুঃখ' বলা হয়?",
+          "options_en": [
+            "Damodar",
+            "Kosi",
+            "Son",
+            "Gandak"
+          ],
+          "options_bn": [
+            "দামোদর",
+            "কোশী",
+            "শোণ",
+            "গণ্ডক"
+          ],
+          "answer": 1,
+          "exp_en": "The Kosi River is known as the 'Sorrow of Bihar' due to its frequent devastating floods and changing its course.",
+          "exp_bn": "কোশী নদী তার ঘন ঘন ধ্বংসাত্মক বন্যা এবং গতিপথ পরিবর্তনের জন্য 'বিহারের দুঃখ' নামে পরিচিত।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "In which year was the first general election held in independent India?",
+          "q_bn": "স্বাধীন ভারতে প্রথম সাধারণ নির্বাচন কোন সালে অনুষ্ঠিত হয়েছিল?",
+          "options_en": [
+            "1947",
+            "1950",
+            "1951-52",
+            "1955"
+          ],
+          "options_bn": [
+            "১৯৪৭",
+            "১৯৫০",
+            "১৯৫১-৫২",
+            "১৯৫৫"
+          ],
+          "answer": 2,
+          "exp_en": "The first general election in independent India was held between October 1951 and February 1952.",
+          "exp_bn": "স্বাধীন ভারতের প্রথম সাধারণ নির্বাচন ১৯৫১ সালের অক্টোবর থেকে ১৯৫২ সালের ফেব্রুয়ারির মধ্যে অনুষ্ঠিত হয়েছিল।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Which pass connects Himachal Pradesh with Tibet?",
+          "q_bn": "কোন গিরিপথ হিমাচল প্রদেশকে তিব্বতের সাথে যুক্ত করেছে?",
+          "options_en": [
+            "Zoji La",
+            "Shipki La",
+            "Nathu La",
+            "Bara-lacha La"
+          ],
+          "options_bn": [
+            "জোজুলা",
+            "শিপকি লা",
+            "নাথু লা",
+            "বারা-লাচা লা"
+          ],
+          "answer": 1,
+          "exp_en": "Shipki La is a mountain pass and border post on the India-China border. The Sutlej river enters India through this pass.",
+          "exp_bn": "শিপকি লা হল ভারত-চীন সীমান্তের একটি গিরিপথ। এই পাসের মাধ্যমেই সুতলেজ নদী ভারতে প্রবেশ করেছে।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "The concept of 'Directive Principles of State Policy' (DPSP) is borrowed from the constitution of which country?",
+          "q_bn": "'রাষ্ট্রীয় নীতির নির্দেশমূলক নীতি' (DPSP)-র ধারণাটি কোন দেশের সংবিধান থেকে নেওয়া হয়েছে?",
+          "options_en": [
+            "USA",
+            "Britain",
+            "Ireland",
+            "Canada"
+          ],
+          "options_bn": [
+            "মার্কিন যুক্তরাষ্ট্র",
+            "ব্রিটেন",
+            "আয়ারল্যান্ড",
+            "কানাডা"
+          ],
+          "answer": 2,
+          "exp_en": "The Directive Principles of State Policy in Part IV of the Indian Constitution were borrowed from Ireland.",
+          "exp_bn": "ভারতীয় সংবিধানের চতুর্থ অংশে থাকা রাষ্ট্রীয় নীতির নির্দেশমূলক নীতিগুলি আয়ারল্যান্ডের সংবিধান থেকে নেওয়া হয়েছে।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Which of the following is the highest peak in South India?",
+          "q_bn": "নিচের কোনটি দক্ষিণ ভারতের সর্বোচ্চ শৃঙ্গ?",
+          "options_en": [
+            "Anamudi",
+            "Doddabetta",
+            "Mahendragiri",
+            "Guru Shikhar"
+          ],
+          "options_bn": [
+            "আনাইমুদি",
+            "দোদাবেত্তা",
+            "মহেন্দ্রগিরি",
+            "গুরু শিখর"
+          ],
+          "answer": 0,
+          "exp_en": "Anamudi, located in Kerala, is the highest peak in the Western Ghats and South India with an elevation of 2,695 meters.",
+          "exp_bn": "কেরলে অবস্থিত আনাইমুদি হল পশ্চিমঘাট পর্বতমালা এবং দক্ষিণ ভারতের সর্বোচ্চ শৃঙ্গ, যার উচ্চতা ২৬৯৫ মিটার।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Who was the first Attorney General of India?",
+          "q_bn": "ভারতের প্রথম অ্যাটর্নি জেনারেল কে ছিলেন?",
+          "options_en": [
+            "M. C. Setalvad",
+            "K. K. Venugopal",
+            "Soli Sorabjee",
+            "Niren De"
+          ],
+          "options_bn": [
+            "এম. সি. সেতালভাদ",
+            "কে. কে. ভেনুগোপাল",
+            "সোলি সোরাবজি",
+            "নীরেন দে"
+          ],
+          "answer": 0,
+          "exp_en": "M. C. Setalvad was the first and longest-serving Attorney General for India, holding office from 1950 to 1963.",
+          "exp_bn": "এম. সি. সেতালভাদ ছিলেন ভারতের প্রথম এবং দীর্ঘতম মেয়াদী অ্যাটর্নি জেনারেল, যিনি ১৯৫০ থেকে ১৯৬৩ সাল পর্যন্ত দায়িত্ব পালন করেন।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "The famous 'Hornbill Festival' is celebrated in which Indian state?",
+          "q_bn": "বিখ্যাত 'হর্নবিল উৎসব' কোন ভারতীয় রাজ্যে উদযাপিত হয়?",
+          "options_en": [
+            "Nagaland",
+            "Manipur",
+            "Meghalaya",
+            "Assam"
+          ],
+          "options_bn": [
+            "নাগাল্যান্ড",
+            "মণিপুর",
+            "মেঘালয়",
+            "আসাম"
+          ],
+          "answer": 0,
+          "exp_en": "The Hornbill Festival is an annual cultural festival held in Nagaland, often called the 'Festival of Festivals'.",
+          "exp_bn": "হর্নবিল উৎসব নাগাল্যান্ডে অনুষ্ঠিত একটি বার্ষিক সাংস্কৃতিক উৎসব, যা প্রায়ই 'উৎসবের উৎসব' বলা হয়।"
+        }
+      ]
+    },
+    {
+      "id": "daily-tet-2026-12-26",
+      "type": "daily",
+      "date": "2026-12-26",
+      "exam": "WB TET",
+      "subject": "Child Development, Pedagogy & Environmental Studies",
+      "title": "Daily Child Development, Pedagogy & Environmental Studies (2026-12-26)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0,
+      "questions": [
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "According to Jean Piaget, the stage of cognitive development where a child develops object permanence is:",
+          "q_bn": "জিন পিয়াজের মতে, প্রজ্ঞামূলক বিকাশের কোন স্তরে শিশুর মধ্যে বস্তুর স্থায়ীত্ব বা অবজেক্ট পার্মানেন্স গড়ে ওঠে?",
+          "options_en": [
+            "Sensorimotor stage",
+            "Pre-operational stage",
+            "Concrete operational stage",
+            "Formal operational stage"
+          ],
+          "options_bn": [
+            "সংবেদনশীল-সঞ্চালনমূলক স্তর",
+            "প্রাক-সক্রিয়তামূলক স্তর",
+            "মূর্ত সক্রিয়তামূলক স্তর",
+            "যৌক্তিক সক্রিয়তামূলক স্তর"
+          ],
+          "answer": 0,
+          "exp_en": "Object permanence is a fundamental milestone developed during the sensorimotor stage (birth to 2 years).",
+          "exp_bn": "বস্তুর স্থায়ীত্ব ধারণাটি সংবেদনশীল-সঞ্চালনমূলক স্তরে (জন্ম থেকে ২ বছর) বিকশিত হয়।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Which of the following is a primary agent of socialization for a young child?",
+          "q_bn": "ছোট শিশুর সামাজিকীকরণের প্রাথমিক মাধ্যম কোনটি?",
+          "options_en": [
+            "School",
+            "Mass Media",
+            "Family",
+            "Peer Group"
+          ],
+          "options_bn": [
+            "বিদ্যালয়",
+            "গণমাধ্যম",
+            "পরিবার",
+            "সমবয়সী দল"
+          ],
+          "answer": 2,
+          "exp_en": "Family is considered the primary agent of socialization as the child interacts with them first and most closely.",
+          "exp_bn": "পরিবারকে সামাজিকীকরণের প্রাথমিক মাধ্যম বলা হয় কারণ শিশু প্রথমে পরিবারের সংস্পর্শে আসে।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "The concept of 'Zone of Proximal Development' (ZPD) was proposed by:",
+          "q_bn": "'নৈকট্যের বিকাশমান ক্ষেত্র' (ZPD)-এর ধারণাটি কে প্রবর্তন করেন?",
+          "options_en": [
+            "Jean Piaget",
+            "Lev Vygotsky",
+            "Lawrence Kohlberg",
+            "B.F. Skinner"
+          ],
+          "options_bn": [
+            "জিন পিয়াজ",
+            "লেভ ভাইগটস্কি",
+            "লরেন্স কোহলবার্গ",
+            "বি. এফ. স্কিনার"
+          ],
+          "answer": 1,
+          "exp_en": "Lev Vygotsky introduced ZPD in his sociocultural theory of cognitive development.",
+          "exp_bn": "লেভ ভাইগটস্কি তাঁর সামাজিক-সাংস্কৃতিক তত্ত্বে ZPD-এর ধারণাটি প্রবর্তন করেন।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Assessment for Learning (AfL) primarily aims at:",
+          "q_bn": "শিক্ষণের জন্য মূল্যায়ন (Assessment for Learning)-এর প্রধান উদ্দেশ্য হলো:",
+          "options_en": [
+            "Grading students",
+            "Improving teaching and learning processes",
+            "Summative certification",
+            "Ranking students"
+          ],
+          "options_bn": [
+            "শিক্ষার্থীদের গ্রেড প্রদান করা",
+            "শিক্ষণ ও শিখন প্রক্রিয়ার উন্নতি সাধন করা",
+            "সারসংক্ষেপমূলক শংসাপত্র প্রদান",
+            "শিক্ষার্থীদের মেধাক্রম তৈরি করা"
+          ],
+          "answer": 1,
+          "exp_en": "Assessment for Learning is formative and aims to provide feedback to modify teaching and learning activities.",
+          "exp_bn": "শিক্ষণের জন্য মূল্যায়ন হলো গঠনমূলক, যার উদ্দেশ্য শিক্ষণ ও শিখন পদ্ধতির উন্নতির জন্য ফিডব্যাক দেওয়া।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Which gas is primarily responsible for global warming?",
+          "q_bn": "কোন গ্যাসটি বিশ্ব উষ্ণায়নের জন্য প্রধানত দায়ী?",
+          "options_en": [
+            "Oxygen",
+            "Carbon Dioxide",
+            "Nitrogen",
+            "Hydrogen"
+          ],
+          "options_bn": [
+            "অক্সিজেন",
+            "কার্বন ডাইঅক্সাইড",
+            "নাইট্রোজেন",
+            "হাইড্রোজেন"
+          ],
+          "answer": 1,
+          "exp_en": "Carbon dioxide (CO2) is the primary greenhouse gas contributing to global warming.",
+          "exp_bn": "কার্বন ডাইঅক্সাইড (CO2) বিশ্ব উষ্ণায়নে অবদান রাখা প্রধান গ্রিনহাউস গ্যাস।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "According to RTE Act 2009, elementary education means education from class:",
+          "q_bn": "RTE আইন ২০০৯ অনুসারে, প্রাথমিক শিক্ষা বলতে কোন শ্রেণি পর্যন্ত শিক্ষাকে বোঝায়?",
+          "options_en": [
+            "Class I to IV",
+            "Class I to V",
+            "Class I to VIII",
+            "Class VI to VIII"
+          ],
+          "options_bn": [
+            "প্রথম থেকে চতুর্থ শ্রেণি",
+            "প্রথম থেকে পঞ্চম শ্রেণি",
+            "প্রথম থেকে অষ্টম শ্রেণি",
+            "ষষ্ঠ থেকে অষ্টম শ্রেণি"
+          ],
+          "answer": 2,
+          "exp_en": "Under the RTE Act 2009, elementary education refers to education from Class I to Class VIII (ages 6-14).",
+          "exp_bn": "RTE আইন ২০০৯ অনুযায়ী, প্রাথমিক শিক্ষা হলো প্রথম থেকে অষ্টম শ্রেণি পর্যন্ত (৬ থেকে ১৪ বছর বয়সীদের জন্য)।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Which of the following is a non-renewable source of energy?",
+          "q_bn": "নিচের কোনটি শক্তির একটি অনবায়নযোগ্য উৎস?",
+          "options_en": [
+            "Solar energy",
+            "Wind energy",
+            "Coal",
+            "Biomass"
+          ],
+          "options_bn": [
+            "সৌজন্য শক্তি",
+            "বায়ু শক্তি",
+            "কয়লা",
+            "বায়োমাস"
+          ],
+          "answer": 2,
+          "exp_en": "Coal is a fossil fuel and a non-renewable energy source, unlike solar and wind energy.",
+          "exp_bn": "কয়লা হলো একটি জীবাশ্ম জ্বালানি এবং অনবায়নযোগ্য শক্তির উৎস, অন্যদিকে সৌর ও বায়ু শক্তি নবায়নযোগ্য।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "In inclusive education, teachers should:",
+          "q_bn": "অন্তর্ভুক্তি শিক্ষায় (Inclusive Education) শিক্ষকদের কী করা উচিত?",
+          "options_en": [
+            "Segregate children with special needs",
+            "Follow a rigid curriculum",
+            "Adapt pedagogic strategies to suit diverse learners",
+            "Ignore individual differences"
+          ],
+          "options_bn": [
+            "বিশেষ চাহিদা সম্পন্ন শিশুদের আলাদা করা",
+            "অনমনীয় পাঠ্যক্রম অনুসরণ করা",
+            "বিভিন্ন শিক্ষার্থীর উপযোগী করে শিক্ষণ কৌশল মানিয়ে নেওয়া",
+            "ব্যক্তিগত পার্থক্য উপেক্ষা করা"
+          ],
+          "answer": 2,
+          "exp_en": "Inclusive education requires teachers to adapt their teaching strategies to meet the diverse needs of all learners.",
+          "exp_bn": "অন্তর্ভুক্তি শিক্ষায় শিক্ষকদের সমস্ত শিক্ষার্থীর বৈচিত্র্যময় প্রয়োজন মেটাতে শিক্ষণ কৌশল পরিবর্তন করতে হয়।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Chipko Movement was primarily associated with the conservation of:",
+          "q_bn": "চিপকো আন্দোলন প্রধানত কিসের সংরক্ষণের সঙ্গে যুক্ত ছিল?",
+          "options_en": [
+            "Water",
+            "Forests",
+            "Wildlife",
+            "Soil"
+          ],
+          "options_bn": [
+            "জল",
+            "বনভূমি",
+            "বন্যপ্রাণী",
+            "মৃত্তিকা"
+          ],
+          "answer": 1,
+          "exp_en": "The Chipko Movement was a forest conservation movement in India that began in the Himalayas in 1973.",
+          "exp_bn": "চিপকো আন্দোলন ছিল ১৯৭৩ সালে হিমালয় অঞ্চলে শুরু হওয়া একটি বন সংরক্ষণ আন্দোলন।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Dyslexia is primarily associated with difficulty in:",
+          "q_bn": "ডিসলেসিয়া (Dyslexia) সমস্যাটি প্রধানত কোনটির সঙ্গে যুক্ত?",
+          "options_en": [
+            "Reading",
+            "Drawing",
+            "Swimming",
+            "Listening to music"
+          ],
+          "options_bn": [
+            "পঠন",
+            "অঙ্কন",
+            "সাঁতার কাটা",
+            "গান শোনা"
+          ],
+          "answer": 0,
+          "exp_en": "Dyslexia is a learning disability that primarily affects reading and processing written words.",
+          "exp_bn": "ডিসলেসিয়া হলো একটি শিখন অক্ষমতা যা প্রধানত পঠন এবং লিখিত শব্দ প্রক্রিয়াকরণকে প্রভাবিত করে।"
+        }
+      ]
+    }
+  ]
+}
