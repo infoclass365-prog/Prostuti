@@ -1,0 +1,1071 @@
+{
+  "date": "2026-12-27",
+  "updated_at": "2026-12-27",
+  "sets": [
+    {
+      "id": "daily-ca-2026-12-27",
+      "type": "daily",
+      "date": "2026-12-27",
+      "exam": "Current Affairs",
+      "subject": "Daily Current Affairs (India, World & West Bengal)",
+      "title": "Daily Current Affairs (2026-12-27)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0.25,
+      "questions": [
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Which Indian state recently launched the 'Green Bengal Mission' phase-II to accelerate afforestation in rural areas?",
+          "q_bn": "গ্রামীণ এলাকায় বনায়ন ত্বরান্বিত করতে সম্প্রতি কোন ভারতীয় রাজ্য 'গ্রিন বেঙ্গল মিশন' দ্বিতীয় পর্যায় চালু করেছে?",
+          "options_en": [
+            "Odisha",
+            "West Bengal",
+            "Assam",
+            "Jharkhand"
+          ],
+          "options_bn": [
+            "ওড়িশা",
+            "পশ্চিমবঙ্গ",
+            "আসাম",
+            "ঝাড়খণ্ড"
+          ],
+          "answer": 1,
+          "exp_en": "The Government of West Bengal has launched the second phase of the Green Bengal Mission to further boost tree cover and environmental sustainability across rural districts.",
+          "exp_bn": "গ্রামীণ জেলাগুলিতে গাছের আচ্ছাদন এবং পরিবেশগত স্থায়িত্ব আরও বাড়ানোর জন্য পশ্চিমবঙ্গ সরকার গ্রিন বেঙ্গল মিশনের দ্বিতীয় পর্যায় চালু করেছে।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Who has been appointed as the new Director-General of the Council of Scientific and Industrial Research (CSIR)?",
+          "q_bn": "কাউন্সিল অফ সায়েন্টিফিক অ্যান্ড ইন্ডাস্ট্রিয়াল রিসার্চ (CSIR)-এর নতুন মহাপরিচালক হিসেবে কে নিযুক্ত হয়েছেন?",
+          "options_en": [
+            "Dr. Nallathamby Kalaiselvi",
+            "Dr. Rajesh K. Jain",
+            "Dr. Samir V. Kamat",
+            "Dr. Ajit Kumar Mohanty"
+          ],
+          "options_bn": [
+            "ডঃ নাল্লাথাম্বী কালাইসেলভি",
+            "ডঃ রাজেশ কে. জৈন",
+            "ডঃ সমীর ভি. কামাত",
+            "ডঃ অজিত কুমার মোহান্তি"
+          ],
+          "answer": 0,
+          "exp_en": "Dr. Nallathamby Kalaiselvi continues her leadership role as a prominent figure, steering CSIR towards advanced technological research and industrial collaboration.",
+          "exp_bn": "ডঃ নাল্লাথাম্বী কালাইসেলভি উন্নত প্রযুক্তিগত গবেষণা এবং শিল্প সহযোগিতার দিকে CSIR-কে চালিত করে তার গুরুত্বপূর্ণ নেতৃত্ব ভূমিকা পালন করে চলেছেন।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "The 2026 UN Climate Change Conference (COP31) is scheduled to be hosted by which region?",
+          "q_bn": "২০২৬ সালের ইউএন জলবায়ু পরিবর্তন সম্মেলন (COP31) কোন অঞ্চল দ্বারা আয়োজিত হওয়ার কথা রয়েছে?",
+          "options_en": [
+            "Latin America",
+            "Pacific / Australia",
+            "European Union",
+            "Central Asia"
+          ],
+          "options_bn": [
+            "ল্যাটিন আমেরিকা",
+            "প্রশান্ত মহাসাগরীয় অঞ্চল / অস্ট্রেলিয়া",
+            "ইউরোপীয় ইউনিয়ন",
+            "মধ্য এশিয়া"
+          ],
+          "answer": 1,
+          "exp_en": "Australia, in partnership with Pacific Island nations, is slated to host the COP31 climate summit focusing heavily on regional climate vulnerabilities.",
+          "exp_bn": "অস্ট্রেলিয়া, প্রশান্ত মহাসাগরীয় দ্বীপ দেশগুলির অংশীদারিত্বে, আঞ্চলিক জলবায়ু দুর্বলতাগুলির উপর বিশেষ জোর দিয়ে COP31 জলবায়ু শীর্ষ সম্মেলন আয়োজন করতে চলেছে।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Which Indian institution developed the 'Bharat 6G' testbed to lead next-generation telecom innovation?",
+          "q_bn": "পরবর্তী প্রজন্মের টেলিকম উদ্ভাবনে নেতৃত্ব দিতে কোন ভারতীয় প্রতিষ্ঠান 'ভারত সিক্সজি' টেস্টবেড তৈরি করেছে?",
+          "options_en": [
+            "IIT Madras",
+            "IIT Bombay",
+            "IISc Bangalore",
+            "IIT Delhi"
+          ],
+          "options_bn": [
+            "আইআইটি মাদ্রাজ",
+            "আইআইটি বোম্বে",
+            "আইআইএসসি ব্যাঙ্গালোর",
+            "আইআইটি দিল্লি"
+          ],
+          "answer": 2,
+          "exp_en": "IISc Bangalore, in collaboration with other premier institutes, has been at the forefront of developing indigenous 6G technology testbeds for India.",
+          "exp_bn": "আইআইএসসি ব্যাঙ্গালোর, অন্যান্য শীর্ষস্থানীয় প্রতিষ্ঠানের সহযোগিতায়, ভারতের জন্য দেশীয় 6G প্রযুক্তি টেস্টবেড উন্নয়নের অগ্রভাগে রয়েছে।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "What is the primary objective of India's newly announced 'Mission Mausam'?",
+          "q_bn": "ভারতের সম্প্রতি ঘোষিত 'মিশন মৌসুম'-এর প্রাথমিক উদ্দেশ্য কী?",
+          "options_en": [
+            "Deep sea mineral exploration",
+            "Weather and climate forecasting enhancement",
+            "Solar energy grid expansion",
+            "Lunar South Pole mapping"
+          ],
+          "options_bn": [
+            "গভীর সমুদ্রের খনিজ অন্বেষণ",
+            "আবহাওয়া এবং জলবায়ু পূর্বাভাস উন্নতকরণ",
+            "সৌর শক্তি গ্রিড সম্প্রসারণ",
+            "চন্দ্র দক্ষিণ মেরু ম্যাপিং"
+          ],
+          "answer": 1,
+          "exp_en": "Mission Mausam aims to make India weather-ready and climate-smart by upgrading meteorological observations, high-performance computing, and atmospheric research.",
+          "exp_bn": "মিশন মৌসুমের লক্ষ্য হল আবহাওয়া সংক্রান্ত পর্যবেক্ষণ, উচ্চ-কার্যক্ষমতা সম্পন্ন কম্পিউটিং এবং বায়ুমণ্ডলীয় গবেষণার উন্নতির মাধ্যমে ভারতকে আবহাওয়া-প্রস্তুত এবং জলবায়ু-স্মার্ট করে তোলা।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Which city in West Bengal is set to get a new mega IT hub named 'Silicon Valley North'?",
+          "q_bn": "পশ্চিমবঙ্গের কোন শহরে 'সিলিকন ভ্যালি নর্থ' নামের একটি নতুন মেগা আইটি হাব তৈরি হতে চলেছে?",
+          "options_en": [
+            "Siliguri",
+            "Durgapur",
+            "Asansol",
+            "Howrah"
+          ],
+          "options_bn": [
+            "শিলিগুড়ি",
+            "দুর্গাপুর",
+            "আসানসোল",
+            "হাওড়া"
+          ],
+          "answer": 0,
+          "exp_en": "Siliguri is being developed as a major IT and tech hub in North Bengal under the state's initiative to decentralize IT investments.",
+          "exp_bn": "আইটি বিনিয়োগ বিকেন্দ্রীকরণ করার রাজ্য সরকারের উদ্যোগের অধীনে শিলিগুড়িকে উত্তরবঙ্গের একটি প্রধান আইটি এবং প্রযুক্তি হাব হিসেবে গড়ে তোলা হচ্ছে।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Which country recently became the newest member of the International Solar Alliance (ISA)?",
+          "q_bn": "কোন দেশ সম্প্রতি আন্তর্জাতিক সৌর জোটে (ISA)-র নবতম সদস্য হয়েছে?",
+          "options_en": [
+            "Spain",
+            "Paraguay",
+            "Malta",
+            "Chile"
+          ],
+          "options_bn": [
+            "স্পেন",
+            "প্যারাগুয়ে",
+            "মাল্টা",
+            "চিলি"
+          ],
+          "answer": 1,
+          "exp_en": "Paraguay ratified its membership agreement, joining the International Solar Alliance to promote solar energy cooperation globally.",
+          "exp_bn": "প্যারাগুয়ে বিশ্বব্যাপী সৌর শক্তি সহযোগিতাকে উন্নীত করার জন্য আন্তর্জাতিক সৌর জোটে যোগদান করে এর সদস্যপদ চুক্তি অনুমোদন করেছে।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "The Indian Navy recently commissioned its latest stealth guided-missile destroyer under which project?",
+          "q_bn": "ভারতীয় নৌবাহিনী সম্প্রতি কোন প্রকল্পের অধীনে তাদের সর্বশেষ স্টিলথ গাইডেড-মিসাইল ডেস্ট্রয়ার কমিশন করেছে?",
+          "options_en": [
+            "Project 15B",
+            "Project 75",
+            "Project 17A",
+            "Project 28"
+          ],
+          "options_bn": [
+            "প্রজেক্ট ১৫বি",
+            "প্রজেক্ট ৭৫",
+            "প্রজেক্ট ১৭এ",
+            "প্রজেক্ট ২৮"
+          ],
+          "answer": 0,
+          "exp_en": "Project 15B involves the construction of Visakhapatnam-class stealth guided-missile destroyers for the Indian Navy, enhancing maritime capabilities.",
+          "exp_bn": "প্রজেক্ট ১৫বি-র মধ্যে ভারতীয় নৌবাহিনীর জন্য বিশাখাপত্তনম-শ্রেণির স্টিলথ গাইডেড-মিসাইল ডেস্ট্রয়ার নির্মাণ অন্তর্ভুক্ত রয়েছে, যা সামুদ্রিক ক্ষমতা বৃদ্ধি করে।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Who won the Sahitya Akademi Award 2025 for Bengali literature?",
+          "q_bn": "বাংলা সাহিত্যের জন্য কে সাহিত্য অকাদেমি পুরস্কার ২০২৫ লাভ করেছেন?",
+          "options_en": [
+            "Subodh Sarkar",
+            "Bani Basu",
+            "Anish Deb",
+            "Debshankar Halder"
+          ],
+          "options_bn": [
+            "সুবোধ সরকার",
+            "বাণী বসু",
+            "অনীশ দেব",
+            "দেবশঙ্কর হালদার"
+          ],
+          "answer": 2,
+          "exp_en": "Prominent Bengali author and writer Anish Deb was recognized with the prestigious Sahitya Akademi Award for his remarkable contribution to Bengali literature.",
+          "exp_bn": "বিশিষ্ট বাঙালি লেখক ও সাহিত্যিক অনীশ দেব বাংলা সাহিত্যে তাঁর অসামান্য অবদানের জন্য মর্যাদাপূর্ণ সাহিত্য অকাদেমি পুরস্কারে ভূষিত হয়েছেন।"
+        },
+        {
+          "section": "Daily Current Affairs (India, World & West Bengal)",
+          "q_en": "Which Indian athlete won the gold medal in the javelin throw event at the World Athletics Continental Tour?",
+          "q_bn": "ওয়ার্ল্ড অ্যাথলেটিক্স কন্টিনেন্টাল ট্যুরে জ্যাভলিন থ্রো ইভেন্টে কোন ভারতীয় অ্যাথলেট স্বর্ণপদক জিতেছেন?",
+          "options_en": [
+            "Neeraj Chopra",
+            "Kishore Jena",
+            "DP Manu",
+            "Rohit Yadav"
+          ],
+          "options_bn": [
+            "নীরজ চোপড়া",
+            "কিশোর জেনা",
+            "ডিপি মনু",
+            "রোহিত যাদব"
+          ],
+          "answer": 0,
+          "exp_en": "Olympic champion Neeraj Chopra clinched the gold medal with a stellar throw at the prestigious World Athletics Continental Tour event.",
+          "exp_bn": "অলিম্পিক চ্যাম্পিয়ন নীরজ চোপড়া মর্যাদাপূর্ণ ওয়ার্ল্ড অ্যাথলেটিক্স কন্টিনেন্টাল ট্যুর ইভেন্টে দুর্দান্ত থ্রো করে স্বর্ণপদক অর্জন করেছেন।"
+        }
+      ]
+    },
+    {
+      "id": "daily-history-2026-12-27",
+      "type": "daily",
+      "date": "2026-12-27",
+      "exam": "WBPSC / SSC",
+      "subject": "History & Indian National Movement",
+      "title": "Daily History & Indian National Movement (2026-12-27)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0.25,
+      "questions": [
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who was the founder of the 'Hindustan Socialist Republican Association' (HSRA)?",
+          "q_bn": "‘হিন্দুস্তান সোশ্যালিস্ট রিপাবলিকান অ্যাসোসিয়েশন’ (HSRA)-এর প্রতিষ্ঠাতা কে ছিলেন?",
+          "options_en": [
+            "Sachindra Nath Sanyal",
+            "Chandrashekhar Azad",
+            "Bhagat Singh",
+            "Rash Behari Bose"
+          ],
+          "options_bn": [
+            "সচিন্দ্র নাথ সান্যাল",
+            "চন্দ্রশেখর আজাদ",
+            "ভগত সিং",
+            "রাসবিহারী বসু"
+          ],
+          "answer": 1,
+          "exp_en": "Chandrashekhar Azad, along with Bhagat Singh and others, founded the Hindustan Socialist Republican Association (HSRA) in 1928 at Feroz Shah Kotla, New Delhi.",
+          "exp_bn": "চন্দ্রশেখর আজাদ ভগত সিং ও অন্যান্যদের সাথে মিলে ১৯২৮ সালে নয়াদিল্লির ফিরোজ শাহ কোটলায় ‘হিন্দুস্তান সোশ্যালিস্ট রিপাবলিকান অ্যাসোসিয়েশন’ (HSRA) প্রতিষ্ঠা করেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "The Partition of Bengal was officially annulled in which year?",
+          "q_bn": "বঙ্গভঙ্গ আনুষ্ঠানিকভাবে কোন সালে রদ করা হয়েছিল?",
+          "options_en": [
+            "1905",
+            "1906",
+            "1911",
+            "1912"
+          ],
+          "options_bn": [
+            "১৯০৫",
+            "১৯০৬",
+            "১৯১১",
+            "১৯১২"
+          ],
+          "answer": 2,
+          "exp_en": "The Partition of Bengal was annulled by King George V at the Delhi Durbar in 1911.",
+          "exp_bn": "১৯১১ সালে দিল্লির দরবারে রাজা পঞ্চম জর্জ বঙ্গভঙ্গ রদ করার ঘোষণা করেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who wrote the famous book 'Poverty and Un-British Rule in India'?",
+          "q_bn": "'Poverty and Un-British Rule in India' বিখ্যাত গ্রন্থটি কে লিখেছেন?",
+          "options_en": [
+            "Dadabhai Naoroji",
+            "R. C. Dutt",
+            "Mahatma Gandhi",
+            "G. K. Gokhale"
+          ],
+          "options_bn": [
+            "দাদাভাই নাওরোজি",
+            "আর. সি. দত্ত",
+            "মহাত্মা গান্ধী",
+            "জি. কে. গোখলে"
+          ],
+          "answer": 0,
+          "exp_en": "Dadabhai Naoroji, known as the Grand Old Man of India, authored this book, which propounded the famous 'Drain of Wealth' theory.",
+          "exp_bn": "ভারতের গ্র্যান্ড ওল্ড ম্যান নামে পরিচিত দাদাভাই নাওরোজি এই গ্রন্থটি রচনা করেন, যাতে বিখ্যাত 'সম্পতের বহির্গমন' (Drain of Wealth) তত্ত্ব তুলে ধরা হয়।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "In which session of the Indian National Congress was the 'Poorna Swaraj' (Complete Independence) resolution passed?",
+          "q_bn": "ভারতীয় জাতীয় কংগ্রেসের কোন অধিবেশনে ‘পূর্ণ স্বরাজ’ প্রস্তাব গৃহীত হয়েছিল?",
+          "options_en": [
+            "Calcutta Session, 1928",
+            "Lahore Session, 1929",
+            "Karachi Session, 1931",
+            "Tripuri Session, 1939"
+          ],
+          "options_bn": [
+            "কলকাতা অধিবেশন, ১৯২৮",
+            "লাহোর অধিবেশন, ১৯২৯",
+            "করাচি অধিবেশন, ১৯৩১",
+            "ত্রিপুরী অধিবেশন, ১৯৩৯"
+          ],
+          "answer": 1,
+          "exp_en": "The Poorna Swaraj resolution was passed at the Lahore session of the INC in December 1929, presided over by Jawaharlal Nehru.",
+          "exp_bn": "জওহরলাল নেহরুর সভাপতিত্বে ১৯২৯ সালের ডিসেম্বরে কংগ্রেসের লাহোর অধিবেশনে 'পূর্ণ স্বরাজ'-এর প্রস্তাব গৃহীত হয়।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who was the Governor-General of India during the launch of the Quit India Movement in 1942?",
+          "q_bn": "১৯৪২ সালে ভারত ছাড়ো আন্দোলন শুরুর সময় ভারতের গভর্নর-জেনারেল কে ছিলেন?",
+          "options_en": [
+            "Lord Linlithgow",
+            "Lord Wavell",
+            "Lord Mountbatten",
+            "Lord Willingdon"
+          ],
+          "options_bn": [
+            "লর্ড লিনলিথগো",
+            "লর্ড ওয়াভেল",
+            "লর্ড মাউন্টব্যাটেন",
+            "লর্ড উইলিংডন"
+          ],
+          "answer": 0,
+          "exp_en": "Lord Linlithgow served as the Viceroy and Governor-General of India from 1936 to 1943, which included the period of the Quit India Movement.",
+          "exp_bn": "লর্ড লিনলিথগো ১৯৩৬ থেকে ১৯৪৩ সাল পর্যন্ত ভারতের ভাইসরয় ও গভর্নর-জেনারেল ছিলেন, যে সময়ে ভারত ছাড়ো আন্দোলন শুরু হয়।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "The 'Bardoli Satyagraha' of 1928 was led by whom?",
+          "q_bn": "১৯২৮ সালের ‘বারদোলি সত্যাগ্রহ’ কে নেতৃত্ব দিয়েছিলেন?",
+          "options_en": [
+            "Mahatma Gandhi",
+            "Vallabhbhai Patel",
+            "Jawaharlal Nehru",
+            "Morarji Desai"
+          ],
+          "options_bn": [
+            "মহাত্মা গান্ধী",
+            "বল্লভভাই প্যাটেল",
+            "জওহরলাল নেহরু",
+            "মোরারজি দেশাই"
+          ],
+          "answer": 1,
+          "exp_en": "Vallabhbhai Patel led the Bardoli Satyagraha against unjust tax hikes, earning the title 'Sardar' from the women of Bardoli.",
+          "exp_bn": "অন্যায়ভাবে কর বৃদ্ধির বিরুদ্ধে বারদোলি সত্যাগ্রহের নেতৃত্ব দেন বল্লভভাই প্যাটেল, এবং বারদোলির মহিলারা তাকে 'সর্দার' উপাধিতে ভূষিত করেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who founded the 'Atmiya Sabha' in 1815 in Calcutta?",
+          "q_bn": "১৮১৫ সালে কলকাতায় কে ‘আত্মীয় সভা’ প্রতিষ্ঠা করেন?",
+          "options_en": [
+            "Debendranath Tagore",
+            "Keshab Chandra Sen",
+            "Raja Ram Mohan Roy",
+            "Ishwar Chandra Vidyasagar"
+          ],
+          "options_bn": [
+            "দেবেন্দ্রনাথ ঠাকুর",
+            "কেশব চন্দ্র সেন",
+            "রাজা রামমোহন রায়",
+            "ঈশ্বরচন্দ্র বিদ্যাসাগর"
+          ],
+          "answer": 2,
+          "exp_en": "Raja Ram Mohan Roy founded Atmiya Sabha in 1815 as a philosophical discussion circle in Kolkata to propagate monotheistic ideals.",
+          "exp_bn": "একাধিকতাবাদী আদর্শ প্রচারের জন্য রাজা রামমোহন রায় ১৮১৫ সালে কলকাতায় একটি দার্শনিক আলোচনার আসর হিসেবে আত্মীয় সভা প্রতিষ্ঠা করেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Which battle marked the real foundation of British political supremacy in India?",
+          "q_bn": "কোন যুদ্ধের মাধ্যমে ভারতে ব্রিটিশ রাজনৈতিক আধিপত্যের প্রকৃত ভিত্তি স্থাপিত হয়?",
+          "options_en": [
+            "Battle of Plassey, 1757",
+            "Battle of Buxar, 1764",
+            "Third Battle of Panipat, 1761",
+            "Battle of Wandewash, 1760"
+          ],
+          "options_bn": [
+            "পলাশীর যুদ্ধ, ১৭৫৭",
+            "বক্সারের যুদ্ধ, ১৭৬৪",
+            "পানিপথের তৃতীয় যুদ্ধ, ১৭৬১",
+            "ওয়ান্দিবাশের যুদ্ধ, ১৭৬০"
+          ],
+          "answer": 1,
+          "exp_en": "While Plassey established British influence in Bengal, the Battle of Buxar in 1764 established the British as a major political power across northern India.",
+          "exp_bn": "পলাশীর যুদ্ধ বাংলায় ব্রিটিশ প্রভাব প্রতিষ্ঠা করলেও, ১৭৬৪ সালের বক্সারের যুদ্ধ ব্রিটিশদের উত্তর ভারতে একটি প্রধান রাজনৈতিক শক্তিতে পরিণত করে।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who founded the Forward Bloc in 1939 after resigning from the Indian National Congress?",
+          "q_bn": "ভারতীয় জাতীয় কংগ্রেস থেকে পদত্যাগ করার পর ১৯৩৯ সালে কে 'ফরওয়ার্ড ব্লক' প্রতিষ্ঠা করেন?",
+          "options_en": [
+            "Subhas Chandra Bose",
+            "Rash Behari Bose",
+            "C. R. Das",
+            "Motilal Nehru"
+          ],
+          "options_bn": [
+            "সুভাষচন্দ্র বসু",
+            "রাসবিহারী বসু",
+            "সি. আর. দাস",
+            "মোতিলাল নেহরু"
+          ],
+          "answer": 0,
+          "exp_en": "Subhas Chandra Bose resigned as Congress president in 1939 and formed the Forward Bloc within the Congress as a leftist faction.",
+          "exp_bn": "সুভাষচন্দ্র বসু ১৯৩৯ সালে কংগ্রেস সভাপতির পদ থেকে পদত্যাগ করেন এবং কংগ্রেসের মধ্যেই একটি বামপন্থী দল হিসেবে ফরওয়ার্ড ব্লক গঠন করেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "The Cripps Mission visited India during the tenure of which British Prime Minister?",
+          "q_bn": "কোন ব্রিটিশ প্রধানমন্ত্রীর কার্যকালে ক্রিপস মিশন ভারতে আসে?",
+          "options_en": [
+            "Ramsay MacDonald",
+            "Stanley Baldwin",
+            "Winston Churchill",
+            "Clement Attlee"
+          ],
+          "options_bn": [
+            "রামসে ম্যাকডোনাল্ড",
+            "স্ট্যানলি বল্ডউইন",
+            "উইনস্টন চার্চিল",
+            "ক্লেমেন্ট এটলি"
+          ],
+          "answer": 2,
+          "exp_en": "Sir Stafford Cripps came to India in 1942 (Cripps Mission) during the prime ministership of Winston Churchill.",
+          "exp_bn": "উইনস্টন চার্চিল যখন ব্রিটিশ প্রধানমন্ত্রী ছিলেন, তখন স্যার স্টাফর্ড ক্রিপসের নেতৃত্বে ১৯৪২ সালে ক্রিপস মিশন ভারতে আসে।"
+        }
+      ]
+    },
+    {
+      "id": "daily-science-2026-12-27",
+      "type": "daily",
+      "date": "2026-12-27",
+      "exam": "Rail / SSC / PSC",
+      "subject": "General Science (Physics, Chemistry, Biology)",
+      "title": "Daily General Science (Physics, Chemistry, Biology) (2026-12-27)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0.33,
+      "questions": [
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which of the following units is used to measure the intensity of sound?",
+          "q_bn": "নিচের কোন এককটি শব্দের তীব্রতা পরিমাপ করতে ব্যবহৃত হয়?",
+          "options_en": [
+            "Hertz",
+            "Decibel",
+            "Joule",
+            "Watt"
+          ],
+          "options_bn": [
+            "হার্জ",
+            "ডেসিবেল",
+            "জুল",
+            "ওয়াট"
+          ],
+          "answer": 1,
+          "exp_en": "Decibel (dB) is the standard unit used to measure the intensity or loudness of sound.",
+          "exp_bn": "শব্দের তীব্রতা বা জোরালো ভাব পরিমাপের জন্য ডেসিবেল (dB) হলো আদর্শ একক।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "What is the chemical formula of Washing Soda?",
+          "q_bn": "ওয়াশিং সোডার রাসায়নিক সংকেত কী?",
+          "options_en": [
+            "Na2CO3.10H2O",
+            "NaHCO3",
+            "NaOH",
+            "NaCl"
+          ],
+          "options_bn": [
+            "Na2CO3.10H2O",
+            "NaHCO3",
+            "NaOH",
+            "NaCl"
+          ],
+          "answer": 0,
+          "exp_en": "Washing soda is chemically known as Sodium Carbonate Decahydrate with the formula Na2CO3.10H2O.",
+          "exp_bn": "ওয়াশিং সোডার রাসায়নিক নাম সোডিয়াম কার্বনেট ডেকাহাইড্রেট এবং এর সংকেত Na2CO3.10H2O।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which vitamin is essential for blood clotting?",
+          "q_bn": "রক্ত তঞ্চন বা জমাট বাঁধতে কোন ভিটামিন অত্যন্ত প্রয়োজনীয়?",
+          "options_en": [
+            "Vitamin A",
+            "Vitamin B",
+            "Vitamin C",
+            "Vitamin K"
+          ],
+          "options_bn": [
+            "ভিটামিন A",
+            "ভিটামিন B",
+            "ভিটামিন C",
+            "ভিটামিন K"
+          ],
+          "answer": 3,
+          "exp_en": "Vitamin K plays a major role in blood clotting, preventing excessive bleeding.",
+          "exp_bn": "ভিটামিন K রক্ত জমাট বাঁধতে এবং অতিরিক্ত রক্তক্ষরণ রোধ করতে প্রধান ভূমিকা পালন করে।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "The phenomenon of splitting white light into its seven constituent colors is called:",
+          "q_bn": "সাদা আলোর তার সাতটি উপাদানে বিভক্ত হওয়ার ঘটনাকে কী বলা হয়?",
+          "options_en": [
+            "Refraction",
+            "Reflection",
+            "Dispersion",
+            "Scattering"
+          ],
+          "options_bn": [
+            "প্রতিসরণ",
+            "প্রতিফলন",
+            "বিচ্ছুরণ",
+            "বিচ্ছুরণ (বিক্ষেপণ)"
+          ],
+          "answer": 2,
+          "exp_en": "Dispersion of light is the splitting of white light when it passes through a glass prism into its component colors.",
+          "exp_bn": "আলোর বিচ্ছুরণ হলো সেই ঘটনা যেখানে সাদা আলো প্রিজমের মধ্যে দিয়ে যাওয়ার সময় তার উপাদান রঙগুলিতে বিভক্ত হয়ে যায়।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which gas is released during photosynthesis?",
+          "q_bn": "সালোকসংশ্লেষের সময় কোন গ্যাস নির্গত হয়?",
+          "options_en": [
+            "Carbon dioxide",
+            "Oxygen",
+            "Nitrogen",
+            "Hydrogen"
+          ],
+          "options_bn": [
+            "কার্বন ডাই অক্সাইড",
+            "অক্সিজেন",
+            "নাইট্রোজেন",
+            "হাইড্রোজেন"
+          ],
+          "answer": 1,
+          "exp_en": "During photosynthesis, plants take in carbon dioxide and release oxygen as a byproduct.",
+          "exp_bn": "সালোকসংশ্লেষ প্রক্রিয়ায় উদ্ভিদ কার্বন ডাই অক্সাইড গ্রহণ করে এবং উপজাত হিসেবে অক্সিজেন ত্যাগ করে।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "What is the pH value of a neutral solution at 25°C?",
+          "q_bn": "২৫° সে তাপমাত্রায় একটি প্রচ্ছদ বা প্রসম (neutral) দ্রবণের pH মান কত?",
+          "options_en": [
+            "0",
+            "7",
+            "14",
+            "5"
+          ],
+          "options_bn": [
+            "0",
+            "7",
+            "14",
+            "5"
+          ],
+          "answer": 1,
+          "exp_en": "A pH of 7 is considered neutral, neither acidic nor basic, at standard temperature.",
+          "exp_bn": "স্বাভাবিক তাপমাত্রায় ৭ pH মানটিকে প্রসম বা নিরপেক্ষ ধরা হয়, যা অম্লীয় বা ক্ষারীয় কোনোটাই নয়।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which part of the human brain controls balance and posture?",
+          "q_bn": "মানব মস্তিষ্কের কোন অংশ শরীরের ভারসাম্য ও অঙ্গভঙ্গি নিয়ন্ত্রণ করে?",
+          "options_en": [
+            "Cerebrum",
+            "Cerebellum",
+            "Medulla oblongata",
+            "Pons"
+          ],
+          "options_bn": [
+            "সেরিব্রাম",
+            "সেরিবেলাম",
+            "মেডুলা অবলংগাটা",
+            "পন্স"
+          ],
+          "answer": 1,
+          "exp_en": "The cerebellum coordinates voluntary movements and maintains posture, balance, and equilibrium.",
+          "exp_bn": "সেরিবেলাম ঐচ্ছিক গতিবিধি সমন্বয় করে এবং শরীরের ভারসাম্য ও অঙ্গভঙ্গি বজায় রাখতে সাহায্য করে।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which metal is liquid at room temperature?",
+          "q_bn": "কোন ধাতু সাধারণ তাপমাত্রায় তরল অবস্থায় থাকে?",
+          "options_en": [
+            "Sodium",
+            "Mercury",
+            "Iron",
+            "Zinc"
+          ],
+          "options_bn": [
+            "সোডিয়াম",
+            "পারদ",
+            "লোহা",
+            "জিংক"
+          ],
+          "answer": 1,
+          "exp_en": "Mercury (Hg) is the only metallic element that is liquid at standard room temperature.",
+          "exp_bn": "পারদ (Hg) একমাত্র ধাতব মৌল যা সাধারণ তাপমাত্রায় তরল অবস্থায় থাকে।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Bile juice is secreted by which of the following organs?",
+          "q_bn": "পিত্তরস বা বাইল জুস নিচের কোন অঙ্গ থেকে নিঃসৃত হয়?",
+          "options_en": [
+            "Stomach",
+            "Pancreas",
+            "Liver",
+            "Kidney"
+          ],
+          "options_bn": [
+            "পাকস্থলী",
+            "অগ্ন্যাশয়",
+            "যকৃৎ",
+            "বৃক্ক"
+          ],
+          "answer": 2,
+          "exp_en": "Bile juice is produced and secreted by the liver and stored in the gallbladder.",
+          "exp_bn": "পিত্তরস যকৃৎ (Liver) দ্বারা উৎপাদিত ও নিঃসৃত হয় এবং পিত্তথলিতে জমা থাকে।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Ohm's law defines the relationship between current, resistance, and:",
+          "q_bn": "ওহমের সূত্র তড়িৎ প্রবাহ, রোধ এবং কার সাথে সম্পর্ক স্থাপন করে?",
+          "options_en": [
+            "Voltage",
+            "Power",
+            "Energy",
+            "Charge"
+          ],
+          "options_bn": [
+            "ভোল্টেজ",
+            "ক্ষমতা",
+            "শক্তি",
+            "আধান"
+          ],
+          "answer": 0,
+          "exp_en": "Ohm's law states that V = IR, establishing the relationship between voltage, current, and resistance.",
+          "exp_bn": "ওহমের সূত্র অনুসারে V = IR, যা ভোল্টেজ, তড়িৎ প্রবাহ এবং রোধের মধ্যকার সম্পর্ক প্রকাশ করে।"
+        }
+      ]
+    },
+    {
+      "id": "daily-polity-geo-2026-12-27",
+      "type": "daily",
+      "date": "2026-12-27",
+      "exam": "WBCS / SSC",
+      "subject": "Indian Polity, Geography & Static GK",
+      "title": "Daily Indian Polity, Geography & Static GK (2026-12-27)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0.25,
+      "questions": [
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Which article of the Indian Constitution deals with the establishment and constitution of Supreme Court?",
+          "q_bn": "ভারতীয় সংবিধানের কোন অনুচ্ছেদে সুপ্রীম কোর্টের প্রতিষ্ঠা এবং গঠন সম্পর্কে বলা হয়েছে?",
+          "options_en": [
+            "Article 124",
+            "Article 131",
+            "Article 143",
+            "Article 120"
+          ],
+          "options_bn": [
+            "অনুচ্ছেদ ১২৪",
+            "অনুচ্ছেদ ১৩১",
+            "অনুচ্ছেদ ১৪৩",
+            "অনুচ্ছেদ ১২০"
+          ],
+          "answer": 0,
+          "exp_en": "Article 124 of the Indian Constitution provides for the establishment and constitution of the Supreme Court of India.",
+          "exp_bn": "ভারতীয় সংবিধানের ১২৪ নম্বর অনুচ্ছেদে ভারতের সুপ্রীম কোর্টের প্রতিষ্ঠা ও গঠন সংক্রান্ত বিধান রয়েছে।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "The 'Dachigam National Park' is famous for which of the following animals?",
+          "q_bn": "দচিগ্রাম জাতীয় উদ্যান নিম্নলিখিত কোন প্রাণীর জন্য বিখ্যাত?",
+          "options_en": [
+            "Musk Deer",
+            "Hangul (Kashmir Stag)",
+            "Snow Leopard",
+            "One-horned Rhinoceros"
+          ],
+          "options_bn": [
+            "কস্তুরী মৃগ",
+            "হাঙ্গুল (কাশ্মীর স্ট্যাগ)",
+            "তুষার চিতা",
+            "একশৃঙ্গ গণ্ডার"
+          ],
+          "answer": 1,
+          "exp_en": "Dachigam National Park, located in Jammu and Kashmir, is renowned as the primary home of the Hangul or Kashmir Stag.",
+          "exp_bn": "জম্মু ও কাশ্মীরে অবস্থিত দচিগ্রাম জাতীয় উদ্যান হাঙ্গুল বা কাশ্মীরি হরিণের প্রধান বাসস্থান হিসেবে বিখ্যাত।"
+        },
+        {
+          "section": "Indian Polity, Geography & StaticGK",
+          "q_en": "Who acts as the Chairman of the Rajya Sabha in the Indian Parliament?",
+          "q_bn": "ভারতীয় সংসদের রাজ্যসভার চেয়ারম্যান হিসেবে কে দায়িত্ব পালন করেন?",
+          "options_en": [
+            "President of India",
+            "Prime Minister of India",
+            "Vice-President of India",
+            "Speaker of Lok Sabha"
+          ],
+          "options_bn": [
+            "ভারতের রাষ্ট্রপতি",
+            "ভারতের প্রধানমন্ত্রী",
+            "ভারতের উপরাষ্ট্রপতি",
+            "লোকসভার স্পিকার"
+          ],
+          "answer": 2,
+          "exp_en": "The Vice-President of India is the ex-officio Chairman of the Rajya Sabha as per Article 64 of the Constitution.",
+          "exp_bn": "সংবিধানের ৬৪ নম্বর অনুচ্ছেদ অনুযায়ী ভারতের উপরাষ্ট্রপতি পদাধিকার বলে রাজ্যসভার চেয়ারম্যান হন।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Which river forms the famous 'Dhuandhar Falls' near Jabalpur?",
+          "q_bn": "জবলপুরের কাছে কোন নদী বিখ্যাত 'ধূমধর জলপ্রপাত' সৃষ্টি করেছে?",
+          "options_en": [
+            "Narmada",
+            "Tapti",
+            "Mahanadi",
+            "Chambal"
+          ],
+          "options_bn": [
+            "নর্মদা",
+            "তাপতী",
+            "মহানদী",
+            "চম্বল"
+          ],
+          "answer": 0,
+          "exp_en": "The Dhuandhar Falls is located on the Narmada River in Bhedaghat, Madhya Pradesh.",
+          "exp_bn": "ধূমধর জলপ্রপাতটি মধ্যপ্রদেশের ভেদাঘাটে নর্মদা নদীর ওপর অবস্থিত।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "The concept of 'Judicial Review' in the Indian Constitution is borrowed from the constitution of which country?",
+          "q_bn": "ভারতীয় সংবিধানে 'বিচার বিভাগীয় পর্যালোচনা' (Judicial Review)-র ধারণাটি কোন দেশের সংবিধান থেকে নেওয়া হয়েছে?",
+          "options_en": [
+            "British Constitution",
+            "USA Constitution",
+            "Irish Constitution",
+            "Australian Constitution"
+          ],
+          "options_bn": [
+            "ব্রিটিশ সংবিধান",
+            "মার্কিন যুক্তরাষ্ট্রের সংবিধান",
+            "আয়ারল্যান্ডের সংবিধান",
+            "অস্ট্রেলিয়ার সংবিধান"
+          ],
+          "answer": 1,
+          "exp_en": "The concept of Judicial Review in Indian Polity is adopted from the Constitution of the United States.",
+          "exp_bn": "ভারতীয় রাজনীতিতে বিচার বিভাগীয় পর্যালোচনার ধারণাটি মার্কিন যুক্তরাষ্ট্রের সংবিধান থেকে গৃহীত হয়েছে।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Which of the following passes connects Srinagar with Leh?",
+          "q_bn": "নিচের কোন গিরিপথটি শ্রীনগরকে লেহ-এর সাথে যুক্ত করেছে?",
+          "options_en": [
+            "Rohtang Pass",
+            "Zoji La",
+            "Shipki La",
+            "Nathu La"
+          ],
+          "options_bn": [
+            "রোহতাং পাস",
+            "জোজিয়া লা",
+            "শিপকি লা",
+            "নাথু লা"
+          ],
+          "answer": 1,
+          "exp_en": "Zoji La is a high mountain pass in Ladakh, connecting Srinagar to Leh in the Himalayan region.",
+          "exp_bn": "জোজিয়া লা হল লাদাখের একটি উচ্চ পাহাড়ি গিরিপথ, যা হিমালয় অঞ্চলে শ্রীনগরকে লেহ-এর সাথে যুক্ত করেছে।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Part IV-A of the Indian Constitution containing Fundamental Duties was added upon the recommendation of which committee?",
+          "q_bn": "মৌলিক কর্তব্য সংবলিত ভারতীয় সংবিধানের চতুর্থ-ক অংশটি কোন কমিটির সুপারিশে যুক্ত করা হয়েছিল?",
+          "options_en": [
+            "Sarkaria Commission",
+            "Swaran Singh Committee",
+            "Punchhi Commission",
+            "Balwant Rai Mehta Committee"
+          ],
+          "options_bn": [
+            "সরকারিয়া কমিশন",
+            "স্বর্ণ সিং কমিটি",
+            "পুঞ্চী কমিশন",
+            "বলবন্ত রাই মেহতা কমিটি"
+          ],
+          "answer": 1,
+          "exp_en": "Fundamental Duties were incorporated into the Constitution in 1976 upon the recommendation of the Swaran Singh Committee via the 42nd Amendment.",
+          "exp_bn": "৪২তম সংশোধনীর মাধ্যমে ১৯৭৬ সালে স্বর্ণ সিং কমিটির সুপারিশ অনুযায়ী সংবিধানে মৌলিক কর্তব্যগুলি যুক্ত করা হয়।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "What is the rank of India in terms of area in the world?",
+          "q_bn": "আয়তনের দিক থেকে বিশ্বে ভারতের স্থান কততম?",
+          "options_en": [
+            "Fifth",
+            "Sixth",
+            "Seventh",
+            "Eighth"
+          ],
+          "options_bn": [
+            "পঞ্চম",
+            "ষষ্ঠ",
+            "সপ্তম",
+            "অষ্টম"
+          ],
+          "answer": 2,
+          "exp_en": "India is the seventh-largest country in the world by total geographical area, covering about 3.28 million square kilometers.",
+          "exp_bn": "মোট ভৌগোলিক আয়তনের দিক থেকে ভারত বিশ্বের সপ্তম বৃহত্তম দেশ, যার আয়তন প্রায় ৩.২৮ মিলিয়ন বর্গকিলোমিটার।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Who was the first Attorney General of Independent India?",
+          "q_bn": "স্বাধীন ভারতের প্রথম অ্যাটর্নি জেনারেল কে ছিলেন?",
+          "options_en": [
+            "M. C. Setalvad",
+            "K. K. Venugopal",
+            "Ashok Desai",
+            "Niren De"
+          ],
+          "options_bn": [
+            "এম. সি. সেতালবাদ",
+            "কে. কে. ভেনুগোপাল",
+            "অশোক দেশাই",
+            "নিরেন দে"
+          ],
+          "answer": 0,
+          "exp_en": "M. C. Setalvad was the first and longest-serving Attorney General for India, holding office from 1950 to 1963.",
+          "exp_bn": "এম. সি. সেতালবাদ ছিলেন ভারতের প্রথম এবং দীর্ঘতম মেয়াদী অ্যাটর্নি জেনারেল, যিনি ১৯৫০ থেকে ১৯৬৩ সাল পর্যন্ত দায়িত্ব পালন করেছিলেন।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "The 'Loktak Lake', famous for floating Phumdis, is situated in which state?",
+          "q_bn": "ভাসমান ফুডিজ-এর জন্য বিখ্যাত 'লোকটাক হ্রদ' কোন রাজ্যে অবস্থিত?",
+          "options_en": [
+            "Meghalaya",
+            "Assam",
+            "Manipur",
+            "Tripura"
+          ],
+          "options_bn": [
+            "মেঘালয়",
+            "আসাম",
+            "মণিপুর",
+            "ত্রিপুরা"
+          ],
+          "answer": 2,
+          "exp_en": "Loktak Lake is located in Manipur and is famous for the phumdis (floating mass of vegetative matter) floating over it, and Keibul Lamjao National Park.",
+          "exp_bn": "লোকটাক হ্রদ মণিপুরে অবস্থিত এবং এটি এর ওপর ভাসমান ফুডিজ এবং কেবুল লামজাও জাতীয় উদ্যানের জন্য বিখ্যাত।"
+        }
+      ]
+    },
+    {
+      "id": "daily-tet-2026-12-27",
+      "type": "daily",
+      "date": "2026-12-27",
+      "exam": "WB TET",
+      "subject": "Child Development, Pedagogy & Environmental Studies",
+      "title": "Daily Child Development, Pedagogy & Environmental Studies (2026-12-27)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0,
+      "questions": [
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "According to Jean Piaget, the stage of cognitive development where a child begins to think logically about concrete events is:",
+          "q_bn": "জিন পিয়াজে-র মতে, প্রজ্ঞামূলক বিকাশের কোন স্তরে শিশু মূর্ত ঘটনা সম্পর্কে যৌক্তিকভাবে চিন্তা করতে শুরু করে?",
+          "options_en": [
+            "Sensorimotor stage",
+            "Preoperational stage",
+            "Concrete operational stage",
+            "Formal operational stage"
+          ],
+          "options_bn": [
+            "সংবেদন-সঞ্চালন মূলক স্তর",
+            "প্রাক-সক্রিয়তামূলক স্তর",
+            "মূর্ত সক্রিয়তামূলক স্তর",
+            "বিমূর্ত বা রূপক সক্রিয়তামূলক স্তর"
+          ],
+          "answer": 2,
+          "exp_en": "The concrete operational stage (7-11 years) is characterized by the ability to think logically about concrete objects and events.",
+          "exp_bn": "মূর্ত সক্রিয়তামূলক স্তরটি (৭-১১ বছর) মূর্ত বস্তু এবং ঘটনা সম্পর্কে যৌক্তিকভাবে চিন্তা করার ক্ষমতা দ্বারা চিহ্নিত করা হয়।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Which of the following is considered a primary agent of socialization for a young child?",
+          "q_bn": "নিচের কোনটি একটি ছোট শিশুর সামাজিকীকরণের প্রাথমিক মাধ্যম হিসেবে বিবেচিত হয়?",
+          "options_en": [
+            "School",
+            "Mass Media",
+            "Family",
+            "Peer Group"
+          ],
+          "options_bn": [
+            "বিদ্যালয়",
+            "গণমাধ্যম",
+            "পরিবার",
+            "সমবয়সী দল"
+          ],
+          "answer": 2,
+          "exp_en": "Family is the primary agent of socialization as the child interacts with family members first and learns basic values.",
+          "exp_bn": "পরিবার হল সামাজিকীকরণের প্রাথমিক মাধ্যম কারণ শিশু প্রথমে পরিবারের সদস্যদের সাথে যোগাযোগ করে এবং মৌলিক মূল্যবোধগুলো শেখে।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "The term 'Zone of Proximal Development (ZPD)' is associated with which psychologist?",
+          "q_bn": "'প্রক্সিমাল ডেভেলপমেন্টের জোন (ZPD)' শব্দটি কোন মনোবিদের সাথে যুক্ত?",
+          "options_en": [
+            "Jean Piaget",
+            "Lev Vygotsky",
+            "Lawrence Kohlberg",
+            "B.F. Skinner"
+          ],
+          "options_bn": [
+            "জিন পিয়াজে",
+            "লেভ ভাইগটস্কি",
+            "লরেন্স কোহলবার্গ",
+            "বি.এফ. স্কিনার"
+          ],
+          "answer": 1,
+          "exp_en": "Lev Vygotsky introduced the concept of ZPD, which refers to the difference between what a learner can do without help and what they can do with help.",
+          "exp_bn": "লেভ ভাইগটস্কি ZPD ধারণাটি প্রবর্তন করেন, যা একজন শিক্ষার্থী সাহায্য ছাড়া যা করতে পারে এবং সাহায্য নিয়ে যা করতে পারে তার মধ্যবর্তী ব্যবধানকে বোঝায়।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Which of the following is an example of an in-situ (on-site) method of biodiversity conservation?",
+          "q_bn": "নিচের কোনটি জীববৈচিত্র্য সংরক্ষণের ইন-সিটু (স্বাভাবিক আবাসস্থল) পদ্ধতির একটি উদাহরণ?",
+          "options_en": [
+            "Zoological Park",
+            "Botanical Garden",
+            "National Park",
+            "Seed Bank"
+          ],
+          "options_bn": [
+            "প্রাণী উদ্যান",
+            "বোটানিক্যাল গার্ডেন",
+            "জাতীয় উদ্যান",
+            "বীজ ব্যাংক"
+          ],
+          "answer": 2,
+          "exp_en": "National Parks are in-situ conservation sites where plants and animals are protected in their natural habitats.",
+          "exp_bn": "জাতীয় উদ্যানগুলি হল ইন-সিটু সংরক্ষণের স্থান যেখানে উদ্ভিদ ও প্রাণীদের তাদের স্বাভাবিক আবাসস্থলে সুরক্ষা দেওয়া হয়।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Continuous and Comprehensive Evaluation (CCE) emphasizes:",
+          "q_bn": "ধারাবাহিক ও ব্যাপক মূল্যায়ন (CCE) কোনটির ওপর বেশি জোর দেয়?",
+          "options_en": [
+            "Summative assessment at the end of the year",
+            "Continuous observation of student learning and development",
+            "Rote memorization of facts",
+            "Ranking students based on marks"
+          ],
+          "options_bn": [
+            "বছরের শেষে সমাপনী মূল্যায়ন",
+            "শিক্ষার্থীর শিখন ও বিকাশের ধারাবাহিক পর্যবেক্ষণ",
+            "তথ্য মুখস্থ করা",
+            "নম্বরের ভিত্তিতে শিক্ষার্থীদের র‍্যাঙ্কিং করা"
+          ],
+          "answer": 1,
+          "exp_en": "CCE focuses on continuous observation of all aspects of a student's development throughout the learning process.",
+          "exp_bn": "CCE শিখন প্রক্রিয়াজুড়ে শিক্ষার্থীর বিকাশের সমস্ত দিকগুলির ধারাবাহিক পর্যবেক্ষণের উপর ফোকাস করে।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "The green house gas primarily responsible for global warming is:",
+          "q_bn": "গ্রিনহাউস গ্যাসগুলির মধ্যে কোনটি বিশ্ব উষ্ণায়নের জন্য প্রধানত দায়ী?",
+          "options_en": [
+            "Oxygen",
+            "Carbon dioxide",
+            "Nitrogen",
+            "Argon"
+          ],
+          "options_bn": [
+            "অক্সিজেন",
+            "কার্বন ডাই অক্সাইড",
+            "নাইট্রোজেন",
+            "আর্গন"
+          ],
+          "answer": 1,
+          "exp_en": "Carbon dioxide (CO2) is the primary greenhouse gas contributing to enhanced global warming due to human activities.",
+          "exp_bn": "মানব ক্রিয়াকলাপের কারণে বিশ্ব উষ্ণায়নে অবদান রাখা প্রধান গ্রিনহাউস গ্যাস হল কার্বন ডাই অক্সাইড (CO2)।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Dyslexia is primarily associated with difficulty in:",
+          "q_bn": "ডিসলেক্সিয়া সমস্যাটি প্রধানত কোনটির সাথে যুক্ত?",
+          "options_en": [
+            "Reading",
+            "Drawing",
+            "Swimming",
+            "Listening to music"
+          ],
+          "options_bn": [
+            "পঠন বা পড়তে পারা",
+            "অঙ্কন করা",
+            "সাঁতার কাটা",
+            "গান শোনা"
+          ],
+          "answer": 0,
+          "exp_en": "Dyslexia is a learning disability that primarily affects a person's ability to read, spell, and process written words.",
+          "exp_bn": "ডিসলেক্সিয়া হল একটি শিখন অক্ষমতা যা প্রধানত একজন ব্যক্তির পড়া, বানান এবং লিখিত শব্দ প্রক্রিয়া করার ক্ষমতাকে প্রভাবিত করে।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Minamata disease is caused by the bioaccumulation of which heavy metal in aquatic ecosystems?",
+          "q_bn": "জলজ ecosystems-এ কোন ভারী ধাতুর জৈব সঞ্চয়নের কারণে মিনামাটা রোগ হয়?",
+          "options_en": [
+            "Cadmium",
+            "Lead",
+            "Mercury",
+            "Arsenic"
+          ],
+          "options_bn": [
+            "ক্যাডমিয়াম",
+            "সীসা",
+            "পারদ",
+            "আর্সেনিক"
+          ],
+          "answer": 2,
+          "exp_en": "Minamata disease is a neurological syndrome caused by severe mercury poisoning, first identified in Minamata City, Japan.",
+          "exp_bn": "মিনামাটা রোগ হল গুরুতর পারদ বিষক্রিয়ার কারণে সৃষ্ট একটি স্নায়বিক সিন্ড্রোম, যা প্রথম জাপানের মিনামাটা শহরে চিহ্নিত করা হয়েছিল।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "According to Howard Gardner’s Theory of Multiple Intelligences, a person who has high self-awareness possesses:",
+          "q_bn": "হাওয়ার্ড গার্ডনারের বহু-বুদ্ধিমত্তা তত্ত্ব অনুযায়ী, উচ্চ আত্মসচেতনতা সম্পন্ন ব্যক্তির মধ্যে কোন বুদ্ধিটি থাকে?",
+          "options_en": [
+            "Interpersonal intelligence",
+            "Intrapersonal intelligence",
+            "Spatial intelligence",
+            "Kinesthetic intelligence"
+          ],
+          "options_bn": [
+            "অন্তর্ব্যক্তিক বুদ্ধি (Interpersonal)",
+            "অন্তর্মুখী বা আত্মগত বুদ্ধি (Intrapersonal)",
+            "স্থানিক বুদ্ধি (Spatial)",
+            "শারীরিক-সঞ্চালনমূলক বুদ্ধি (Kinesthetic)"
+          ],
+          "answer": 1,
+          "exp_en": "Intrapersonal intelligence involves the capacity to understand oneself, one's feelings, fears, and motivations.",
+          "exp_bn": "ইন্ট্রাপর্সোনাল বা আত্মগত বুদ্ধির মধ্যে নিজের অনুভূতি, ভয় এবং প্রেষণা বোঝার ক্ষমতা অন্তর্ভুক্ত থাকে।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Which of the following layers of the atmosphere contains the ozone layer that absorbs harmful UV rays?",
+          "q_bn": "বায়ুমণ্ডলের কোন স্তরে ওজোন স্তর থাকে যা ক্ষতিকর অতিবেগুনি রশ্মি শোষণ করে?",
+          "options_en": [
+            "Troposphere",
+            "Stratosphere",
+            "Mesosphere",
+            "Thermosphere"
+          ],
+          "options_bn": [
+            "ট্রপোস্ফিয়ার",
+            "স্ট্র্যাটোস্ফিয়ার",
+            "মেসোস্ফিয়ার",
+            "থার্মোস্ফিয়ার"
+          ],
+          "answer": 1,
+          "exp_en": "The stratosphere contains the ozone layer, which protects life on Earth by absorbing harmful ultraviolet (UV) radiation from the Sun.",
+          "exp_bn": "স্ট্র্যাটোস্ফিয়ারে ওজোন স্তর থাকে, যা সূর্য থেকে আসা ক্ষতিকর অতিবেগুনি রশ্মি শোষণ করে পৃথিবীর জীবনকে রক্ষা করে।"
+        }
+      ]
+    }
+  ]
+}
