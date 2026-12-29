@@ -4,6 +4,8 @@
     upiId: "9002299380@slc",
     payeeName: "Prostuti Exam App",
     whatsappNumber: "917602326667",
+    trialDays: 15,
+    freeTabs: ["daily", "ca"], // Always free even after trial ends
     plans: [
       { id: "sprint3m", name: "3-Month Exam Sprint", bn: "৩ মাসের প্যাক", price: 99, badge: "Starter", days: 90 },
       { id: "annual1y", name: "1-Year Annual Pass", bn: "১ বছরের ফুল প্যাক", price: 249, badge: "Best Value", days: 365 },
@@ -20,6 +22,33 @@
       localStorage.setItem("prostuti_device_id", id);
     }
     return id;
+  }
+
+  function getTrialStart() {
+    let start = Number(localStorage.getItem("prostuti_trial_start"));
+    if (!start || Number.isNaN(start)) {
+      start = Date.now();
+      localStorage.setItem("prostuti_trial_start", String(start));
+    }
+    return start;
+  }
+
+  function isPro() {
+    const key = localStorage.getItem("prostuti_pro_key");
+    if (!key) return false;
+    const exp = Number(localStorage.getItem("prostuti_pro_expiry") || 0);
+    if (exp && Date.now() > exp) return false;
+    return true;
+  }
+
+  function getTrialDaysLeft() {
+    const elapsedMs = Date.now() - getTrialStart();
+    const elapsedDays = Math.floor(elapsedMs / (1000 * 60 * 60 * 24));
+    return Math.max(0, PROSTUTI_PAY.trialDays - elapsedDays);
+  }
+
+  function isSoftLocked() {
+    return !isPro() && getTrialDaysLeft() <= 0;
   }
 
   function injectStyles() {
@@ -50,6 +79,7 @@
       .pu-input { flex:1; background:#0f172a; border:1px solid #334155; color:#fff; border-radius:8px; padding:8px 10px; font-size:12px; }
       .pu-btn-act { background:#f59e0b; color:#0f172a; border:none; border-radius:8px; padding:8px 12px; font-size:12px; font-weight:700; cursor:pointer; }
       #pu-fab { position:fixed; right:14px; bottom:14px; z-index:9990; background:linear-gradient(135deg,#4f46e5,#7c3aed); color:#fff; border:none; border-radius:99px; padding:10px 16px; font-size:12px; font-weight:700; box-shadow:0 8px 24px rgba(79,70,229,.45); cursor:pointer; }
+      .pu-locked-tab { opacity:0.78; }
     `;
     document.head.appendChild(style);
   }
@@ -95,15 +125,48 @@
     `;
     document.body.appendChild(div);
 
-    // Floating Upgrade button (hidden if already Pro)
-    if (!localStorage.getItem("prostuti_pro_key")) {
+    // Floating Upgrade / Trial Countdown button (hidden if already Pro)
+    if (!isPro()) {
       const fab = document.createElement("button");
       fab.id = "pu-fab";
-      fab.textContent = "★ Upgrade Pro (₹99)";
+      const daysLeft = getTrialDaysLeft();
+      fab.textContent = daysLeft > 0 ? `★ Trial: ${daysLeft}d left` : "🔒 Upgrade Pro (₹99)";
       fab.onclick = () => window.ProstutiUpgrade.open();
       document.body.appendChild(fab);
     }
     renderPlans();
+  }
+
+  function applySoftLock() {
+    const nav = document.getElementById("main-tabs");
+    if (!nav) return;
+
+    // Mark locked tabs visually once the 15-day trial expires
+    if (isSoftLocked()) {
+      nav.querySelectorAll("button[data-tab]").forEach(btn => {
+        const tabId = btn.getAttribute("data-tab");
+        if (!PROSTUTI_PAY.freeTabs.includes(tabId) && !btn.dataset.puLocked) {
+          btn.dataset.puLocked = "1";
+          btn.classList.add("pu-locked-tab");
+          btn.textContent = "🔒 " + btn.textContent;
+        }
+      });
+    }
+
+    // Intercept clicks on locked tabs before app.js handles them
+    nav.addEventListener("click", (e) => {
+      if (!isSoftLocked()) return;
+      const btn = e.target.closest("button[data-tab]");
+      if (!btn) return;
+      const tabId = btn.getAttribute("data-tab");
+      if (!PROSTUTI_PAY.freeTabs.includes(tabId)) {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        window.ProstutiUpgrade.open(
+          "Your 15-day free trial has ended. Daily Sets & Current Affairs remain free—upgrade to unlock this section!"
+        );
+      }
+    }, true);
   }
 
   function renderPlans() {
@@ -128,6 +191,8 @@
   }
 
   window.ProstutiUpgrade = {
+    isPro,
+    getTrialDaysLeft,
     open(reason) {
       injectStyles();
       buildModal();
@@ -164,7 +229,9 @@
   };
 
   document.addEventListener("DOMContentLoaded", () => {
+    getTrialStart();
     injectStyles();
     buildModal();
+    applySoftLock();
   });
 })();
