@@ -1,0 +1,432 @@
+{
+  "date": "2026-12-29",
+  "generated_at_ist": "2026-12-29T22:27:50.082899+05:30",
+  "sets": [
+    {
+      "id": "daily-2026-12-29-polity-gk",
+      "type": "daily",
+      "date": "2026-12-29",
+      "exam": "WBCS / SSC",
+      "subject": "Indian Polity, Geography & Static GK",
+      "title": "Daily Indian Polity, Geography & Static GK (2026-12-29)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0.25,
+      "questions": [
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Which of the following constitutional amendments is known as the Mini Constitution of India?",
+          "q_bn": "ভারতের সংবিধেন্টের কোন সংশোধনীকে 'মিনি কনস্টিটিউশন' বা ক্ষুদ্র সংবিধান বলা হয়?",
+          "options_en": [
+            "42nd Amendment",
+            "44th Amendment",
+            "86th Amendment",
+            "73rd Amendment"
+          ],
+          "options_bn": [
+            "৪২তম সংশোধনী",
+            "৪৪তম সংশোধনী",
+            "৮৬তম সংশোধনী",
+            "৭৩তম সংশোধনী"
+          ],
+          "answer": 0,
+          "exp_en": "The 42nd Constitutional Amendment Act of 1976 is known as the Mini Constitution due to the large number of amendments made to various parts of the Constitution.",
+          "exp_bn": "সংবিধানের বিভিন্ন অংশে প্রচুর পরিবর্তনের কারণে ১৯৭৬ সালের ৪২তম সংবিধান সংশোধনী আইনকে 'মিনি কনস্টিটিউশন' বলা হয়।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "The Jog Falls, one of the highest waterfalls in India, is located on which river?",
+          "q_bn": "ভারতের অন্যতম উচ্চতম জলপ্রপাত জোগ জলপ্রপাত কোন নদীর উপর অবস্থিত?",
+          "options_en": [
+            "Sharavathi",
+            "Kaveri",
+            "Narmada",
+            "Mandovi"
+          ],
+          "options_bn": [
+            "শরাবতী",
+            "কাবেরী",
+            "নর্মদা",
+            "মান্ডোভি"
+          ],
+          "answer": 0,
+          "exp_en": "Jog Falls is created by the Sharavathi River in the state of Karnataka and is a major tourist attraction.",
+          "exp_bn": "জোগ জলপ্রপাতটি কর্ণাটক রাজ্যে শরাবতী নদীর দ্বারা গঠিত এবং এটি একটি প্রধান পর্যটন আকর্ষণ।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Who holds the power to promulgate ordinances under Article 123 of the Indian Constitution?",
+          "q_bn": "ভারতীয় সংবিধানের ১২৩ নম্বর ধারা অনুযায়ী অর্ডিন্যান্স বা অধ্যাদেশ জারির ক্ষমতা কার আছে?",
+          "options_en": [
+            "Prime Minister",
+            "President of India",
+            "Governor of a State",
+            "Chief Justice of India"
+          ],
+          "options_bn": [
+            "প্রধানমন্ত্রী",
+            "ভারতের রাষ্ট্রপতি",
+            "রাজ্যের রাজ্যপাল",
+            "ভারতের প্রধান বিচারপতি"
+          ],
+          "answer": 1,
+          "exp_en": "Under Article 123, the President of India is empowered to promulgate ordinances during the recess of Parliament.",
+          "exp_bn": "১২৩ নম্বর ধারা অনুযায়ী, সংসদের অধিবেশন বন্ধ থাকাকালীন ভারতের রাষ্ট্রপতি অধ্যাদেশ জারি করতে পারেন।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Which of the following passes connects Srinagar with Leh?",
+          "q_bn": "নিচের কোন গিরিপথটি শ্রীনগরকে লেহ-এর সাথে যুক্ত করে?",
+          "options_en": [
+            "Rohtang Pass",
+            "Nathu La",
+            "Zoji La",
+            "Shipki La"
+          ],
+          "options_bn": [
+            "রোহতাং পাস",
+            "নাথু লা",
+            "জোজি লা",
+            "শিপকি লা"
+          ],
+          "answer": 2,
+          "exp_en": "Zoji La is a high mountain pass in Ladakh, situated on the Srinagar-Leh highway in the Himalayan mountain range.",
+          "exp_bn": "জোজি লা হল লাদাখের একটি উচ্চ পাহাড়ি গিরিপথ, যা হিমালয় পর্বতমালায় শ্রীনগর-লেহ মহাসড়কে অবস্থিত।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "The concept of 'Single Citizenship' in the Indian Constitution is borrowed from the constitution of which country?",
+          "q_bn": "ভারতীয় সংবিধানের 'একক নাগরিকত্ব'-এর ধারণাটি কোন দেশের সংবিধান থেকে নেওয়া হয়েছে?",
+          "options_en": [
+            "USA",
+            "Britain (UK)",
+            "Canada",
+            "Australia"
+          ],
+          "options_bn": [
+            "মার্কিন যুক্তরাষ্ট্র",
+            "ব্রিটেন (ইউকে)",
+            "কানাডা",
+            "অস্ট্রেলিয়া"
+          ],
+          "answer": 1,
+          "exp_en": "India has a federal system but provides for Single Citizenship, a feature borrowed from the British Constitution.",
+          "exp_bn": "ভারতের যুক্তরাষ্ট্রীয় ব্যবস্থা থাকা সত্ত্বেও একক নাগরিকত্বের বিধান রয়েছে, যা ব্রিটিশ সংবিধান থেকে ধার করা হয়েছে।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Which of the following writs is issued by a higher court to a lower court or tribunal to prevent it from exceeding its jurisdiction?",
+          "q_bn": "নিম্ন আদালত বা ট্রাইব্যুনাল যাতে তাদের এখতিয়ারের বাইরে কাজ না করে, তার জন্য উচ্চ আদালত নিম্নলিখিত কোন রিটটি জারি করে?",
+          "options_en": [
+            "Habeas Corpus",
+            "Mandamus",
+            "Prohibition",
+            "Quo-Warranto"
+          ],
+          "options_bn": [
+            "হেবিয়াস কর্পাস",
+            "ম্যান্ডামাস",
+            "প্রহিবিশন বা প্রতিষেধ",
+            "কো-ওয়াররান্টো বা অধিকার পৃच्छा"
+          ],
+          "answer": 2,
+          "exp_en": "The writ of Prohibition is issued by a higher court to a lower court or tribunal to prevent them from exceeding their jurisdiction or usurping a jurisdiction they do not possess.",
+          "exp_bn": "প্রহিবিশন বা প্রতিষেধ রিটটি কোনো উচ্চ আদালত দ্বারা নিম্ন আদালত বা ট্রাইব্যুনালের প্রতি জারি করা হয়, যাতে তারা তাদের এখতিয়ারের বাইরে গিয়ে কাজ করা থেকে বিরত থাকে।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "The Tropic of Cancer passes through how many Indian states?",
+          "q_bn": "করকটক্রান্তি রেখা ভারতের কয়টি রাজ্যের ওপর দিয়ে গেছে?",
+          "options_en": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "options_bn": [
+            "৬",
+            "৭",
+            "৮",
+            "৯"
+          ],
+          "answer": 2,
+          "exp_en": "The Tropic of Cancer passes through 8 Indian states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram.",
+          "exp_bn": "করকটক্রান্তি রেখা ভারতের মোট ৮টি রাজ্যের ওপর দিয়ে গেছে—গুজরাট, রাজস্থান, মধ্যপ্রদেশ, ছত্তিশগড়, ঝাড়খণ্ড, পশ্চিমবঙ্গ, ত্রিপুরা এবং মিজোরাম।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Which article of the Indian Constitution provides for the establishment of a Finance Commission?",
+          "q_bn": "ভারতীয় সংবিধানের কোন ধারায় অর্থ কমিশন গঠনের সংস্থান রয়েছে?",
+          "options_en": [
+            "Article 263",
+            "Article 280",
+            "Article 315",
+            "Article 324"
+          ],
+          "options_bn": [
+            "অনুচ্ছেদ ২৬৩",
+            "অনুচ্ছেদ ২৮০",
+            "অনুচ্ছেদ ৩১৫",
+            "অনুচ্ছেদ ৩২৪"
+          ],
+          "answer": 1,
+          "exp_en": "Article 280 of the Indian Constitution provides for the President of India to constitute a Finance Commission every five years or at such earlier time as the President considers necessary.",
+          "exp_bn": "ভারতীয় সংবিধানের ২৮০ নম্বর অনুচ্ছেদ অনুযায়ী ভারতের রাষ্ট্রপতি প্রতি পাঁচ বছর অন্তর বা প্রয়োজন বোধ করলে তার আগেই একটি অর্থ কমিশন গঠন করতে পারেন।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Which hill range separates the Indo-Gangetic Plain from the Deccan Plateau?",
+          "q_bn": "কোন পর্বতমালা সিন্ধু-গঙ্গা সমভূমিকে ডেকান মালভূমি থেকে পৃথক করেছে?",
+          "options_en": [
+            "Aravalli",
+            "Vindhya",
+            "Satpura",
+            "Ajanta"
+          ],
+          "options_bn": [
+            "আরাবল্লী",
+            "বিন্ধ্য",
+            "সাতপুরা",
+            "অজন্তা"
+          ],
+          "answer": 1,
+          "exp_en": "The Vindhya mountain range runs across central India and geographically separates the northern Indo-Gangetic plain from the southern Deccan plateau.",
+          "exp_bn": "বিন্ধ্য পর্বতমালা মধ্য ভারতের মধ্য দিয়ে বিস্তৃত এবং ভৌগোলিকভাবে উত্তর ভারতের সিন্ধু-গঙ্গা সমভূমিকে দক্ষিণ ভারতের ডেকান মালভূমি থেকে পৃথক করেছে।"
+        },
+        {
+          "section": "Indian Polity, Geography & Static GK",
+          "q_en": "Who acts as the Chairman of the Rajya Sabha in the Parliament of India?",
+          "q_bn": "ভারতের সংসদের রাজ্যসভার চেয়ারম্যান হিসেবে কে দায়িত্ব পালন করেন?",
+          "options_en": [
+            "President of India",
+            "Prime Minister of India",
+            "Vice-President of India",
+            "Speaker of Lok Sabha"
+          ],
+          "options_bn": [
+            "ভারতের রাষ্ট্রপতি",
+            "ভারতের প্রধানমন্ত্রী",
+            "ভারতের উপরাষ্ট্রপতি",
+            "লোকসভার স্পিকার"
+          ],
+          "answer": 2,
+          "exp_en": "The Vice-President of India is the ex-officio Chairman of the Rajya Sabha, as per Article 64 and Article 89(1) of the Constitution.",
+          "exp_bn": "সংবিধানের ৬৪ এবং ৮৯(১) নম্বর অনুচ্ছেদ অনুযায়ী ভারতের উপরাষ্ট্রপতি পদাধিকার বলে রাজ্যসভার চেয়ারম্যান হন।"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-29-tet-pedagogy-evs",
+      "type": "daily",
+      "date": "2026-12-29",
+      "exam": "WB TET",
+      "subject": "Child Development, Pedagogy & Environmental Studies",
+      "title": "Daily Child Development, Pedagogy & Environmental Studies (2026-12-29)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0,
+      "questions": [
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "According to Jean Piaget, during which stage of cognitive development does a child develop abstract thinking and logical reasoning?",
+          "q_bn": "জিন পিয়াজের তত্ত্ব অনুযায়ী, শিশুদের জ্ঞানীয় বিকাশের কোন পর্যায়ে বিমূর্ত চিন্তা এবং যৌক্তিক যুক্তির বিকাশ ঘটে?",
+          "options_en": [
+            "Sensorimotor stage",
+            "Pre-operational stage",
+            "Concrete operational stage",
+            "Formal operational stage"
+          ],
+          "options_bn": [
+            "সংবেদী-সঞ্চালনমূলক স্তর",
+            "প্রাক-সক্রিয়তামূলক স্তর",
+            "মূর্তি-সক্রিয়তামূলক স্তর",
+            "যৌক্তিক সক্রিয়তা বা বিমূর্ত চিন্তার স্তর"
+          ],
+          "answer": 3,
+          "exp_en": "The formal operational stage (from 11-12 years to adulthood) is characterized by the ability to think abstractly and use logical reasoning.",
+          "exp_bn": "যৌক্তিক সক্রিয়তা বা বিমূর্ত চিন্তার স্তরে (১১-১২ বছর থেকে প্রাপ্তবয়স্ককাল) শিশুরা বিমূর্তভাবে চিন্তা করতে এবং যৌক্তিক যুক্তি প্রয়োগ করতে সক্ষম হয়।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Which of the following is considered a primary agent of socialization for a young child?",
+          "q_bn": "নিচের কোনটি একটি ছোট শিশুর ক্ষেত্রে প্রাথমিক সামাজিকীকরণের মাধ্যম হিসেবে বিবেচিত হয়?",
+          "options_en": [
+            "School",
+            "Family",
+            "Mass Media",
+            "Peer Group"
+          ],
+          "options_bn": [
+            "বিদ্যালয়",
+            "পরিবার",
+            "গণমাধ্যম",
+            "সহপাঠী দল"
+          ],
+          "answer": 1,
+          "exp_en": "Family is the primary agent of socialization as the child interacts closely with parents and siblings from birth.",
+          "exp_bn": "পরিবার হলো সামাজিকীকরণের প্রাথমিক মাধ্যম, কারণ শিশু জন্মের পর থেকেই বাবা-মা ও ভাইবোনদের সাথে সবচেয়ে বেশি মেলামেশা করে।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "What is the term used in inclusive education for adapting teaching methods to suit students with diverse learning needs?",
+          "q_bn": "অন্তর্ভুক্তি শিক্ষায় বিভিন্ন শিখন চাহিদাসম্পন্ন শিক্ষার্থীদের উপযোগী করার জন্য শিক্ষণ পদ্ধতিতে পরিবর্তন আনাকে কী বলা হয়?",
+          "options_en": [
+            "Standardized Curriculum",
+            "Differentiated Instruction",
+            "Segregation",
+            "Streaming"
+          ],
+          "options_bn": [
+            "মানসম্মত পাঠ্যক্রম",
+            "পার্থক্যমূলক বা বৈচিত্র্যময় নির্দেশদান",
+            "পৃথকীকরণ",
+            "শ্রেণিবিভাগ"
+          ],
+          "answer": 1,
+          "exp_en": "Differentiated instruction involves adapting teaching approaches and materials to match the diverse needs and abilities of all students.",
+          "exp_bn": "পার্থক্যমূলক বা বৈচিত্র্যময় নির্দেশদান হলো সমস্ত শিক্ষার্থীর বিভিন্ন চাহিদা ও ক্ষমতা অনুযায়ী শিক্ষণ পদ্ধতি এবং উপাদানগুলিকে মানিয়ে নেওয়া।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Which of the following greenhouse gases is primarily released from paddy fields and cattle?",
+          "q_bn": "নিচের কোন গ্রিনহাউস গ্যাসটি প্রধানত ধানক্ষেত এবং গবাদিপশু থেকে নির্গত হয়?",
+          "options_en": [
+            "Carbon Dioxide",
+            "Methane",
+            "Nitrous Oxide",
+            "CFC"
+          ],
+          "options_bn": [
+            "কার্বন ডাইঅক্সাইড",
+            "মিথেন",
+            "নাইট্রাস অক্সাইড",
+            "সিএফসি"
+          ],
+          "answer": 1,
+          "exp_en": "Methane is produced naturally through the anaerobic decomposition of organic matter in flooded paddy fields and by enteric fermentation in cattle.",
+          "exp_bn": "প্লাবিত ধানক্ষেতে জৈব পদার্থের অবাত পচনের ফলে এবং গবাদিপশুর পরিপাকতন্ত্রে মিথেন গ্যাস উৎপাদিত হয়।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "The Chipko Movement, aimed at forest conservation, originated in which of the following states?",
+          "q_bn": "বন সংরক্ষণের উদ্দেশ্যে শুরু হওয়া 'চিপকো আন্দোলন' নিচের কোন রাজ্যে প্রথম শুরু হয়েছিল?",
+          "options_en": [
+            "Kerala",
+            "Uttarakhand",
+            "Madhya Pradesh",
+            "Karnataka"
+          ],
+          "options_bn": [
+            "কেরল",
+            "উত্তরাখণ্ড",
+            "মধ্যপ্রদেশ",
+            "কর্নাটক"
+          ],
+          "answer": 1,
+          "exp_en": "The Chipko Movement originated in the early 1970s in the Himalayan region of Uttarakhand (then part of Uttar Pradesh) where villagers hugged trees to prevent them from being cut down.",
+          "exp_bn": "১৯৭০-এর দশকের গোড়ার দিকে উত্তরাখণ্ডের (তৎকালীন উত্তরপ্রদেশের অংশ) হিমালয় অঞ্চলে চিপকো আন্দোলন শুরু হয়, যেখানে গ্রামবাসীরা গাছ কাটার হাত থেকে রক্ষা করতে গাছগুলোকে জড়িয়ে ধরেছিলেন।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "According to Lawrence Kohlberg's theory of moral development, at which stage do individuals make moral decisions based on social laws, order, and fulfilling duties?",
+          "q_bn": "লরেন্স কোহলবার্বের নৈতিক বিকাশ তত্ত্ব অনুযায়ী, কোন স্তরে ব্যক্তি সামাজিক আইন, শৃঙ্খলা এবং কর্তব্য পালনের ওপর ভিত্তি করে নৈতিক সিদ্ধান্ত নেয়?",
+          "options_en": [
+            "Pre-conventional morality",
+            "Conventional morality",
+            "Post-conventional morality",
+            "Intuitive morality"
+          ],
+          "options_bn": [
+            "প্রাক-প্রথাগত নৈতিকতা",
+            "প্রথাগত নৈতিকতা",
+            "প্রথা-উত্তর নৈতিকতা",
+            "স্বজ্ঞাত নৈতিকতা"
+          ],
+          "answer": 1,
+          "exp_en": "Conventional morality, the second level in Kohlberg's theory, is characterized by an acceptance of society's conventions concerning right and wrong, including obeying laws and maintaining social order.",
+          "exp_bn": "কোহলবার্বের তত্ত্বের দ্বিতীয় স্তরটি হলো প্রথাগত নৈতিকতা, যা সমাজ নির্ধারিত নিয়মকানুন, আইন অমান্য না করা এবং সামাজিক শৃঙ্খলা বজায় রাখার ওপর গুরুত্ব দেয়।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Which of the following refers to the assessment that is conducted continuously throughout the instructional process to monitor student learning and provide ongoing feedback?",
+          "q_bn": "শিক্ষণ প্রক্রিয়ার সময় শিক্ষার্থীর শিখন অগ্রগতি পর্যবেক্ষণ করতে এবং ক্রমাগত মতামত প্রদান করতে যে মূল্যায়ন ক্রমাগতভাবে করা হয়, তাকে কী বলে?",
+          "options_en": [
+            "Summative Assessment",
+            "Placement Assessment",
+            "Formative Assessment",
+            "Norm-referenced Assessment"
+          ],
+          "options_bn": [
+            "সাজ্বাতিক মূল্যায়ন (Summative Assessment)",
+            "স্থাননির্ধারক মূল্যায়ন (Placement Assessment)",
+            "গঠনমূলক মূল্যায়ন (Formative Assessment)",
+            "নর্ম-ভিত্তিক মূল্যায়ন (Norm-referenced Assessment)"
+          ],
+          "answer": 2,
+          "exp_en": "Formative assessment is an ongoing process used by teachers to gather feedback and modify teaching methods while learning is taking place.",
+          "exp_bn": "গঠনমূলক মূল্যায়ন হলো শিক্ষণ চলাকালীন শিক্ষক ও শিক্ষার্থীদের ক্রমাগত প্রতিক্রিয়া প্রদানের মাধ্যমে শিখন মান উন্নয়নের একটি চলমান প্রক্রিয়া।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Which of the following protocol or convention is primarily associated with the protection of the ozone layer?",
+          "q_bn": "নিচের কোন প্রোটোকল বা সম্মেলনটি প্রধানত ওজোন স্তর সংরক্ষণের সাথে যুক্ত?",
+          "options_en": [
+            "Kyoto Protocol",
+            "Montreal Protocol",
+            "Paris Agreement",
+            "Ramsar Convention"
+          ],
+          "options_bn": [
+            "কিয়োটো প্রোটোকল",
+            "মন্ট্রিল প্রোটোকল",
+            "প্যারিস চুক্তি",
+            "রামসার কনভেনশন"
+          ],
+          "answer": 1,
+          "exp_en": "The Montreal Protocol is an international treaty designed to protect the ozone layer by phasing out the production of numerous substances that are responsible for ozone depletion.",
+          "exp_bn": "মন্ট্রিল প্রোটোকল হলো ওজোন স্তর ক্ষয়কারী পদার্থগুলির উৎপাদন ও ব্যবহার হ্রাসের মাধ্যমে ওজোন স্তর সংরক্ষণের উদ্দেশ্যে গৃহীত একটি আন্তর্জাতিক চুক্তি।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Which of the following is considered an endemic species of flora in the Western Ghats of India?",
+          "q_bn": "ভারতের পশ্চিমঘাট পর্বতমালায় উদ্ভিদের মধ্যে নিচের কোনটি স্থানিক বা এন্ডেমিক প্রজাতি হিসেবে বিবেচিত হয়?",
+          "options_en": [
+            "Banyan tree",
+            "Nilgiri Tahr",
+            "Malabar Civet",
+            "Dipterocarpus indicus"
+          ],
+          "options_bn": [
+            "বট গাছ",
+            "নিলগিরি তাহার",
+            "মালাবার সিভেট",
+            "ডিপটেরোকাপ্পাস ইন্ডিকাস"
+          ],
+          "answer": 3,
+          "exp_en": "Dipterocarpus indicus is a large canopy tree species endemic to the evergreen forests of the Western Ghats.",
+          "exp_bn": "ডিপটেরোকাপ্পাস ইন্ডিকাস হলো পশ্চিমঘাট পর্বতমালার চিরহরিৎ বনাঞ্চলের একটি স্থানীয় বা এন্ডেমিক বৃক্ষ প্রজাতি।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "According to Lev Vygotsky's socio-cultural theory, what does the term 'Scaffolding' imply in an educational context?",
+          "q_bn": "লেভ ভাইগটস্কির সমাজ-সাংস্কৃতিক তত্ত্ব অনুযায়ী, শিক্ষাগত প্রেক্ষাপটে 'স্ক্যাফোল্ডিং' (Scaffolding) বা ভাররক্ষণ বলতে কী বোঝায়?",
+          "options_en": [
+            "Permanent support provided by the teacher throughout life",
+            "Temporary support given by a more knowledgeable person to help a learner achieve a goal",
+            "Punishment given to students for incorrect answers",
+            "Complete removal of teacher guidance during problem solving"
+          ],
+          "options_bn": [
+            "শিক্ষক কর্তৃক সারা জীবন ধরে প্রদত্ত স্থায়ী সহায়তা",
+            "শিক্ষার্থীকে লক্ষ্য অর্জনে সহায়তা করার জন্য অধিক জ্ঞানসম্পন্ন ব্যক্তি কর্তৃক প্রদত্ত অস্থায়ী সাহায্য",
+            "ভুল উত্তরের জন্য শিক্ষার্থীদের শাস্তি প্রদান",
+            "সমস্যা সমাধানের সময় শিক্ষকের নির্দেশনার সম্পূর্ণ অপসারণ"
+          ],
+          "answer": 1,
+          "exp_en": "Scaffolding refers to the temporary guidance or support given by a teacher, parent, or more knowledgeable peer to a student during the learning process, which is gradually phased out as the student becomes independent.",
+          "exp_bn": "স্ক্যাফোল্ডিং বা ভাররক্ষণ হলো শিখন প্রক্রিয়ায় শিক্ষক বা কোনো দক্ষ সহপাঠী কর্তৃক প্রদত্ত অস্থায়ী সাহায্য, যা শিক্ষার্থী নিজে কাজ করতে সক্ষম হলে ধীরে ধীরে তুলে নেওয়া হয়।"
+        }
+      ]
+    }
+  ]
+}
