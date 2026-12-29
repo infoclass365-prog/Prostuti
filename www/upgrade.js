@@ -4,8 +4,9 @@
     upiId: "9002299380@slc",
     payeeName: "Prostuti Exam App",
     whatsappNumber: "917602326667",
+    secretSalt: "PROSTUTI-2027-SECRET-99", // <-- Keep this identical in admin-keygen.html
     trialDays: 15,
-    freeTabs: ["daily", "ca"], // Always free even after trial ends
+    freeTabs: ["daily", "ca"],
     plans: [
       { id: "sprint3m", name: "3-Month Exam Sprint", bn: "৩ মাসের প্যাক", price: 99, badge: "Starter", days: 90 },
       { id: "annual1y", name: "1-Year Annual Pass", bn: "১ বছরের ফুল প্যাক", price: 249, badge: "Best Value", days: 365 },
@@ -13,7 +14,7 @@
     ]
   };
 
-  let selectedPlan = PROSTUTI_PAY.plans[1]; // Default to ₹249 Annual Pass
+  let selectedPlan = PROSTUTI_PAY.plans[1];
 
   function getDeviceId() {
     let id = localStorage.getItem("prostuti_device_id");
@@ -22,6 +23,13 @@
       localStorage.setItem("prostuti_device_id", id);
     }
     return id;
+  }
+
+  async function computeSig(deviceId, expiryStr) {
+    const raw = `${deviceId}|${expiryStr}|${PROSTUTI_PAY.secretSalt}`;
+    const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(raw));
+    const hex = Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("").toUpperCase();
+    return hex.slice(0, 8);
   }
 
   function getTrialStart() {
@@ -35,10 +43,9 @@
 
   function isPro() {
     const key = localStorage.getItem("prostuti_pro_key");
-    if (!key) return false;
     const exp = Number(localStorage.getItem("prostuti_pro_expiry") || 0);
-    if (exp && Date.now() > exp) return false;
-    return true;
+    if (!key || !exp) return false;
+    return Date.now() <= exp;
   }
 
   function getTrialDaysLeft() {
@@ -116,7 +123,7 @@
         <div class="pu-box">
           <div style="color:#94a3b8;">Already have an Activation Key?</div>
           <div class="pu-key-row">
-            <input id="pu-key-input" class="pu-input" placeholder="Paste key (e.g. PR-2027-...)" />
+            <input id="pu-key-input" class="pu-input" placeholder="PR-20271231-A1B2C3D4" />
             <button class="pu-btn-act" onclick="window.ProstutiUpgrade.activate()">Activate</button>
           </div>
           <div id="pu-msg" style="margin-top:6px;font-size:11px;"></div>
@@ -125,7 +132,6 @@
     `;
     document.body.appendChild(div);
 
-    // Floating Upgrade / Trial Countdown button (hidden if already Pro)
     if (!isPro()) {
       const fab = document.createElement("button");
       fab.id = "pu-fab";
@@ -141,7 +147,6 @@
     const nav = document.getElementById("main-tabs");
     if (!nav) return;
 
-    // Mark locked tabs visually once the 15-day trial expires
     if (isSoftLocked()) {
       nav.querySelectorAll("button[data-tab]").forEach(btn => {
         const tabId = btn.getAttribute("data-tab");
@@ -153,7 +158,6 @@
       });
     }
 
-    // Intercept clicks on locked tabs before app.js handles them
     nav.addEventListener("click", (e) => {
       if (!isSoftLocked()) return;
       const btn = e.target.closest("button[data-tab]");
@@ -212,18 +216,41 @@
       navigator.clipboard?.writeText(PROSTUTI_PAY.upiId);
       alert("UPI ID copied: " + PROSTUTI_PAY.upiId);
     },
-    activate() {
-      const key = (document.getElementById("pu-key-input").value || "").trim().toUpperCase();
+    async activate() {
+      const raw = (document.getElementById("pu-key-input").value || "").trim().toUpperCase();
       const msg = document.getElementById("pu-msg");
-      // Step 5 will upgrade this to signed key verification
-      if (!key.startsWith("PR-") || key.length < 10) {
+      const parts = raw.split("-");
+      if (parts.length !== 3 || parts[0] !== "PR" || !/^\d{8}$/.test(parts[1])) {
         msg.style.color = "#fb7185";
-        msg.textContent = "Invalid key format. Please check your WhatsApp message.";
+        msg.textContent = "Invalid key format. Expected: PR-YYYYMMDD-XXXXXXXX";
         return;
       }
-      localStorage.setItem("prostuti_pro_key", key);
+
+      const expiryStr = parts[1];
+      const providedSig = parts[2];
+      const expectedSig = await computeSig(getDeviceId(), expiryStr);
+
+      if (providedSig !== expectedSig) {
+        msg.style.color = "#fb7185";
+        msg.textContent = "Key does not match this Device ID. Check with support.";
+        return;
+      }
+
+      const y = Number(expiryStr.slice(0, 4));
+      const m = Number(expiryStr.slice(4, 6)) - 1;
+      const d = Number(expiryStr.slice(6, 8));
+      const expTs = new Date(y, m, d, 23, 59, 59).getTime();
+
+      if (Date.now() > expTs) {
+        msg.style.color = "#fb7185";
+        msg.textContent = "This activation key has already expired.";
+        return;
+      }
+
+      localStorage.setItem("prostuti_pro_key", raw);
+      localStorage.setItem("prostuti_pro_expiry", String(expTs));
       msg.style.color = "#34d399";
-      msg.textContent = "Pro Activated! Reloading...";
+      msg.textContent = `Pro Activated until ${expiryStr.slice(6,8)}/${expiryStr.slice(4,6)}/${expiryStr.slice(0,4)}! Reloading...`;
       setTimeout(() => location.reload(), 900);
     }
   };
