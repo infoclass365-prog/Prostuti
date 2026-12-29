@@ -30,29 +30,36 @@ INDEX_FILE = DATA_DIR / "index.json"
 
 DAILY_SUBJECTS = [
     {
+        "slug": "wbp-police-2027",
+        "exam": "WB Police / Jail Warder 2027",
+        "subject": "WB GK, Reasoning & General Awareness (WBP 2027)",
+        "count": 10,
+        "negativeMark": 0.25,
+    },
+    {
         "slug": "history-inm",
-        "exam": "WBPSC / SSC",
+        "exam": "WBPSC Clerkship / WBCS 2027",
         "subject": "History & Indian National Movement",
         "count": 10,
         "negativeMark": 0.25,
     },
     {
         "slug": "general-science",
-        "exam": "Rail / SSC / PSC",
+        "exam": "Rail / SSC GD 2027",
         "subject": "General Science (Physics, Chemistry, Biology)",
         "count": 10,
         "negativeMark": 0.33,
     },
     {
         "slug": "polity-gk",
-        "exam": "WBCS / SSC",
-        "subject": "Indian Polity, Geography & Static GK",
+        "exam": "WBCS / SSC 2027",
+        "subject": "Indian Polity, WB Geography & Static GK",
         "count": 10,
         "negativeMark": 0.25,
     },
     {
         "slug": "tet-pedagogy-evs",
-        "exam": "WB TET",
+        "exam": "WB TET 2027",
         "subject": "Child Development, Pedagogy & Environmental Studies",
         "count": 10,
         "negativeMark": 0,
@@ -93,7 +100,7 @@ def call_gemini_batch(exam: str, subject: str, count: int, avoid_list: list[str]
         avoid_block = "\nAvoid repeating these recent questions:\n- " + "\n- ".join(avoid_list[-20:])
 
     prompt = f"""
-You are an expert competitive exam question setter for Indian government exams (WBPSC, WBCS, SSC, Railway RRB, WB Primary TET).
+You are an expert competitive exam question setter for Indian government exams (WB Police, WBPSC, WBCS, SSC, Railway RRB, WB Primary TET).
 
 Generate EXACTLY {count} factually accurate, exam-standard Multiple Choice Questions (MCQs).
 - Target Exam: {exam}
