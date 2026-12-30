@@ -108,7 +108,10 @@ jobs:
         env:
           KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
         run: |
-          echo "$KEYSTORE_B64" | base64 --decode > android/app/prostuti-release.jks
+          mkdir -p android/app
+          echo "$KEYSTORE_B64" | tr -d '[:space:]' | base64 --decode > android/app/prostuti-release.jks
+          ls -lh android/app/prostuti-release.jks
+          test -s android/app/prostuti-release.jks
 
       - name: Build Signed Release APK & Play Store AAB
         working-directory: android
@@ -118,8 +121,9 @@ jobs:
           KEY_PASS: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
           chmod +x gradlew
+          KEYSTORE_PATH="$PWD/app/prostuti-release.jks"
           ./gradlew assembleRelease bundleRelease \
-            -Pandroid.injected.signing.store.file=prostuti-release.jks \
+            -Pandroid.injected.signing.store.file="$KEYSTORE_PATH" \
             -Pandroid.injected.signing.store.password="$STORE_PASS" \
             -Pandroid.injected.signing.key.alias="$KEY_ALIAS" \
             -Pandroid.injected.signing.key.password="$KEY_PASS"
