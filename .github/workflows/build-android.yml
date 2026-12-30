@@ -40,6 +40,15 @@ jobs:
             npx cap add android
           fi
 
+      - name: Generate Android icons
+        run: |
+          if [ -f "resources/icon.png" ]; then
+            npx capacitor-assets generate --android --iconBackgroundColor "#0f172a"
+          fi
+
+      - name: Sync Capacitor Android
+        run: npx cap sync android
+
       - name: Inject & Verify AdMob App ID in AndroidManifest.xml
         env:
           ADMOB_APP_ID: "ca-app-pub-3213136264694731~2229056868"
@@ -90,15 +99,6 @@ jobs:
           print("Injected and verified AdMob App ID:", app_id)
           EOF
 
-      - name: Generate Android icons
-        run: |
-          if [ -f "resources/icon.png" ]; then
-            npx capacitor-assets generate --android --iconBackgroundColor "#0f172a"
-          fi
-
-      - name: Sync Capacitor Android
-        run: npx cap sync android
-
       - name: Decode Release Keystore
         env:
           KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
@@ -119,11 +119,37 @@ jobs:
             -Pandroid.injected.signing.key.alias="$KEY_ALIAS" \
             -Pandroid.injected.signing.key.password="$KEY_PASS"
 
-      - name: Verify AdMob App ID in Merged Release Manifest
+      - name: Verify AdMob App ID Inside Built APK & AAB
+        env:
+          ADMOB_APP_ID: "ca-app-pub-3213136264694731~2229056868"
         run: |
-          grep -R "ca-app-pub-3213136264694731~2229056868" android/app/build/intermediates/merged_manifests/release/ \
-            || (echo "ERROR: Live AdMob App ID missing from merged release manifest!" && exit 1)
-          echo "Merged release manifest verified OK."
+          find android/app/src -name "AndroidManifest.xml" -print
+          python3 - <<'EOF'
+          import glob, os, re, zipfile
+
+          expected = os.environ["ADMOB_APP_ID"].strip()
+          targets = [
+              (p, "AndroidManifest.xml")
+              for p in glob.glob("android/app/build/outputs/apk/release/*.apk")
+          ] + [
+              (p, "base/manifest/AndroidManifest.xml")
+              for p in glob.glob("android/app/build/outputs/bundle/release/*.aab")
+          ]
+          assert targets, "No release APK or AAB found!"
+          for path, entry in targets:
+              with zipfile.ZipFile(path) as z:
+                  b = z.read(entry)
+              txt = (
+                  b.decode("utf-16le", errors="ignore")
+                  + "\n"
+                  + b[1:].decode("utf-16le", errors="ignore")
+                  + "\n"
+                  + b.decode("utf-8", errors="ignore")
+              )
+              ids = sorted(set(re.findall(r"ca-app-pub-\d+~\d+", txt)))
+              print(f"{path} -> App IDs: {ids}")
+              assert expected in txt, f"MISSING {expected} inside {path}!"
+          EOF
 
       - name: Upload Signed Release APK
         uses: actions/upload-artifact@v4
