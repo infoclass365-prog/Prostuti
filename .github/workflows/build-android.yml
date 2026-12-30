@@ -42,7 +42,7 @@ jobs:
 
       - name: Inject AdMob App ID into AndroidManifest.xml
         env:
-          ADMOB_APP_ID: ${{ secrets.ADMOB_APP_ID || 'ca-app-pub-3940256099942544~3347511713' }}
+          ADMOB_APP_ID: "ca-app-pub-3213136264694731~2229056868"
         run: |
           python3 -c '
           import os
