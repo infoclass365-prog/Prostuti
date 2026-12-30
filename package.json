@@ -1,6 +1,6 @@
 {
   "name": "prostuti-mcq-app",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Prostuti - Bilingual Competitive Exam MCQ and Mock Test App",
   "author": "infoclass365-prog",
   "main": "electron-main.js",
@@ -10,6 +10,7 @@
     "build:win": "electron-builder --win nsis msi appx --x64 --publish never"
   },
   "dependencies": {
+    "@capacitor-community/admob": "^6.0.0",
     "@capacitor/android": "^6.1.2",
     "@capacitor/core": "^6.1.2"
   },
