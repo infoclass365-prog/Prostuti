@@ -9,6 +9,11 @@ on:
       - "resources/**"
       - "package.json"
       - "capacitor.config.json"
+      - ".github/workflows/build-android.yml"
+
+permissions:
+  contents: read
+  actions: write
 
 jobs:
   build-android:
@@ -151,14 +156,64 @@ jobs:
               assert expected in txt, f"MISSING {expected} inside {path}!"
           EOF
 
+      - name: Delete previous Prostuti artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'EOF'
+          import json, os, urllib.request
+
+          targets = {"Prostuti-Release-APK", "Prostuti-PlayStore-AAB"}
+          repo = os.environ["REPO"]
+          token = os.environ["GH_TOKEN"]
+          page = 1
+
+          while True:
+              url = f"https://api.github.com/repos/{repo}/actions/artifacts?per_page=100&page={page}"
+              req = urllib.request.Request(
+                  url,
+                  headers={
+                      "Authorization": f"Bearer {token}",
+                      "Accept": "application/vnd.github+json",
+                  },
+              )
+              with urllib.request.urlopen(req) as resp:
+                  data = json.loads(resp.read().decode("utf-8"))
+
+              artifacts = data.get("artifacts", [])
+              if not artifacts:
+                  break
+
+              for art in artifacts:
+                  if art.get("name") in targets and not art.get("expired"):
+                      art_id = art["id"]
+                      del_req = urllib.request.Request(
+                          f"https://api.github.com/repos/{repo}/actions/artifacts/{art_id}",
+                          method="DELETE",
+                          headers={
+                              "Authorization": f"Bearer {token}",
+                              "Accept": "application/vnd.github+json",
+                          },
+                      )
+                      urllib.request.urlopen(del_req)
+                      print(f"Deleted old artifact: {art['name']} (id={art_id})")
+
+              if len(artifacts) < 100:
+                  break
+              page += 1
+          EOF
+
       - name: Upload Signed Release APK
         uses: actions/upload-artifact@v4
         with:
           name: Prostuti-Release-APK
           path: android/app/build/outputs/apk/release/*.apk
+          retention-days: 7
 
       - name: Upload Signed Play Store AAB
         uses: actions/upload-artifact@v4
         with:
           name: Prostuti-PlayStore-AAB
           path: android/app/build/outputs/bundle/release/*.aab
+          retention-days: 7
