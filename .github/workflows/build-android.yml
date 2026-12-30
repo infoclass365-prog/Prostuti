@@ -40,23 +40,55 @@ jobs:
             npx cap add android
           fi
 
-      - name: Inject AdMob App ID into AndroidManifest.xml
+      - name: Inject & Verify AdMob App ID in AndroidManifest.xml
         env:
           ADMOB_APP_ID: "ca-app-pub-3213136264694731~2229056868"
         run: |
-          python3 -c '
-          import os
+          python3 - <<'EOF'
+          import os, re, xml.etree.ElementTree as ET
+
           p = "android/app/src/main/AndroidManifest.xml"
           app_id = os.environ["ADMOB_APP_ID"].strip()
           txt = open(p, encoding="utf-8").read()
-          meta = f"""        <meta-data
-                      android:name="com.google.android.gms.ads.APPLICATION_ID"
-                      android:value="{app_id}"/>"""
-          if "com.google.android.gms.ads.APPLICATION_ID" not in txt:
-              txt = txt.replace("</application>", meta + "\n    </application>", 1)
-              open(p, "w", encoding="utf-8").write(txt)
-              print("Injected AdMob App ID successfully.")
-          '
+          ns = "{http://schemas.android.com/apk/res/android}"
+
+          parts = re.split(r'(<!--.*?-->)', txt, flags=re.S)
+          tag_re = re.compile(
+              r'\s*<meta-data\b[^>]*android:name\s*=\s*["\']com\.google\.android\.gms\.ads\.APPLICATION_ID["\'][^>]*(?:/>|>\s*</meta-data>)',
+              flags=re.S,
+          )
+          for i in range(0, len(parts), 2):
+              parts[i] = tag_re.sub('', parts[i])
+          cleaned = ''.join(parts)
+
+          meta = (
+              '\n        <meta-data\n'
+              '            android:name="com.google.android.gms.ads.APPLICATION_ID"\n'
+              f'            android:value="{app_id}" />\n    '
+          )
+          parts2 = re.split(r'(<!--.*?-->)', cleaned, flags=re.S)
+          inserted = False
+          for i in range(len(parts2) - 1, -1, -1):
+              if i % 2 == 0 and '</application>' in parts2[i]:
+                  idx = parts2[i].rfind('</application>')
+                  parts2[i] = parts2[i][:idx] + meta + parts2[i][idx:]
+                  inserted = True
+                  break
+          assert inserted, "Could not find uncommented </application> tag!"
+          out = ''.join(parts2)
+
+          root = ET.fromstring(out)
+          app_el = root.find('application')
+          assert app_el is not None, "Missing <application> element!"
+          vals = [
+              el.attrib.get(ns + 'value')
+              for el in app_el.findall('meta-data')
+              if el.attrib.get(ns + 'name') == 'com.google.android.gms.ads.APPLICATION_ID'
+          ]
+          assert vals == [app_id], f"Expected [{app_id}], got {vals}"
+          open(p, "w", encoding="utf-8").write(out)
+          print("Injected and verified AdMob App ID:", app_id)
+          EOF
 
       - name: Generate Android icons
         run: |
@@ -86,6 +118,12 @@ jobs:
             -Pandroid.injected.signing.store.password="$STORE_PASS" \
             -Pandroid.injected.signing.key.alias="$KEY_ALIAS" \
             -Pandroid.injected.signing.key.password="$KEY_PASS"
+
+      - name: Verify AdMob App ID in Merged Release Manifest
+        run: |
+          grep -R "ca-app-pub-3213136264694731~2229056868" android/app/build/intermediates/merged_manifests/release/ \
+            || (echo "ERROR: Live AdMob App ID missing from merged release manifest!" && exit 1)
+          echo "Merged release manifest verified OK."
 
       - name: Upload Signed Release APK
         uses: actions/upload-artifact@v4
