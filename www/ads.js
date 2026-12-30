@@ -1,7 +1,7 @@
 (function () {
   // === ADMOB CONFIGURATION ===
   const ADMOB_CONFIG = {
-    useTestAds: true, // Change to false right before Play Store release
+    useTestAds: false, // Live production ads enabled for Google Play release
     testBannerId: "ca-app-pub-3940256099942544/6300978111",
     prodBannerId: "ca-app-pub-3213136264694731/3017669555"
   };
