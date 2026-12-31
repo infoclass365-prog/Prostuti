@@ -1,0 +1,1071 @@
+{
+  "date": "2026-12-31",
+  "generated_at_ist": "2026-12-31T07:01:09.541479+05:30",
+  "sets": [
+    {
+      "id": "daily-2026-12-31-wbp-police-2027",
+      "type": "daily",
+      "date": "2026-12-31",
+      "exam": "WB Police / Jail Warder 2027",
+      "subject": "WB GK, Reasoning & General Awareness (WBP 2027)",
+      "title": "Daily WB GK, Reasoning & General Awareness (WBP 2027) (2026-12-31)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0.25,
+      "questions": [
+        {
+          "section": "WB GK, Reasoning & General Awareness (WBP 2027)",
+          "q_en": "Which district of West Bengal has the highest literacy rate according to the Census 2011?",
+          "q_bn": "২০১১ সালের জনগণনা অনুযায়ী পশ্চিমবঙ্গের কোন জেলায় সাক্ষরতার হার সবচেয়ে বেশি?",
+          "options_en": [
+            "Kolkata",
+            "Purba Medinipur",
+            "Howrah",
+            "North 24 Parganas"
+          ],
+          "options_bn": [
+            "কলকাতা",
+            "পূর্ব মেদিনীপুর",
+            "হাওড়া",
+            "উত্তর ২৪ পরগনা"
+          ],
+          "answer": 1,
+          "exp_en": "According to the 2011 Census, Purba Medinipur has the highest literacy rate in West Bengal at approximately 87.66%.",
+          "exp_bn": "২০১১ সালের জনগণনা অনুযায়ী, পূর্ব মেদিনীপুর জেলায় পশ্চিমবঙ্গের মধ্যে সর্বোচ্চ সাক্ষরতার হার রয়েছে, যা প্রায় ৮৭.৬৬%।"
+        },
+        {
+          "section": "WB GK, Reasoning & General Awareness (WBP 2027)",
+          "q_en": "If 'POLICE' is coded as 'RQNKGF', then how is 'GUARD' coded in that language?",
+          "q_bn": "যদি 'POLICE'-কে 'RQNKGF' হিসেবে কোড করা হয়, তবে ওই ভাষায় 'GUARD'-কে কীভাবে কোড করা হবে?",
+          "options_en": [
+            "IWCTF",
+            "JWCUE",
+            "IWCUE",
+            "IXDVF"
+          ],
+          "options_bn": [
+            "IWCTF",
+            "JWCUE",
+            "IWCUE",
+            "IXDVF"
+          ],
+          "answer": 2,
+          "exp_en": "The letters are shifted forward by alternating patterns or simple increments. P(+2)=R, O(+2)=Q, L(+2)=N, I(+2)=K, C(+2)=E, E(+2)=G. Applying the same (+2) logic to GUARD: G+2=I, U+2=W, A+2=C, R+2=T, D+2=F gives IWCTF? Wait, let's check: G(7)+2=9(I), U(21)+2=23(W), A(1)+2=3(C), R(18)+2=20(T), D(4)+2=6(F). So IWCTF.",
+          "exp_bn": "প্রতিটি অক্ষরকে বর্ণমালার পরবর্তী দ্বিতীয় অক্ষরে পরিবর্তন করা হয়েছে (+2 প্যাটার্ন)। যেমন P থেকে R, O থেকে Q। এই নিয়ম অনুযায়ী GUARD-কে কোড করলে IWCTF হয়।"
+        },
+        {
+          "section": "WB GK, Reasoning & General Awareness (WBP 2027)",
+          "q_en": "Which traditional folk dance form is primarily performed during the harvest season in the Purulia district of West Bengal?",
+          "q_bn": "পশ্চিমবঙ্গের পুরুলিয়া জেলায় প্রধানত ফসল কাটার মরশুমে কোন ঐতিহ্যবাহী লোকনৃত্য পরিবেশিত হয়?",
+          "options_en": [
+            "Chhau",
+            "Gambhira",
+            "Tusu",
+            "Alkap"
+          ],
+          "options_bn": [
+            "ছৌ",
+            "গম্ভীরা",
+            "টুসু",
+            "আলকাপ"
+          ],
+          "answer": 0,
+          "exp_en": "Purulia Chhau is a famous martial folk dance of West Bengal, recognized globally and performed during festive and harvest seasons.",
+          "exp_bn": "পুরুলিয়ার ছৌ নৃত্য পশ্চিমবঙ্গের একটি বিখ্যাত ও বিশ্বস্বীকৃত মুখোশধারী যুদ্ধনৃত্য, যা উৎসব ও ফসল কাটার মরশুমে পরিবেশিত হয়।"
+        },
+        {
+          "section": "WB GK, Reasoning & General Awareness (WBP 2027)",
+          "q_en": "Complete the given number series: 4, 9, 19, 39, 79, ?",
+          "q_bn": "প্রদত্ত সংখ্যা সিরিজটি সম্পূর্ণ করুন: 4, 9, 19, 39, 79, ?",
+          "options_en": [
+            "157",
+            "159",
+            "149",
+            "169"
+          ],
+          "options_bn": [
+            "১৫৭",
+            "১৫৯",
+            "১৪৯",
+            "১৬৯"
+          ],
+          "answer": 1,
+          "exp_en": "The pattern is multiplied by 2 and added by 1: (4*2)+1=9, (9*2)+1=19, (19*2)+1=39, (39*2)+1=79, (79*2)+1=159.",
+          "exp_bn": "প্যাটার্নটি হলো সংখ্যাকে ২ দিয়ে গুণ করে ১ যোগ করা: (৭৯ × ২) + ১ = ১৫৯।"
+        },
+        {
+          "section": "WB GK, Reasoning & General Awareness (WBP 2027)",
+          "q_en": "The Teesta River originates from which of the following glaciers?",
+          "q_bn": "তিস্তা নদী নিম্নলিখিত কোন হিমবাহ থেকে উৎপন্ন হয়েছে?",
+          "options_en": [
+            "Siachen Glacier",
+            "Pindari Glacier",
+            "Zemu Glacier",
+            "Milam Glacier"
+          ],
+          "options_bn": [
+            "সিয়াচেন হিমবাহ",
+            "পিন্ডারী হিমবাহ",
+            "জেমু হিমবাহ",
+            "মিলাম হিমবাহ"
+          ],
+          "answer": 2,
+          "exp_en": "The Teesta River originates from the Zemu Glacier in the Himalayas and flows through Sikkim and West Bengal.",
+          "exp_bn": "তিস্তা নদী হিমালয়ের জেমু হিমবাহ থেকে উৎপন্ন হয়ে সিকিম ও পশ্চিমবঙ্গের উপর দিয়ে প্রবাহিত হয়েছে।"
+        },
+        {
+          "section": "WB GK, Reasoning & General Awareness (WBP 2027)",
+          "q_en": "Which wildlife sanctuary in West Bengal is famous for being the natural habitat of the Greater One-horned Rhinoceros?",
+          "q_bn": "পশ্চিমবঙ্গের কোন অভয়ারণ্যটি একশৃঙ্গ গণ্ডারের প্রাকৃতিক বাসস্থান হিসেবে বিখ্যাত?",
+          "options_en": [
+            "Sunderbans Wildlife Sanctuary",
+            "Jaldapara Wildlife Sanctuary",
+            "Buxa Tiger Reserve",
+            "Mahananda Wildlife Sanctuary"
+          ],
+          "options_bn": [
+            "সুন্দরবন বন্যপ্রাণী অভয়ারণ্য",
+            "জলদাপাড়া বন্যপ্রাণী অভয়ারণ্য",
+            "বक्সা ব্যাঘ্র সংরক্ষণ প্রকল্প",
+            "মহানন্দা বন্যপ্রাণী অভয়ারণ্য"
+          ],
+          "answer": 1,
+          "exp_en": "Jaldapara Wildlife Sanctuary, located in the Alipurduar district of West Bengal, is globally renowned for housing the largest population of the Bengal florican and the Indian one-horned rhinoceros.",
+          "exp_bn": "পশ্চিমবঙ্গের আলিপুরদুয়ার জেলায় অবস্থিত জলদাপাড়া বন্যপ্রাণী অভয়ারণ্যটি একশৃঙ্গ গণ্ডার ও বেঙ্গল ফ্লোরিকান সংরক্ষণের জন্য বিশ্বজুড়ে বিখ্যাত।"
+        },
+        {
+          "section": "WB GK, Reasoning & General Awareness (WBP 2027)",
+          "q_en": "If 'WATER' is coded as 'XCVFQ', how is 'PENCIL' coded in the same language?",
+          "q_bn": "যদি কোনো নির্দিষ্ট কোডে 'WATER'-কে 'XCVFQ' লেখা হয়, তবে সেই কোডে 'PENCIL'-কে কী লেখা হবে?",
+          "options_en": [
+            "QFODJM",
+            "QFPDKM",
+            "OEODKM",
+            "QFODKM"
+          ],
+          "options_bn": [
+            "QFODJM",
+            "QFPDKM",
+            "OEODKM",
+            "QFODKM"
+          ],
+          "answer": 3,
+          "exp_en": "The pattern involves shifting each letter forward by 1 position (+1). P+1=Q, E+1=F, N+1=O, C+1=D, I+1=J, L+1=M. Thus, PENCIL becomes QFODKM.",
+          "exp_bn": "এখানে প্রতিটি অক্ষর পরবর্তী ১ ধাপ এগিয়ে গেছে (+1)। যেমন: P+1=Q, E+1=F, N+1=O, C+1=D, I+1=J, L+1=M। সুতরাং PENCIL কোডটি হবে QFODKM।"
+        },
+        {
+          "section": "WB GK, Reasoning & General Awareness (WBP 2027)",
+          "q_en": "Who was the founder of the 'Jugantar' secret revolutionary society in Bengal?",
+          "q_bn": "বাংলার 'যুগান্তর' নামক বিপ্লবী গুপ্ত সমিতির প্রতিষ্ঠাতা কে ছিলেন?",
+          "options_en": [
+            "Surya Sen",
+            "Barindra Kumar Ghosh",
+            "Rash Behari Bose",
+            "Prafulla Chaki"
+          ],
+          "options_bn": [
+            "সূর্য সেন",
+            "বরীন্দ্র কুমার ঘোষ",
+            "রাসবিহারী বসু",
+            "প্রফুল্ল চাকী"
+          ],
+          "answer": 1,
+          "exp_en": "The Jugantar party was formed in April 1906 as a secret society in Bengal, founded by Barindra Kumar Ghosh (Aurobindo Ghosh's brother), Bhupendranath Dutta, and Abinash Chandra Bhattacharya.",
+          "exp_bn": "১৯০৬ সালের এপ্রিল মাসে বারীন্দ্র কুমার ঘোষ (অরবিন্দ ঘোষের ভাই), ভূপেন্দ্রনাথ দত্ত এবং অবিনাশ চন্দ্র ভট্টাচার্যের উদ্যোগে বাংলায় যুগান্তর বিপ্লবী দল গঠিত হয়।"
+        },
+        {
+          "section": "WB GK, Reasoning & General Awareness (WBP 2027)",
+          "q_en": "Find the missing number in the given series: 3, 7, 15, 31, 63, ?",
+          "q_bn": "প্রদত্ত সংখ্যা সিরিজে লুপ্ত সংখ্যাটি নির্ণয় করুন: 3, 7, 15, 31, 63, ?",
+          "options_en": [
+            "127",
+            "121",
+            "115",
+            "131"
+          ],
+          "options_bn": [
+            "127",
+            "121",
+            "115",
+            "131"
+          ],
+          "answer": 0,
+          "exp_en": "The pattern follows multiplying the previous number by 2 and adding 1: (3*2)+1=7, (7*2)+1=15, (15*2)+1=31, (31*2)+1=63, (63*2)+1=127.",
+          "exp_bn": "এই সিরিজের নিয়মটি হলো পূর্ববর্তী সংখ্যাকে ২ দিয়ে গুণ করে ১ যোগ করা: (৩×২)+১=৭, (৭×২)+১=১৫, (১৫×২)+১=৩১, (৩১×২)+১=৬৩, সুতরাং পরবর্তী সংখ্যাটি হবে (৬৩×২)+১=১২৭।"
+        },
+        {
+          "section": "WB GK, Reasoning & General Awareness (WBP 2027)",
+          "q_en": "Which amendment of the Indian Constitution officially recognized the Nepali, Konkani, and Manipuri languages in the Eighth Schedule?",
+          "q_bn": "ভারতীয় সংবিধানের কততম সংশোধনীর মাধ্যমে নেপালী, কোঙ্কণী ও মণিপুরী ভাষাগুলি অষ্টম তফসিলে অন্তর্ভুক্ত হয়?",
+          "options_en": [
+            "21st Amendment",
+            "71st Amendment",
+            "92nd Amendment",
+            "42nd Amendment"
+          ],
+          "options_bn": [
+            "২১তম সংশোধনী",
+            "৭১তম সংশোধনী",
+            "৯২তম সংশোধনী",
+            "৪২তম সংশোধনী"
+          ],
+          "answer": 1,
+          "exp_en": "The 71st Constitutional Amendment Act of 1992 included Konkani, Manipuri, and Nepali in the Eighth Schedule of the Constitution, raising the total number of official languages to 18 at that time.",
+          "exp_bn": "১৯৯২ সালের ৭১তম সংবিধান সংশোধনীর মাধ্যমে কোঙ্কণী, মণিপুরী এবং নেপালী ভাষা তিনটি অষ্টম তফসিলে যুক্ত করা হয়, যার ফলে সরকারি ভাষার মোট সংখ্যা ১৮ তে উন্নীত হয়।"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-31-history-inm",
+      "type": "daily",
+      "date": "2026-12-31",
+      "exam": "WBPSC Clerkship / WBCS 2027",
+      "subject": "History & Indian National Movement",
+      "title": "Daily History & Indian National Movement (2026-12-31)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0.25,
+      "questions": [
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who was the founder of the Anushilan Samiti in Calcutta during the early 20th century?",
+          "q_bn": "বিংশ শতাব্দীর শুরুতে কলকাতায় অনুশীলন সমিতির প্রতিষ্ঠাতা কে ছিলেন?",
+          "options_en": [
+            "প্রমথনাথ মিত্র",
+            "বরীন্দ্রকুমার ঘোষ",
+            "রাসবিহারী বসু",
+            "শচীন্দ্রনাথ স্যান্যাল"
+          ],
+          "options_bn": [
+            "ক",
+            "খ",
+            "গ",
+            "ঘ"
+          ],
+          "answer": 0,
+          "exp_en": "Pramatha Nath Mitra (P. Mitra) founded the Calcutta Anushilan Samiti in 1902, which became a prominent revolutionary organization in Bengal.",
+          "exp_bn": "প্রমথনাথ মিত্র (পি. মিত্র) ১৯০২ সালে কলকাতা অনুশীলন সমিতি প্রতিষ্ঠা করেন, যা বাংলার একটি প্রধান বিপ্লবী সংগঠনে পরিণত হয়েছিল।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "In which year was the Partition of Bengal officially annulled by King George V at the Delhi Durbar?",
+          "q_bn": "কোন সালে দিল্লি দরবারে পঞ্চম জর্জ দ্বারা বঙ্গভঙ্গ আনুষ্ঠানিকভাবে রদ করা হয়েছিল?",
+          "options_en": [
+            "১৯০৫",
+            "১৯০৮",
+            "১৯১১",
+            "১৯১২"
+          ],
+          "options_bn": [
+            "ক",
+            "খ",
+            "গ",
+            "ঘ"
+          ],
+          "answer": 2,
+          "exp_en": "The Partition of Bengal was annulled in 1911 during the Delhi Durbar, and the capital was shifted from Calcutta to Delhi.",
+          "exp_bn": "১৯১১ সালে দিল্লি দরবারে বঙ্গভঙ্গ রদ করা হয় এবং রাজধানী কলকাতা থেকে দিল্লিতে স্থানান্তরিত করা হয়।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who served as the first President of the Indian National Congress during its session in 1885?",
+          "q_bn": "১৮৮৫ সালে ভারতীয় জাতীয় কংগ্রেসের প্রথম অধিবেশনে কে সভাপতি হিসেবে দায়িত্ব পালন করেছিলেন?",
+          "options_en": [
+            "এ. ও. হিউম",
+            "উমেশচন্দ্র বন্দ্যোপাধ্যায়",
+            "দাদাভাই নওরোজি",
+            "বদরুদ্দিন তৈয়বজি"
+          ],
+          "options_bn": [
+            "ক",
+            "খ",
+            "গ",
+            "ঘ"
+          ],
+          "answer": 1,
+          "exp_en": "Womesh Chandra Bonnerjee was the President of the first session of the Indian National Congress held in Bombay in December 1885.",
+          "exp_bn": "১৮৮৫ সালের ডিসেম্বরে বোম্বাইতে অনুষ্ঠিত ভারতীয় জাতীয় কংগ্রেসের প্রথম অধিবেশনের সভাপতি ছিলেন উমেশচন্দ্র বন্দ্যোপাধ্যায়।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "The famous slogan 'Inquilab Zindabad' was first popularized by whom?",
+          "q_bn": "'ইনকিলাব জিন্দাবাদ' বিখ্যাত স্লোগানটি প্রথম কে জনপ্রিয় করে তুলেছিলেন?",
+          "options_en": [
+            "মহাত্মা গান্ধী",
+            "সুভাষচন্দ্র বসু",
+            "ভগত সিং",
+            "বাল গঙ্গাধর তিলক"
+          ],
+          "options_bn": [
+            "ক",
+            "খ",
+            "গ",
+            "ঘ"
+          ],
+          "answer": 2,
+          "exp_en": "Although coined by Mohani, the slogan 'Inquilab Zindabad' was popularized by Bhagat Singh and his associates in the 1920s.",
+          "exp_bn": "মৌলানি এই স্লোগানটি তৈরি করলেও, ১৯২০-এর দশকে ভগত সিং এবং তাঁর সহকর্মীরা এটিকে জনপ্রিয় করে তোলেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Which governor-general introduced the Doctrine of Lapse in British India?",
+          "q_bn": "কোন গভর্নর-জেনারেল ব্রিটিশ ভারতে সত্যবিলোপ নীতি (ডকট্রিন অফ ল্যাপ্স) প্রবর্তন করেছিলেন?",
+          "options_en": [
+            "লর্ড ওয়েলেসলি",
+            "লর্ড ডালহৌসি",
+            "লর্ড কার্জন",
+            "লর্ড ক্যানিং"
+          ],
+          "options_bn": [
+            "ক",
+            "খ",
+            "গ",
+            "ঘ"
+          ],
+          "answer": 1,
+          "exp_en": "Lord Dalhousie introduced the Doctrine of Lapse, an annexation policy used to expand British territories in India.",
+          "exp_bn": "লর্ড ডালহৌসি ভারতে ব্রিটিশ সাম্রাজ্য বিস্তারের জন্য সত্যবিলোপ নীতি প্রবর্তন করেছিলেন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who founded the newspaper 'Bande Mataram' during the Swadeshi Movement?",
+          "q_bn": "স্বদেশী আন্দোলনের সময় 'বন্দে মাতরম' সংবাদপত্রটি কে প্রতিষ্ঠা করেছিলেন?",
+          "options_en": [
+            "Aurobindo Ghosh",
+            "Bipin Chandra Pal",
+            "Surendranath Banerjee",
+            "Bal Gangadhar Tilak"
+          ],
+          "options_bn": [
+            "অরিন্দ্র ঘোষ",
+            "বিপিন চন্দ্র পাল",
+            "সুরেন্দ্রনাথ বন্দ্যোপাধ্যায়",
+            "বাল গঙ্গাধর তিলক"
+          ],
+          "answer": 1,
+          "exp_en": "Bipin Chandra Pal founded the English daily 'Bande Mataram' in 1906, with Aurobindo Ghosh later joining as its editor.",
+          "exp_bn": "বিপিন চন্দ্র পাল ১৯০৬ সালে ইংরেজিতে দৈনিক 'বন্দে মাতরম' পত্রিকা প্রতিষ্ঠা করেন এবং পরবর্তীতে অরবিন্দ ঘোষ এর সম্পাদক হিসেবে যুক্ত হন।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "The famous 'Chittagong Armoury Raid' took place in which year?",
+          "q_bn": "বিখ্যাত 'চট্টগ্রাম অস্ত্রাগার লুন্ঠন' কোন সালে সংঘটিত হয়েছিল?",
+          "options_en": [
+            "1928",
+            "1930",
+            "1931",
+            "1932"
+          ],
+          "options_bn": [
+            "১৯২৮",
+            "১৯৩০",
+            "১৯৩১",
+            "১৯৩২"
+          ],
+          "answer": 1,
+          "exp_en": "The Chittagong Armoury Raid was led by Surya Sen on April 18, 1930, to raid the armoury of police and auxiliary forces.",
+          "exp_bn": "১৯৩০ সালের ১৮ এপ্রিল সূর্য সেনের নেতৃত্বে চট্টগ্রাম অস্ত্রাগার লুন্ঠন সংঘটিত হয়, যার উদ্দেশ্য ছিল পুলিশ ও সহায়ক বাহিনীর অস্ত্রাগার দখল করা।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who was the Viceroy of India when the Simon Commission visited the country in 1928?",
+          "q_bn": "১৯২৮ সালে সাইমন কমিশন যখন ভারতে আসে, তখন ভারতের ভাইসরয় কে ছিলেন?",
+          "options_en": [
+            "Lord Reading",
+            "Lord Irwin",
+            "Lord Willingdon",
+            "Lord Chelmsford"
+          ],
+          "options_bn": [
+            "লর্ড রিডিং",
+            "লর্ড আরউইন",
+            "লর্ড উইলিংডন",
+            "লর্ড চেমসফোর্ড"
+          ],
+          "answer": 1,
+          "exp_en": "Lord Irwin served as the Viceroy of India from 1926 to 1931, covering the period of the Simon Commission's arrival.",
+          "exp_bn": "১৯২৬ থেকে ১৯৩১ সাল পর্যন্ত লর্ড আরউইন ভারতের ভাইসরয় হিসেবে দায়িত্ব পালন করেন, যে সময়ে সাইমন কমিশন ভারতে আসে।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "In which session of the Indian National Congress was the historic 'Purna Swaraj' resolution passed?",
+          "q_bn": "ভারতীয় জাতীয় কংগ্রেসের কোন অধিবেশনে ঐতিহাসিক 'পূর্ণ স্বরাজ' প্রস্তাব পাস হয়েছিল?",
+          "options_en": [
+            "Calcutta Session, 1928",
+            "Lahore Session, 1929",
+            "Karachi Session, 1931",
+            "Faizpur Session, 1937"
+          ],
+          "options_bn": [
+            "কলকাতা অধিবেশন, ১৯২৮",
+            "লাহোর অধিবেশন, ১৯২৯",
+            "করাচি অধিবেশন, ১৯৩১",
+            "ফৈজপুর অধিবেশন, ১৯৩৭"
+          ],
+          "answer": 1,
+          "exp_en": "The Purna Swaraj resolution was passed in the Lahore session of the INC in December 1929, under the presidency of Jawaharlal Nehru.",
+          "exp_bn": "জওহরলাল নেহরুর সভাপতিত্বে ১৯২৯ সালের ডিসেম্বরে কংগ্রেসের লাহোর অধিবেশনে পূর্ণ স্বরাজের প্রস্তাব পাস হয়।"
+        },
+        {
+          "section": "History & Indian National Movement",
+          "q_en": "Who established the Home Rule League in April 1916?",
+          "q_bn": "১৯১৬ সালের এপ্রিলে কে হোম রুল লীগ প্রতিষ্ঠা করেছিলেন?",
+          "options_en": [
+            "Annie Besant",
+            "Bal Gangadhar Tilak",
+            "Mahatma Gandhi",
+            "Subhas Chandra Bose"
+          ],
+          "options_bn": [
+            "অ্যানি বেসান্ত",
+            "বাল গঙ্গাধর তিলক",
+            "মহাত্মা গান্ধী",
+            "সুভাষ চন্দ্র বসু"
+          ],
+          "answer": 1,
+          "exp_en": "Bal Gangadhar Tilak established the Indian Home Rule League in April 1916 at Belgaum, while Annie Besant started hers in September 1916.",
+          "exp_bn": "বাল গঙ্গাধর তিলক ১৯১৬ সালের এপ্রিলে বেলগাঁওয়ে প্রথম ভারতীয় হোম রুল লীগ প্রতিষ্ঠা করেন এবং অ্যানি বেসান্ত ঐ বছরের সেপ্টেম্বর মাসে নিজস্ব লীগ শুরু করেন।"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-31-general-science",
+      "type": "daily",
+      "date": "2026-12-31",
+      "exam": "Rail / SSC GD 2027",
+      "subject": "General Science (Physics, Chemistry, Biology)",
+      "title": "Daily General Science (Physics, Chemistry, Biology) (2026-12-31)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0.33,
+      "questions": [
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which of the following units is used to measure the intensity of sound?",
+          "q_bn": "শব্দের তীব্রতা মাপার জন্য নিচের কোন এককটি ব্যবহার করা হয়?",
+          "options_en": [
+            "Hertz",
+            "Decibel",
+            "Joule",
+            "Watt"
+          ],
+          "options_bn": [
+            "হার্জ",
+            "ডেসিবেল",
+            "জুল",
+            "ওয়াট"
+          ],
+          "answer": 1,
+          "exp_en": "Decibel (dB) is the logarithmic unit used to measure the sound level or intensity.",
+          "exp_bn": "ডেসিবেল (dB) হল শব্দ বা শব্দের তীব্রতা পরিমাপ করার জন্য ব্যবহৃত লগারিদম একক।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which gas is responsible for the puffing up of bread or cake when baking powder is added?",
+          "q_bn": "বেকিং পাউডার যোগ করলে রুটি বা কেক ফুলে ওঠার জন্য কোন গ্যাস দায়ী?",
+          "options_en": [
+            "Oxygen",
+            "Nitrogen",
+            "Carbon dioxide",
+            "Hydrogen"
+          ],
+          "options_bn": [
+            "অক্সিজেন",
+            "নাইট্রোজেন",
+            "কার্বন ডাই অক্সাইড",
+            "হাইড্রোজেন"
+          ],
+          "answer": 2,
+          "exp_en": "When baking powder reacts, it releases carbon dioxide gas, which gets trapped and causes bread or cake to rise.",
+          "exp_bn": "বেকিং পাউডার বিক্রিয়া করার সময় কার্বন ডাই অক্সাইড গ্যাস উৎপন্ন করে, যা আটকে থেকে রুটি বা কেক ফোলাতে সাহায্য করে।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which vitamin is essential for the clotting of blood?",
+          "q_bn": "রক্ত তঞ্চন বা জমাট বাঁধতে কোন ভিটামিন অত্যন্ত প্রয়োজনীয়?",
+          "options_en": [
+            "Vitamin A",
+            "Vitamin B",
+            "Vitamin C",
+            "Vitamin K"
+          ],
+          "options_bn": [
+            "ভিটামিন এ",
+            "ভিটামিন বি",
+            "ভিটামিন সি",
+            "ভিটামিন কে"
+          ],
+          "answer": 3,
+          "exp_en": "Vitamin K plays a major role in blood clotting, bone metabolism, and regulating blood calcium levels.",
+          "exp_bn": "ভিটামিন কে রক্ত জমাট বাঁধতে, হাড়ের বিপাকক্রিয়ায় এবং রক্তে ক্যালসিয়ামের মাত্রা নিয়ন্ত্রণে প্রধান ভূমিকা পালন করে।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "What is the chemical formula of Washing Soda?",
+          "q_bn": "ওয়াশিং সোডা (Washing Soda)-র রাসায়নিক সংকেত কী?",
+          "options_en": [
+            "Na2CO3.10H2O",
+            "NaHCO3",
+            "NaOH",
+            "NaCl"
+          ],
+          "options_bn": [
+            "Na2CO3.10H2O",
+            "NaHCO3",
+            "NaOH",
+            "NaCl"
+          ],
+          "answer": 0,
+          "exp_en": "Washing soda is chemically known as sodium carbonate decahydrate with the formula Na2CO3.10H2O.",
+          "exp_bn": "ওয়াশিং সোডা রাসায়নিকভাবে সোডিয়াম কার্বনেট ডেকাহাইড্রেট নামে পরিচিত, যার সংকেত Na2CO3.10H2O।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which organ in the human body produces bile juice?",
+          "q_bn": "মানব শরীরের কোন অঙ্গ পিত্তরস (Bile juice) উৎপাদন করে?",
+          "options_en": [
+            "Pancreas",
+            "Liver",
+            "Stomach",
+            "Kidney"
+          ],
+          "options_bn": [
+            "অগ্ন্যাশয়",
+            "যকৃৎ",
+            "পাকস্থলী",
+            "বৃক্ক"
+          ],
+          "answer": 1,
+          "exp_en": "The liver produces bile, which is stored in the gall bladder and helps in the digestion of fats.",
+          "exp_bn": "যকৃৎ বা লিভার পিত্তরস উৎপাদন করে, যা পিত্তথলিতে জমা থাকে এবং ফ্যাট জাতীয় খাদ্য হজমে সাহায্য করে।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which of the following physical quantities has the same unit as that of work?",
+          "q_bn": "নিচের কোন ভৌত রাশিটির একক কাজের এককের সমান?",
+          "options_en": [
+            "Power",
+            "Force",
+            "Energy",
+            "Momentum"
+          ],
+          "options_bn": [
+            "ক্ষমতা",
+            "বল",
+            "শক্তি",
+            "ভরবেগ"
+          ],
+          "answer": 2,
+          "exp_en": "Both work and energy are measured in Joules (or Newton-meter), thus they share the same unit.",
+          "exp_bn": "কাজ এবং শক্তি উভয়ই জুলি (বা নিউটন-মিটার) এককে মাপা হয়, তাই এদের একক একই।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which of the following metals remains in a liquid state at room temperature?",
+          "q_bn": "কোন ধাতু সাধারণ তাপমাত্রায় তরল অবস্থায় থাকে?",
+          "options_en": [
+            "Sodium",
+            "Mercury",
+            "Gallium",
+            "Aluminum"
+          ],
+          "options_bn": [
+            "সোডিয়াম",
+            "পারদ",
+            "গ্যালিয়াম",
+            "অ্যালুমিনিয়াম"
+          ],
+          "answer": 1,
+          "exp_en": "Mercury (Hg) is the only metal that exists as a liquid at standard room temperature and pressure.",
+          "exp_bn": "পারদ (Hg) একমাত্র ধাতু যা সাধারণ তাপমাত্রায় এবং চাপে তরল অবস্থায় থাকে।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Deficiency of Vitamin C in human diet leads to which disease?",
+          "q_bn": "মানবদেহে ভিটামিন সি-এর অভাবে কোন রোগ হয়?",
+          "options_en": [
+            "Rickets",
+            "Beriberi",
+            "Scurvy",
+            "Night blindness"
+          ],
+          "options_bn": [
+            "রিকেটস",
+            "বেরিবেরি",
+            "স্কার্ভি",
+            "রাতকানা"
+          ],
+          "answer": 2,
+          "exp_en": "Scurvy is caused by a deficiency of Vitamin C, characterized by bleeding gums and weakness.",
+          "exp_bn": "ভিটামিন সি-এর অভাবে স্কার্ভি রোগ হয়, যার প্রধান লক্ষণ মাড়ি থেকে রক্তপাত এবং দুর্বলতা।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "What is the chemical name of baking soda?",
+          "q_bn": "বেকিং সোডার রাসায়নিক নাম কী?",
+          "options_en": [
+            "Sodium bicarbonate",
+            "Sodium carbonate",
+            "Calcium carbonate",
+            "Sodium chloride"
+          ],
+          "options_bn": [
+            "সোডিয়াম বাইকার্বোনেট",
+            "সোডিয়াম কার্বোনেট",
+            "ক্যালসিয়াম কার্বোনেট",
+            "সোডিয়াম ক্লোরাইড"
+          ],
+          "answer": 0,
+          "exp_en": "Baking soda is chemically known as Sodium bicarbonate (NaHCO3).",
+          "exp_bn": "বেকিং সোডার রাসায়নিক নাম হলো সোডিয়াম বাইকার্বোনেট (NaHCO3)।"
+        },
+        {
+          "section": "General Science (Physics, Chemistry, Biology)",
+          "q_en": "Which part of the human plant cell is responsible for photosynthesis?",
+          "q_bn": "উদ্ভিদ কোণের কোন অংশটি সালোকসংশ্লেষে সাহায্য করে?",
+          "options_en": [
+            "Mitochondria",
+            "Chloroplast",
+            "Ribosome",
+            "Nucleus"
+          ],
+          "options_bn": [
+            "মাইটোকন্ড্রিয়া",
+            "ক্লোরোপ্লাস্ট",
+            "রাইবোজোম",
+            "নিউক্লিয়াস"
+          ],
+          "answer": 1,
+          "exp_en": "Chloroplasts contain chlorophyll, which traps sunlight necessary for photosynthesis.",
+          "exp_bn": "ক্লোরোপ্লাস্টে ক্লোরোফিল থাকে যা সালোকসংশ্লেষণের জন্য প্রয়োজনীয় সূর্যরকশি শোষণ করে।"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-31-polity-gk",
+      "type": "daily",
+      "date": "2026-12-31",
+      "exam": "WBCS / SSC 2027",
+      "subject": "Indian Polity, WB Geography & Static GK",
+      "title": "Daily Indian Polity, WB Geography & Static GK (2026-12-31)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0.25,
+      "questions": [
+        {
+          "section": "Indian Polity, WB Geography & Static GK",
+          "q_en": "Which of the following articles of the Indian Constitution deals with the establishment and constitution of Supreme Court?",
+          "q_bn": "ভারতীয় সংবিধানের নিম্নলিখিত কোন ধারায় সুপ্রীম কোর্টের গঠন এবং প্রতিষ্ঠা সম্পর্কে বলা হয়েছে?",
+          "options_en": [
+            "Article 124",
+            "Article 143",
+            "Article 131",
+            "Article 148"
+          ],
+          "options_bn": [
+            "ধারা ১২৪",
+            "ধারা ১৪৩",
+            "ধারা ১৩১",
+            "ধারা ১৪৮"
+          ],
+          "answer": 0,
+          "exp_en": "Article 124 of the Indian Constitution provides for the establishment and constitution of the Supreme Court of India.",
+          "exp_bn": "ভারতীয় সংবিধানের ১২৪ নম্বর ধারায় ভারতের সুপ্রীম কোর্টের প্রতিষ্ঠা ও গঠন সংক্রান্ত বিধান রয়েছে।"
+        },
+        {
+          "section": "Indian Polity, WB Geography & Static GK",
+          "q_en": "The Teesta River originates from which of the following glaciers?",
+          "q_bn": "তিস্তা নদী নিম্নলিখিত কোন হিমবাহ থেকে উৎপন্ন হয়েছে?",
+          "options_en": [
+            "Gangotri Glacier",
+            "Pindari Glacier",
+            "Zemu Glacier",
+            "Siachen Glacier"
+          ],
+          "options_bn": [
+            "গঙ্গোত্রী হিমবাহ",
+            "পিন্ডারি হিমবাহ",
+            "জেমু হিমবাহ",
+            "সিয়াচেন হিমবাহ"
+          ],
+          "answer": 2,
+          "exp_en": "The Teesta River originates from the Zemu Glacier in the Himalayas and flows through Sikkim and West Bengal.",
+          "exp_bn": "তিস্তা নদী হিমালয়ের জেমু হিমবাহ থেকে উৎপন্ন হয়ে সিকিম ও পশ্চিমবঙ্গের উপর দিয়ে প্রবাহিত হয়েছে।"
+        },
+        {
+          "section": "Indian Polity, WB Geography & Static GK",
+          "q_en": "In which year was the Panchayati Raj system first officially introduced in India in Nagaur district of Rajasthan?",
+          "q_bn": "ভারতের রাজস্থানের নাগৌর জেলায় কোন সালে প্রথম পঞ্চায়েত রাজ ব্যবস্থা আনুষ্ঠানিকভাবে চালু করা হয়?",
+          "options_en": [
+            "1952",
+            "1957",
+            "1959",
+            "1965"
+          ],
+          "options_bn": [
+            "১৯৫২",
+            "১৯৫৭",
+            "১৯৫৯",
+            "১৯৬৫"
+          ],
+          "answer": 2,
+          "exp_en": "The Panchayati Raj system was first inaugurated by Prime Minister Jawaharlal Nehru on October 2, 1959, in Nagaur district, Rajasthan.",
+          "exp_bn": "১৯৫৯ সালের ২ অক্টোবর প্রধানমন্ত্রী জওহরলাল নেহেরু রাজস্থানের নাগৌর জেলায় প্রথম পঞ্চায়েত রাজ ব্যবস্থার উদ্বোধন করেন।"
+        },
+        {
+          "section": "Indian Polity, WB Geography & Static GK",
+          "q_en": "Which district of West Bengal is known as the 'Rice Bowl of West Bengal' due to high agricultural production?",
+          "q_bn": "প্রচুর ধান উৎপাদনের জন্য পশ্চিমবঙ্গের কোন জেলাকে 'পশ্চিমবঙ্গের ধানের গোলা' বলা হয়?",
+          "options_en": [
+            "Purba Bardhaman",
+            "Murshidabad",
+            "Nadia",
+            "Birbhum"
+          ],
+          "options_bn": [
+            "পূর্ব বর্ধমান",
+            "মুর্শিদাবাদ",
+            "নদীয়া",
+            "বীরভূম"
+          ],
+          "answer": 0,
+          "exp_en": "Purba Bardhaman district is called the 'Rice Bowl of West Bengal' because of its highest production of rice in the state.",
+          "exp_bn": "পূর্ব বর্ধমান জেলায় সবচেয়ে বেশি ধান উৎপাদিত হওয়ার কারণে একে 'পশ্চিমবঙ্গের ধানের গোলা' বলা হয়।"
+        },
+        {
+          "section": "Indian Polity, WB Geography & Static GK",
+          "q_en": "Who holds the constitutional power to promulgate ordinances when the Parliament is not in session under Article 123?",
+          "q_bn": "ধারা ১২৩ অনুসারে সংসদ অধিবেশনরত না থাকলে কার অর্ডিন্যান্স বা অধ্যাদেশ জারি করার সাংবিধানিক ক্ষমতা রয়েছে?",
+          "options_en": [
+            "Prime Minister",
+            "President of India",
+            "Governor",
+            "Chief Justice of India"
+          ],
+          "options_bn": [
+            "প্রধানমন্ত্রী",
+            "ভারতের রাষ্ট্রপতি",
+            "রাজ্যপাল",
+            "ভারতের প্রধান বিচারপতি"
+          ],
+          "answer": 1,
+          "exp_en": "Under Article 123 of the Constitution, the President of India can promulgate ordinances when both Houses of Parliament are not in session.",
+          "exp_bn": "সংবিধানের ১২৩ নম্বর ধারা অনুযায়ী সংসদের উভয় কক্ষ অধিবেশনরত না থাকলে ভারতের রাষ্ট্রপতি অধ্যাদেশ জারি করতে পারেন।"
+        },
+        {
+          "section": "Indian Polity, WB Geography & Static GK",
+          "q_en": "Which of the following Constitutional Amendments is known as the 'Mini Constitution' of India?",
+          "q_bn": "ভারতের সংবিধেন্টের কোন সংশোধনীকে 'মিনি কনস্টিটিউশন' বা ক্ষুদ্র সংবিধান বলা হয়?",
+          "options_en": [
+            "42nd Amendment Act",
+            "44th Amendment Act",
+            "86th Amendment Act",
+            "73rd Amendment Act"
+          ],
+          "options_bn": [
+            "৪২তম সংশোধনী আইন",
+            "৪৪তম সংশোধনী আইন",
+            "৮৬তম সংশোধনী আইন",
+            "৭৩তম সংশোধনী আইন"
+          ],
+          "answer": 0,
+          "exp_en": "The 42nd Constitutional Amendment Act of 1976 is known as the Mini Constitution due to the enormous number of changes it brought about in the Constitution.",
+          "exp_bn": "সংবিধানে প্রচুর পরিবর্তন আনার কারণে ১৯৭৬ সালের ৪২তম সংবিধান সংশোধনী আইনটিকে মিনি কনস্টিটিউশন বলা হয়।"
+        },
+        {
+          "section": "Indian Polity, WB Geography & Static GK",
+          "q_en": "Which district of West Bengal has the highest forest cover according to recent reports?",
+          "q_bn": "সাম্প্রতিক প্রতিবেদন অনুযায়ী পশ্চিমবঙ্গের কোন জেলায় সবচেয়ে বেশি বনভূমি রয়েছে?",
+          "options_en": [
+            "Darjeeling",
+            "Jalpaiguri",
+            "South 24 Parganas",
+            "Purulia"
+          ],
+          "options_bn": [
+            "দার্জিলিং",
+            "জলপাইগুড়ি",
+            "দক্ষিণ ২৪ পরগনা",
+            "পুরুলিয়া"
+          ],
+          "answer": 2,
+          "exp_en": "South 24 Parganas district has the maximum geographical area under forest cover in West Bengal, largely due to the Sundarbans mangrove forests.",
+          "exp_bn": "সুন্দরবনের ম্যানগ্রোভ অরণ্যের কারণে পশ্চিমবঙ্গের দক্ষিণ ২৪ পরগনা জেলায় বনভূমির পরিমাণ সবচেয়ে বেশি।"
+        },
+        {
+          "section": "Indian Polity, WB Geography & Static GK",
+          "q_en": "Under which Article of the Indian Constitution is the President's Rule imposed in a State?",
+          "q_bn": "ভারতীয় সংবিধানের কত নম্বর ধারা অনুযায়ী কোনো রাজ্যে রাষ্ট্রপতির শাসন জারি করা হয়?",
+          "options_en": [
+            "Article 352",
+            "Article 356",
+            "Article 360",
+            "Article 368"
+          ],
+          "options_bn": [
+            "৩৫০ ধারা",
+            "৩৫৬ ধারা",
+            "৩৬০ ধারা",
+            "৬৮ ধারা"
+          ],
+          "answer": 1,
+          "exp_en": "Article 356 deals with the imposition of President's Rule in a state in case of failure of constitutional machinery.",
+          "exp_bn": "সংবিধানের ৩৫৬ ধারা অনুযায়ী কোনো রাজ্যে সাংবিধানিক তন্ত্র ব্যর্থ হলে সেখানে রাষ্ট্রপতির শাসন জারি করা হয়।"
+        },
+        {
+          "section": "Indian Polity, WB Geography & Static GK",
+          "q_en": "Which of the following rivers is a major right-bank tributary of the Ganga in West Bengal?",
+          "q_bn": "নিচের কোন নদীটি পশ্চিমবঙ্গের গঙ্গার একটি প্রধান ডানতীরের উপনদী?",
+          "options_en": [
+            "Damodar",
+            "Teesta",
+            "Mahananda",
+            "Jalangi"
+          ],
+          "options_bn": [
+            "দামোদর",
+            "তিস্তা",
+            "মহানন্দা",
+            "জলঙ্গী"
+          ],
+          "answer": 0,
+          "exp_en": "Damodar is a major right-bank tributary of the Hooghly-Ganga river system, flowing through the southern districts of West Bengal.",
+          "exp_bn": "দামোদর হলো হুগলি-গঙ্গা নদী ব্যবস্থার একটি প্রধান ডানতীরের উপনদী, যা পশ্চিমবঙ্গের দক্ষিণ জেলার ওপর দিয়ে প্রবাহিত হয়েছে।"
+        },
+        {
+          "section": "Indian Polity, WB Geography & Static GK",
+          "q_en": "Who is the custodian of the Indian Constitution?",
+          "q_bn": "ভারতের সংবিধানের অভিভাবক বা সংরক্ষক কে?",
+          "options_en": [
+            "The President",
+            "The Prime Minister",
+            "The Supreme Court",
+            "The Parliament"
+          ],
+          "options_bn": [
+            "রাষ্ট্রপতি",
+            "প্রধানমন্ত্রী",
+            "সুপ্রিম কোর্ট",
+            "সংসদ"
+          ],
+          "answer": 2,
+          "exp_en": "The Supreme Court of India acts as the guardian and custodian of the Indian Constitution.",
+          "exp_bn": "ভারতের সুপ্রিম কোর্ট ভারতীয় সংবিধানের অভিভাবক ও সংরক্ষক হিসেবে কাজ করে।"
+        }
+      ]
+    },
+    {
+      "id": "daily-2026-12-31-tet-pedagogy-evs",
+      "type": "daily",
+      "date": "2026-12-31",
+      "exam": "WB TET 2027",
+      "subject": "Child Development, Pedagogy & Environmental Studies",
+      "title": "Daily Child Development, Pedagogy & Environmental Studies (2026-12-31)",
+      "durationMin": 10,
+      "marksPerQ": 1,
+      "negativeMark": 0,
+      "questions": [
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "According to Jean Piaget's theory of cognitive development, the stage of pre-operational thought generally extends from:",
+          "q_bn": "জিন পিয়াজের প্রজ্ঞামূলক বিকাশ তত্ত্ব অনুযায়ী, প্রাক-সক্রিয়তা দশাটি সাধারণত কোন বয়স সীমা পর্যন্ত বিস্তৃত?",
+          "options_en": [
+            "Birth to 2 years",
+            "2 years to 7 years",
+            "7 years to 11 years",
+            "11 years to adulthood"
+          ],
+          "options_bn": [
+            "জন্ম থেকে ২ বছর",
+            "২ বছর থেকে ৭ বছর",
+            "৭ বছর থেকে ১১ বছর",
+            "১১ বছর থেকে প্রাপ্তবয়স্ককাল"
+          ],
+          "answer": 1,
+          "exp_en": "Jean Piaget's pre-operational stage spans from approximately 2 to 7 years of age, characterized by symbolic play and egocentrism.",
+          "exp_bn": "জিন পিয়াজের প্রজ্ঞামূলক বিকাশের তত্ত্ব অনুযায়ী প্রাক-সক্রিয়তার স্তরটি প্রায় ২ বছর থেকে ৭ বছর বয়স পর্যন্ত স্থায়ী হয়, যেখানে শিশুরা প্রতীকী খেলা এবং আত্মকেন্দ্রিকতা প্রদর্শন করে।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Which of the following is considered a primary pollutant of air?",
+          "q_bn": "নীচের কোনটি বায়ুর একটি প্রাথমিক দূষক হিসেবে বিবেচিত হয়?",
+          "options_en": [
+            "Sulfur dioxide",
+            "Smog",
+            "Ozone in troposphere",
+            "Peroxyacetyl nitrate"
+          ],
+          "options_bn": [
+            "সালফার ডাইঅক্সাইড",
+            "স্মগ",
+            "ট্রপোস্ফিয়ারের ওজোন",
+            "পেরোক্সিঅ্যাসিটাইল নাইট্রেট"
+          ],
+          "answer": 0,
+          "exp_en": "Sulfur dioxide is a primary pollutant emitted directly from sources like burning fossil fuels, whereas smog and PAN are secondary pollutants.",
+          "exp_bn": "সালফার ডাইঅক্সাইড একটি প্রাথমিক দূষক যা সরাসরি বিভিন্ন উৎস যেমন জীবাশ্ম জ্বালানী পোড়ানোর ফলে নির্গত হয়, অন্যদিকে স্মগ ও পিএএন হলো গৌণ দূষক।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "The concept of 'Zone of Proximal Development' (ZPD) was propounded by:",
+          "q_bn": "নৈকট্যমূলক বিকাশের ক্ষেত্র বা জোন অফ প্রক্সিমাল ডেভেলপমেন্ট (ZPD) ধারণাটি কার দ্বারা প্রবর্তিত হয়েছিল?",
+          "options_en": [
+            "Jean Piaget",
+            "Lev Vygotsky",
+            "Lawrence Kohlberg",
+            "B.F. Skinner"
+          ],
+          "options_bn": [
+            "জিন পিয়াজে",
+            "লেভ ভাইগটস্কি",
+            "লরেন্স কোহলবার্গ",
+            "বি. এফ. স্কিনার"
+          ],
+          "answer": 1,
+          "exp_en": "Lev Vygotsky, a Russian psychologist, introduced the concept of ZPD in his sociocultural theory of cognitive development.",
+          "exp_bn": "রাশিয়ান মনস্তত্ত্ববিদ লেভ ভাইগটস্কি তাঁর সামাজিক-সাংস্কৃতিক প্রজ্ঞামূলক বিকাশ তত্ত্বে ZPD ধারণাটি প্রবর্তন করেছিলেন।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Which international organization publishes the Red Data Book containing information on endangered species?",
+          "q_bn": "সংকটগ্রস্ত প্রজাতিসমূহের তথ্য সম্বলিত রেড ডাটা বুক কোন আন্তর্জাতিক সংস্থা প্রকাশ করে?",
+          "options_en": [
+            "UNESCO",
+            "UNICEF",
+            "IUCN",
+            "WHO"
+          ],
+          "options_bn": [
+            "ইউনেস্কো",
+            "ইউনিসেফ",
+            "আইইউসিএন",
+            "হু"
+          ],
+          "answer": 2,
+          "exp_en": "IUCN (International Union for Conservation of Nature) maintains and publishes the Red Data Book to document rare and endangered species.",
+          "exp_bn": "আইইউসিএন (IUCN - International Union for Conservation of Nature) বিরল ও বিপদগ্রস্ত প্রজাতিগুলির নথিবদ্ধকরণের জন্য রেড ডাটা বুক প্রকাশ করে।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "According to Right to Education (RTE) Act 2009, what is the prescribed working hours per week for teachers in primary schools?",
+          "q_bn": "শিক্ষার অধিকার আইন ২০০৯ (RTE Act) অনুযায়ী, প্রাথমিক বিদ্যালয়ের শিক্ষকদের জন্য প্রতি সপ্তাহে নির্ধারিত কাজের সময় কত?",
+          "options_en": [
+            "35 hours",
+            "40 hours",
+            "45 hours",
+            "50 hours"
+          ],
+          "options_bn": [
+            "৩৫ ঘণ্টা",
+            "৪০ ঘণ্টা",
+            "৪৫ ঘণ্টা",
+            "৫০ ঘণ্টা"
+          ],
+          "answer": 2,
+          "exp_en": "The RTE Act 2009 specifies a minimum of 45 teaching hours per week including preparation hours for teachers.",
+          "exp_bn": "শিক্ষার অধিকার আইন ২০০৯ অনুযায়ী শিক্ষকদের জন্য প্রস্তুতি সময় সহ প্রতি সপ্তাহে ন্যূনতম ৪৫ ঘণ্টা পাঠদানের সময় নির্ধারিত রয়েছে।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "According to Lawrence Kohlberg's stages of moral development, the conventional morality level is typically observed in:",
+          "q_bn": "লরেন্স কোহলবার্গের নৈতিক বিকাশ তত্ত্ব অনুযায়ী, প্রচলিত বা প্রথাগত নৈতিকতার স্তরটি সাধারণত দেখা যায়:",
+          "options_en": [
+            "Infancy",
+            "Early childhood",
+            "School-age children and adolescents",
+            "Infancy and toddlerhood"
+          ],
+          "options_bn": [
+            "শৈশবের প্রারম্ভিক পর্যায়",
+            "শৈশবকাল",
+            "বিদ্যালয়গামী শিশু ও কিশোর-কিশোরীদের মধ্যে",
+            "শৈশব ও টল্লার বয়স"
+          ],
+          "answer": 2,
+          "exp_en": "Kohlberg's conventional level of moral development typically begins around pre-adolescence and is seen in school-age children and adolescents who internalize societal expectations.",
+          "exp_bn": "কোহলবার্গের নৈতিক বিকাশের প্রচলিত স্তরটি সাধারণত বিদ্যালয়গামী শিশু এবং কিশোর-কিশোরীদের মধ্যে দেখা যায়, যারা সমাজের নিয়ম ও প্রত্যাশাকে গুরুত্ব দিতে শেখে।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Which of the following is considered an in-situ method of biodiversity conservation?",
+          "q_bn": "নিচের কোনটি জীববৈচিত্র্য সংরক্ষণের ইন-সিটু (In-situ) বা প্রাকৃতিক সংরক্ষণের পদ্ধতি?",
+          "options_en": [
+            "Zoological park",
+            "Botanical garden",
+            "National Park",
+            "Cryopreservation"
+          ],
+          "options_bn": [
+            "মৃগয়াশালা বা চিড়িয়াখানা",
+            "বোটানিক্যাল গার্ডেন",
+            "জাতীয় উদ্যান",
+            "ক্রায়োপ্রিজার্ভেশন"
+          ],
+          "answer": 2,
+          "exp_en": "In-situ conservation involves protecting species in their natural habitats. National Parks, Wildlife Sanctuaries, and Biosphere Reserves are examples of in-situ conservation.",
+          "exp_bn": "ইন-সিটু সংরক্ষণ বলতে জীবের নিজস্ব প্রাকৃতিক আবাসস্থলে তাদের সংরক্ষণ করাকে বোঝায়। জাতীয় উদ্যান, অভয়ারণ্য এবং বায়োস্ফিয়ার রিজার্ভ এর উদাহরণ।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "The concept of 'Scaffolding' in educational psychology is closely associated with which theorist?",
+          "q_bn": "শিক্ষাগত মনোবিজ্ঞানে স্ক্যাফোল্ডিং (Scaffolding) ধারণাটি কোন তাত্ত্বিকের সঙ্গে ঘনিষ্ঠভাবে জড়িত?",
+          "options_en": [
+            "Jean Piaget",
+            "Lev Vygotsky",
+            "B.F. Skinner",
+            "Sigmund Freud"
+          ],
+          "options_bn": [
+            "জিন পিয়াজে",
+            "লেভ ভাইগটস্কি",
+            "বি. এফ. স্কিনার",
+            "সিগমন্ড ফ্রয়েড"
+          ],
+          "answer": 1,
+          "exp_en": "Scaffolding is a key concept in Lev Vygotsky's socio-cultural theory, referring to the temporary support given by a teacher or more knowledgeable peer to a learner.",
+          "exp_bn": "স্ক্যাফোল্ডিং লেভ ভাইগটস্কির সামাজিক-সাংস্কৃতিক তত্ত্বের একটি প্রধান ধারণা, যা শিক্ষণ প্রক্রিয়ায় শিক্ষক বা দক্ষ সহপাঠী কর্তৃক শিক্ষার্থীকে প্রদান করা সাময়িক সহায়তাকে বোঝায়।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Minamata disease is caused by the bioaccumulation of which heavy metal in aquatic ecosystems?",
+          "q_bn": "জলজ প্রতিবেশে কোন ভারী ধাতুর জৈব সঞ্চয়নের ফলে মিনামাটা রোগ হয়?",
+          "options_en": [
+            "Cadmium",
+            "Lead",
+            "Mercury",
+            "Arsenic"
+          ],
+          "options_bn": [
+            "ক্যাডমিয়াম",
+            "লেড বা সীসা",
+            "পারদ",
+            "আর্সেনিক"
+          ],
+          "answer": 2,
+          "exp_en": "Minamata disease is a neurological syndrome caused by severe mercury poisoning, first identified in Minamata City, Japan, due to industrial wastewater discharge.",
+          "exp_bn": "মিনামাটা রোগটি পারদ (Mercury) বিষক্রিয়ার ফলে ঘটে, যা জাপানের মিনামাটা শহরে প্রথম শিল্প বর্জ্য জলের মাধ্যমে ছড়িয়ে পড়েছিল বলে চিহ্নিত হয়।"
+        },
+        {
+          "section": "Child Development, Pedagogy & Environmental Studies",
+          "q_en": "Inclusive education primarily emphasizes which of the following?",
+          "q_bn": "অন্তর্ভুক্তি শিক্ষা বা ইনক্লুসিভ এডুকেশন মূলত নিচের কোনটির ওপর সর্বাধিক গুরুত্ব দেয়?",
+          "options_en": [
+            "Segregation of children with special needs",
+            "Special schools for gifted children",
+            "Providing education to disabled children in separate classrooms",
+            "Education for all children together regardless of their abilities or disabilities"
+          ],
+          "options_bn": [
+            "বিশেষ চাহিদা সম্পন্ন শিশুদের পৃথকীকরণ",
+            "উপহারপ্রাপ্ত শিশুদের জন্য বিশেষ বিদ্যালয়",
+            "প্রতিবন্ধী শিশুদের জন্য পৃথক শ্রেণিকক্ষে শিক্ষা প্রদান",
+            "ক্ষমতা বা অক্ষমতা নির্বিশেষে সকল শিশুর একসঙ্গে সাধারণ শিক্ষাপ্রতিষ্ঠানে শিক্ষালাভ"
+          ],
+          "answer": 3,
+          "exp_en": "Inclusive education means all children, regardless of their physical, intellectual, social, or emotional differences, learn together in the same regular school environment.",
+          "exp_bn": "অন্তর্ভুক্তি শিক্ষা বলতে শারীরিক, মানসিক বা সামাজিক পার্থক্য নির্বিশেষে সমস্ত শিশুর সাধারণ বিদ্যালয়ে একই সঙ্গে পঠনপাঠনকে বোঝায়।"
+        }
+      ]
+    }
+  ]
+}
